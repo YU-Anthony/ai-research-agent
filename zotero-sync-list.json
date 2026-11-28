@@ -718,6 +718,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2611.30114",
+        "title": "Thermal-Guided Low-Light UAV Image Enhancement: A Reliability-Aware Guidance Network and a Unified Benchmark",
+        "url": "https://arxiv.org/abs/2611.30114",
+        "zotero_item_key": "9E47GG3V",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2611.30283",
         "title": "AdvMTO: Multimodal and Temporal Adversarial Object Attacks via 2D Gaussian Splatting for BEV-Based 3D Object Detection",
         "url": "https://arxiv.org/abs/2611.30283",
@@ -753,6 +760,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2611.30874",
+        "title": "Bridging Continuous-Time MAPF and Industrial AGV Fleet Coordination with Lazy Priority-Based Search",
+        "url": "https://arxiv.org/abs/2611.30874",
+        "zotero_item_key": "23DVIR5E",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2611.31240",
         "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
         "url": "https://arxiv.org/abs/2611.31240",
@@ -764,6 +778,13 @@
         "title": "A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in Urban Areas",
         "url": "https://arxiv.org/abs/2611.31797",
         "zotero_item_key": "EFP2G2D4",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.31802",
+        "title": "Modeling Lunar Power Harvesting and Battery Recharging In The Presence of Random Pointing Error",
+        "url": "https://arxiv.org/abs/2611.31802",
+        "zotero_item_key": "CUHPWJU9",
         "status": "created"
       },
       {

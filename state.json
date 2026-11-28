@@ -480,6 +480,18 @@
     "2611.30314": {
       "reported_at": "2026-11-27T22:26:49.390262+00:00",
       "version": "2611.30314v1"
+    },
+    "2611.30114": {
+      "reported_at": "2026-11-28T21:29:38.543548+00:00",
+      "version": "2611.30114v1"
+    },
+    "2611.30874": {
+      "reported_at": "2026-11-28T21:29:38.543548+00:00",
+      "version": "2611.30874v1"
+    },
+    "2611.31802": {
+      "reported_at": "2026-11-28T21:29:38.543548+00:00",
+      "version": "2611.31802v1"
     }
   },
   "requests": {
@@ -622,6 +634,13 @@
       "estimated_cost_usd": 0.0043748,
       "prompt_tokens": 4973,
       "completion_tokens": 1491
+    },
+    "actions-46191801828": {
+      "ceiling_usd": 0.0160776,
+      "status": "completed",
+      "estimated_cost_usd": 0.00233,
+      "prompt_tokens": 2137,
+      "completion_tokens": 922
     }
   },
   "papers": {
@@ -2533,7 +2552,7 @@
       "updated": "2026-11-23T15:43:31Z",
       "url": "https://arxiv.org/abs/2611.30874v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-11-27T22:26:50.419234+00:00"
+      "retrieved_at": "2026-11-28T21:29:39.522549+00:00"
     },
     "2611.30836": {
       "id": "2611.30836v1",
@@ -2649,7 +2668,7 @@
       "updated": "2026-11-23T06:15:30Z",
       "url": "https://arxiv.org/abs/2611.30114v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-11-27T22:26:50.419383+00:00"
+      "retrieved_at": "2026-11-28T21:29:39.522746+00:00"
     },
     "2611.29947": {
       "id": "2611.29947v1",
@@ -2969,7 +2988,7 @@
       "updated": "2026-11-24T01:53:40Z",
       "url": "https://arxiv.org/abs/2611.31802v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-11-27T22:26:50.419149+00:00"
+      "retrieved_at": "2026-11-28T21:29:39.522446+00:00"
     },
     "2611.31797": {
       "id": "2611.31797v1",
@@ -5972,6 +5991,96 @@
         "prompt_tokens": 4973,
         "completion_tokens": 1491
       }
+    },
+    "actions-46191801828": {
+      "created_at": "2026-11-28T21:29:38.543548+00:00",
+      "papers": [
+        {
+          "id": "2611.30114v1",
+          "contribution": "Proposes RMGNet, a thermal-guided network for UAV low-light image enhancement handling weak optical-thermal alignment via reliability-aware calibration and multi-strategy routing, plus introduces UWOT dataset.",
+          "limitation": "Focuses mainly on enhancement quality for perception; limited explicit discussion on explainable driving reasoning or multimodal driving behavior understanding.",
+          "gap": "Extension to direct driving behavior interpretation or explainable reasoning in driving tasks under multimodal low-light conditions remains unexplored."
+        },
+        {
+          "id": "2611.30874v1",
+          "contribution": "Develops Lazy-CPBS, an efficient continuous-time MAPF algorithm tailored for industrial AGV fleet coordination on complex roadmaps, improving scalability and robustness in multi-agent pathfinding.",
+          "limitation": "Targets industrial AGV fleet coordination rather than autonomous driving; potential differences in driving behavior complexity and multimodal sensory inputs not addressed.",
+          "gap": "Application of continuous-time priority-based search principles to multimodal autonomous driving scenarios involving dynamic driving behavior understanding is unaddressed."
+        },
+        {
+          "id": "2611.31802v1",
+          "contribution": "Models lunar power harvesting and battery recharging under random pointing errors, deriving PDFs and efficiencies, supporting system prediction under stochastic conditions.",
+          "limitation": "Focused on lunar power systems unrelated to driving behavior, multimodal perception, or explainable driving reasoning.",
+          "gap": "No connection to autonomous driving or multimodal interaction understanding; thus, not relevant for current focus."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Thermal-visual multimodal fusion under weak alignment is crucial for robust UAV perception in low-light conditions (2611.30114v1).",
+            "uncertainty": "Generalization of such multimodal alignment strategies to ground vehicle scenarios needs exploration.",
+            "evidence_ids": [
+              "2611.30114v1"
+            ]
+          },
+          {
+            "finding": "Priority-based continuous-time pathfinding algorithms can improve coordination in multi-agent fleet contexts with complex roadmaps (2611.30874v1).",
+            "uncertainty": "Adaptability of these methods to autonomous driving fleets with dynamic, less structured environments is not established.",
+            "evidence_ids": [
+              "2611.30874v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "RMGNet (2611.30114v1) emphasizes multimodal fusion for perception enhancement while Lazy-CPBS (2611.30874v1) focuses on coordination algorithms for multi-agent pathfinding.",
+            "limitation": "Neither integrates multimodal perception with behavior understanding jointly, limiting transferable insights across perception and behavior prediction.",
+            "evidence_ids": [
+              "2611.30114v1",
+              "2611.30874v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can reliability-aware multimodal fusion improve explainability of low-light driving behavior recognition?",
+            "hypothesis": "Incorporating calibrated thermal guidance in visible light enhancements aids interpretable driving behavior recognition under low-light.",
+            "method": "Extend RMGNet with behavior annotation and interpretability modules.",
+            "datasets": "UWOT dataset from 2611.30114v1 with added behavior labels.",
+            "baselines": "Single-modal LLIE and multimodal fusion without reliability calibration.",
+            "metrics": "Behavior recognition accuracy, explanation faithfulness metrics.",
+            "compute": "GPU with moderate memory; multiple seeds for result stability; time comparable to RMGNet.",
+            "risk": "Limited existing behavior labels in UWOT; generalization to real driving scenes uncertain.",
+            "novelty_check": "No prior work combining weakly aligned multimodal LLIE with explainable driving behavior recognition found in reviewed papers.",
+            "priority_rationale": "High importance for human-centered low-light driving assistance and explainability.",
+            "evidence_ids": [
+              "2611.30114v1"
+            ]
+          },
+          {
+            "question": "Can continuous-time priority-based multi-agent pathfinding improve autonomous vehicle fleet coordination?",
+            "hypothesis": "Lazy-CPBS adaptations yield better coordination efficiency in autonomous driving fleets over standard MAPF approaches.",
+            "method": "Implement Lazy-CPBS in driving simulation fleets with multimodal sensor inputs.",
+            "datasets": "Simulated driving fleets with complex roadmaps analogous to industrial AGV layouts in 2611.30874v1.",
+            "baselines": "Standard MAPF methods and non-lazy CPBS variants.",
+            "metrics": "Coordination success rate, planning time, runtime robustness.",
+            "compute": "High-performance computing for simulations; multiple seeds for statistical significance.",
+            "risk": "Simulation-to-real transfer challenges; roadmaps may differ in driving contexts.",
+            "novelty_check": "First to adapt continuous-time priority-based MAPF algorithms from AGV to autonomous vehicle fleet coordination context.",
+            "priority_rationale": "Significant for scalable fleet operations with multimodal dynamic traffic environments.",
+            "evidence_ids": [
+              "2611.30874v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0160776,
+        "status": "completed",
+        "estimated_cost_usd": 0.00233,
+        "prompt_tokens": 2137,
+        "completion_tokens": 922
+      }
     }
   },
   "zotero": {
@@ -6430,9 +6539,21 @@
         "2611.32493": {
           "status": "created",
           "item_key": "H2SN774M"
+        },
+        "2611.30114": {
+          "status": "created",
+          "item_key": "9E47GG3V"
+        },
+        "2611.30874": {
+          "status": "created",
+          "item_key": "23DVIR5E"
+        },
+        "2611.31802": {
+          "status": "created",
+          "item_key": "CUHPWJU9"
         }
       },
-      "not_before": 1795818442.0198507
+      "not_before": 1795901401.964019
     }
   }
 }
