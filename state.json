@@ -492,6 +492,34 @@
     "2611.31802": {
       "reported_at": "2026-11-28T21:29:38.543548+00:00",
       "version": "2611.31802v1"
+    },
+    "2611.36445": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.36445v1"
+    },
+    "2611.36793": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.36793v1"
+    },
+    "2611.38945": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.38945v1"
+    },
+    "2611.38400": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.38400v1"
+    },
+    "2611.37909": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.37909v1"
+    },
+    "2611.37512": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.37512v1"
+    },
+    "2611.37227": {
+      "reported_at": "2026-12-01T04:22:28.515151+00:00",
+      "version": "2611.37227v1"
     }
   },
   "requests": {
@@ -641,6 +669,13 @@
       "estimated_cost_usd": 0.00233,
       "prompt_tokens": 2137,
       "completion_tokens": 922
+    },
+    "actions-46575172757": {
+      "ceiling_usd": 0.0269488,
+      "status": "completed",
+      "estimated_cost_usd": 0.0062148,
+      "prompt_tokens": 8657,
+      "completion_tokens": 1720
     }
   },
   "papers": {
@@ -3077,6 +3112,318 @@
       "url": "https://arxiv.org/abs/2611.33581v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-11-26T22:43:31.416575+00:00"
+    },
+    "2611.39407": {
+      "id": "2611.39407v1",
+      "title": "A Multi-Level Multimodal Dialogue System for Humanoid Robots",
+      "abstract": "Humanoid robots are promising embodiments for social tasks, such as informational support. Their human-like appearance enables them to use a variety of cues other than speech, such as gaze, gesture and expression to communicate. Properly coordinating these behaviors is important in ensuring effectiveness and avoiding the uncanny valley. Human behaviors in dialogue interactions can be explained by multi-level states driving behavior updates on different timescales. Coordination across behavior modalities and top-down modulation across levels lead to rich behavior patterns. Most dialogue systems update system behaviors at state transitions of a single level and often suffer a trade-off between responsiveness and task performance. Multi-level architectures update behavior by multiple control loops tracking states at different levels, but they often study different behavior modalities in isolation and follow a fixed turn-taking pattern independent of high-level task context. We propose a dialogue system architecture where three control loops track task, turn and speech level states to drive multimodal behaviors simultaneously. Our architecture enables flexible, task-based turn-taking patterns supported by multimodal cues signaling system states. Experiments on a mock interview task show that, compared to a state-of-the-art baseline, the proposed architecture made the robot more responsive, coordinated more natural turn-taking, and achieved better task outcome, highlighting the functional benefit of multi-level, multimodal behavior control.",
+      "authors": [
+        "Yifan Shen",
+        "Xiaoyu Mo",
+        "Peifeng Wu",
+        "Bertram E. Shi"
+      ],
+      "published": "2026-11-29T07:08:58Z",
+      "updated": "2026-11-29T07:08:58Z",
+      "url": "https://arxiv.org/abs/2611.39407v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522736+00:00"
+    },
+    "2611.39156": {
+      "id": "2611.39156v1",
+      "title": "Diverse Safety-Critical Scenario Generation for Automated Vehicles: A Feature-Driven Optimization Approach",
+      "abstract": "This paper develops an approach for the generation of diverse, safety-critical scenarios for scenario-based testing in automated vehicles. We propose a behavioral modeling framework to formalize an optimization problem that supports such scenario generation. Then, we exploit a clustering-based evolutionary algorithm to identify diverse local and global optima. In particular, we define the optimization problem with a criticality metric as the cost function. The solution set of this multimodal optimization problem, which includes multiple optima, represents unsafe scenarios in terms of the criticality measure. In addition, we employ a feature-based scenario dissimilarity metric to generate a set of safety-critical scenarios that are also diverse. To this end, a species-based evolutionary algorithm is adapted for the formulated optimization problem, incorporating the feature-based dissimilarity metric into its search strategy. Besides, we evaluate the performance of the proposed method in exploring diverse, safety-critical scenarios with respect to the features using a diversity measure. Accordingly, we define a feature-based diversity measure based on the dissimilarity metric. The applicability of the proposed methods is demonstrated through a simulation-based use case.",
+      "authors": [
+        "N. Javanmardi",
+        "N. Rajesh",
+        "K. Tom Kurian",
+        "E. Lefeber",
+        "J. Ploeg N. van de Wouw",
+        "M. Alirezaei"
+      ],
+      "published": "2026-11-28T23:21:21Z",
+      "updated": "2026-11-28T23:21:21Z",
+      "url": "https://arxiv.org/abs/2611.39156v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522783+00:00"
+    },
+    "2611.38945": {
+      "id": "2611.38945v1",
+      "title": "LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture",
+      "abstract": "Joint video-LiDAR generation is essential for multimodal driving world models to simulate dynamic scenes with consistent visual and geometric observations. However, existing approaches either compromise modality-specific modeling through shared generative backbones or limit cross-modal interaction by relying on intermediate scene representations. We propose LandV, an asymmetric dual-stream multimodal world model for autonomous driving that preserves modality-specific LiDAR and Video generation while enabling effective cross-modal interaction through explicit constraints on geometric correspondences. Specifically, our LandV employs dedicated generative streams tailored to the characteristics of each modality, with a lightweight, VAE-free LiDAR branch and a Local Geometry Refinement (LGR) head for fine-grained geometric modeling. To effectively coordinate the two streams, our LandV presents geometry-guided bidirectional cross-attention for efficient cross-modal interaction and an Adaptive Reciprocal Alignment (ARA) loss to ensure cross-modal consistency. A unified benchmark is established on nuScenes covering generation quality, video object consistency, and cross-modal geometric alignment for extensive evaluation, where the results demonstrate that our LandV achieves very competitive generation quality for both modalities while substantially improving cross-modal geometric consistency.",
+      "authors": [
+        "Jiasong Feng",
+        "Chen Liu",
+        "Zhanjie Zhang",
+        "Yimeng Li",
+        "Mofan Zhou",
+        "Kun Zhan",
+        "Qilong Wang"
+      ],
+      "published": "2026-11-28T16:11:26Z",
+      "updated": "2026-11-28T16:11:26Z",
+      "url": "https://arxiv.org/abs/2611.38945v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522814+00:00"
+    },
+    "2611.38696": {
+      "id": "2611.38696v1",
+      "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
+      "abstract": "Unmanned Aerial Vehicle (UAV) Vision-and-Language Navigation (VLN) requires agents to autonomously complete navigation tasks in environments following natural language instructions. Existing methods generate action sequences directly from current observations and instructions, lacking modeling of action execution consequences --- before execution, the model can neither anticipate changes in visual state nor evaluate the impact of different candidate sequences on navigation progress, thereby limiting further improvements in navigation performance. To address this, we propose PAWN, a Progress-Aware World Action Model (WAM) for UAV Vision-and-Language Navigation. PAWN introduces a policy head and a world model head built on a shared vision-language backbone: the policy head generates multiple candidate action sequences, while the world model head conditions on each candidate to jointly predict future task progress and future visual latents after execution. At inference time, the candidate with the highest predicted progress is selected for execution, enabling the agent to make anticipatory decisions grounded in expected navigation outcomes before execution. Experiments on AirNav and IndoorUAV demonstrate that PAWN achieves state-of-the-art performance among all compared methods, with ablation studies further validating the independent contribution of each component. Real-world UAV experiments further demonstrate that PAWN can transfer from simulation to the real world without additional fine-tuning, validating its practical deployment feasibility.",
+      "authors": [
+        "Hengxing Cai",
+        "Jinhan Dong",
+        "Changhao Nai",
+        "Yijie Rao",
+        "Jue Hou",
+        "Zanyang Zhong",
+        "Haidong Wang",
+        "Renxin Zhong"
+      ],
+      "published": "2026-11-28T09:46:30Z",
+      "updated": "2026-11-28T09:46:30Z",
+      "url": "https://arxiv.org/abs/2611.38696v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522843+00:00"
+    },
+    "2611.38400": {
+      "id": "2611.38400v1",
+      "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+      "abstract": "Automated vehicles still fail in the long tail of rare and ambiguous situations, where a conservative planner either breaks a rule unsafely or freezes in place. Vision language action models (VLAs) can reason about such scenes, but they are slow, carry no safety guarantee, and lack training data for rare events. We present Patronus, a hybrid neuro-symbolic architecture with an online and an offline part. Online, IRONMAN pairs a deterministic planner and safety layer (TONY) with an asynchronous VLA, Alpamayo 1.5 (JARVIS). JARVIS chooses among trajectories that TONY has already verified, any request outside that set takes effect only if TONY's physics corroborates it, an attentiveness monitor schedules reasoning by scene risk, and an escalation controller resolves deadlocks onboard with short escape sequences executed at creep speed. Offline, Dr.~STRANGE, under development, recreates hard encounters and their counterfactual variations and keeps a reasoning correction for preference fine-tuning only if re-simulation confirms it. IRONMAN runs in closed loop in CARLA with the 10B-parameter VLA live on a single consumer GPU. An audit of 36 episodes (39,207 control ticks) shows where intent and behavior diverge: the veto never triggered, the vehicle executed the default lane-keeping option on 91\\% of ticks, and 23\\% of ticks were spent waiting for an escape plan. We describe the fixes these findings motivate and an evaluation protocol on Bench2Drive.",
+      "authors": [
+        "Meghna Pal"
+      ],
+      "published": "2026-11-28T00:52:10Z",
+      "updated": "2026-11-28T00:52:10Z",
+      "url": "https://arxiv.org/abs/2611.38400v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522865+00:00"
+    },
+    "2611.37909": {
+      "id": "2611.37909v1",
+      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+      "abstract": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training, such as reinforcement learning (RL), remains challenging. RL for end-to-end driving requires exploration in costly sensor simulations to optimize a reward function that specifies only a subset of the desired qualities of driving behavior. In this work, we propose {Pisco Sour}, a post-training recipe for end-to-end driving models that mixes on-policy distillation of a student policy from a privileged RL teacher (Pisco) with human demonstrations (Sour). The teacher is trained with RL in lightweight simulations of bounding boxes and maps, while our distillation in a sensor simulator uses about $700\\times$ fewer environment interactions than training the teacher. Regularizing the distillation with human demonstrations reduces undesired behaviors that the student would otherwise inherit from the teacher's limited observation space and reward function. In AlpaSim, Pisco Sour raises the distance driven per infraction of a 68M-parameter TransFuser from 1.7 to 3.1 km and of the 10B-parameter vision-language-action model FlashDrive from 0.9 to 5.6 km. Pisco gives most of the score gain, and Sour restores human driving norms at equal or higher score.",
+      "authors": [
+        "Daniel Dauner",
+        "Maximilian Igl",
+        "Peter Karkus",
+        "Kashyap Chitta",
+        "Lan Feng",
+        "Yuxiao Chen",
+        "Alexander Naumann",
+        "Jef Packer",
+        "Andreas Geiger",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "published": "2026-11-27T18:50:21Z",
+      "updated": "2026-11-27T18:50:21Z",
+      "url": "https://arxiv.org/abs/2611.37909v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522898+00:00"
+    },
+    "2611.37802": {
+      "id": "2611.37802v1",
+      "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
+      "abstract": "Beam prediction can reduce training overhead for millimeter-wave (mmWave) vehicle-to-infrastructure (V2I) links, but in crowded roadside scenes it is difficult to associate camera and radar evidence with the target vehicle. In this paper, we propose a target-conditioned vision-radar beam prediction framework. First, a first-frame guided target propagation scheme identifies the target vehicle once and propagates this association through the image sequence, including occluded frames. Then, a calibrated image-to-range mapping transfers the propagated box to the radar domain, where it selects local range-angle/range-velocity (RA/RV) windows of the same vehicle. The target masks and local RA/RV windows are fused by a multimodal network for beam prediction. Experiments on DeepSense 6G Scenario 31 show that the proposed propagation misses the target in 0.6% of the test frames and 5.3% of the occluded frames. Consequently, the framework improves distance-based accuracy (DBA) by 0.0358 and Top-1 accuracy by 3.97% over the scene-level baseline and outperforms three image-radar fusion networks.",
+      "authors": [
+        "Junyi Chen",
+        "Zhaohui Huang",
+        "Pengyu Wang",
+        "Xiao Liang",
+        "Tianqi Mao",
+        "Zhaocheng Wang"
+      ],
+      "published": "2026-11-27T17:35:21Z",
+      "updated": "2026-11-27T17:35:21Z",
+      "url": "https://arxiv.org/abs/2611.37802v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522923+00:00"
+    },
+    "2611.37512": {
+      "id": "2611.37512v1",
+      "title": "GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction",
+      "abstract": "Pedestrian Crossing Prediction (PCP) is a critical task for road safety and autonomous driving. Existing research primarily focuses on short-term prediction, typically within a two-second horizon. However, such a limited prediction horizon may not provide sufficient time for autonomous vehicles to anticipate potential risks and react safely. We therefore argue that long-term pedestrian crossing prediction (2+ seconds) is essential. Importantly, long-term prediction is not merely a straightforward extension of existing short-term approaches but introduces fundamentally different challenges. While short-term prediction primarily involves anticipating an imminent action, long-term prediction requires inferring a pedestrian's underlying intentions and future plans. To address this challenge, we propose GLANCE-LT, a novel prompt-based framework for long-term pedestrian crossing prediction. Our key insight is that understanding human planning requires reasoning over behavioral and contextual cues that reveal underlying intentions. Building on this insight, we develop a plug-and-play framework that integrates vision-language models (VLMs) with geometric reasoning to enable long-term crossing prediction. Extensive experiments across multiple benchmark datasets demonstrate the effectiveness of GLANCE-LT, achieving state-of-the-art performance with large performance gain in long-term pedestrian crossing prediction. Code will be released upon acceptance, and the supplementary material is available at https://github.com/Leonardovink/GLANCE-LT-Human-Planning-Aware-Modelling-for-Long-Term-Pedestrian-Crossing-Prediction .",
+      "authors": [
+        "Leonardo Vinkestijn",
+        "Shaodi You"
+      ],
+      "published": "2026-11-27T14:20:17Z",
+      "updated": "2026-11-27T14:20:17Z",
+      "url": "https://arxiv.org/abs/2611.37512v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522948+00:00"
+    },
+    "2611.37358": {
+      "id": "2611.37358v1",
+      "title": "On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs",
+      "abstract": "Aerial robots are increasingly deployed for inspection, surveillance, mapping, environmental monitoring, and search-and-rescue in complex, unstructured environments, where unplanned collisions can lead to significant damage or mission failure. This paper presents the design, control, and experimental evaluation of a soft, reconfigurable shock-absorbing exoskeleton for a quadrotor. Unlike conventional rigid protective structures, the proposed exoskeleton transitions between a compact folded configuration that preserves nominal flight performance and a deployed configuration that surrounds the vehicle and absorbs impact energy, providing protection only when required. To enable autonomous operation, a vision--language model (CLIPSeg) running as an on-demand perception service processes a single onboard RGB camera stream to assess the surroundings and trigger threshold-based deployment of the protective structure when necessary. The finalized design is manufactured and integrated onto a 5-inch quadrotor platform, and its performance is then evaluated through controlled collision flight tests against a static obstacle. Across matched-velocity impacts, deploying the exoskeleton reduces peak impact force by up to 79%, lowers peak acceleration correspondingly, and lengthens the impact duration by 1.4--1.9x, yielding smoother deceleration and reduced mechanical loads on the airframe.",
+      "authors": [
+        "Anna Strikou",
+        "Mario A. V. Saucedo",
+        "Jakub Haluska",
+        "George Nikolakopoulos"
+      ],
+      "published": "2026-11-27T12:30:19Z",
+      "updated": "2026-11-27T12:30:19Z",
+      "url": "https://arxiv.org/abs/2611.37358v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.522973+00:00"
+    },
+    "2611.37282": {
+      "id": "2611.37282v1",
+      "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
+      "abstract": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulative footage, narration, and rapid cuts, while tool occlusions and blur cause single hand detectors to drop frames intermittently. We present a scalable multi-stage curation and annotation methodology for mining egocentric manipulation clips from web videos, together with the ZEGO dataset. Across $\\sim$230M candidate videos queried via $\\sim$900K multilingual search keywords, a sparse preview gate evaluates keyframes via heterogeneous hand-and-face voting prior to full download, discarding $\\sim$96% of deduplicated candidates ($\\sim$4% admitted), followed by decode-level integrity checks and neural shot-boundary partitioning ($\\le$10 s cuts removed). Over 1 Hz streams, our pipeline jointly runs cascaded palm-to-landmark regression and full-frame 2D hand detection, performing same-frame instance association and confidence-weighted 2D keypoint fusion alongside face-hand detachment, dual-track occlusion tolerance, and palm-scale-normalized kinematic trimming. Multimodal large models then inspect ordered frame sequences to reject virtual/CG scenes, vehicle driving, and residual non-first-person angles while generating structured English action, object, tool, and overlay annotations. Controlled ablations show 30.7% to 238.5% higher continuous yield over single detectors. Across 6.66M admitted videos (2.07M hours), front-end curation isolates 314.5K hours of candidates at 89.71% precision ($\\approx$0.54% net yield). ZEGO comprises 5,117,314 $\\ge$1080p clips (39,400.16 hours) from 686,914 videos, including ZEGO-Clean, a 2,583,138-clip (21,018.85-hour) watermark- and subtitle-free single-view subset.",
+      "authors": [
+        "Qiushen Pan",
+        "Haoming Zhao",
+        "Chen Lin",
+        "Song Ran",
+        "Ruicheng Zhong"
+      ],
+      "published": "2026-11-27T11:18:50Z",
+      "updated": "2026-11-27T11:18:50Z",
+      "url": "https://arxiv.org/abs/2611.37282v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523002+00:00"
+    },
+    "2611.37227": {
+      "id": "2611.37227v1",
+      "title": "KROMA: Knowledge-Retaining Online Multimodal Adaptation for 3D Object Detection in Changing Driving Conditions",
+      "abstract": "Autonomous driving requires reliable multimodal 3D object detection under changing environmental conditions. Although online adaptation enables detectors to learn from incoming observations, existing methods struggle to identify and reuse relevant historical knowledge while preserving previously acquired capabilities and retaining useful adaptations. We propose KROMA, a supervised online adaptation framework integrating context-aware knowledge reuse with knowledge-preserving learning. KROMA organizes detector states according to compositional semantic attributes, enabling relevant historical knowledge to be retrieved and reused as conditions evolve. It reactivates retained states for recurring contexts, while selecting suitable historical states for new contexts based on current detection performance. Context-specific residual adaptation and knowledge-preserving mechanisms mitigate knowledge interference, while selective state retention preserves useful updates for future reuse. Extensive experiments demonstrate that KROMA achieves $AP_{3D}^{0.3}$ of 73.55%, outperforming the strongest baselines by 7.7 percentage points, while achieving a favorable accuracy-efficiency trade-off. Further analysis demonstrates its advantages under challenging driving conditions, including heavy snow, foggy mountain roads, and nighttime driving. Our code will be made publicly available.",
+      "authors": [
+        "Ye Tian",
+        "Md Mizanur Rahaman Nayan",
+        "Quanling Zhao",
+        "Tianqi Zhang",
+        "Flavio Ponzina",
+        "Azad Naeemi",
+        "Tajana Rosing"
+      ],
+      "published": "2026-11-27T10:43:39Z",
+      "updated": "2026-11-27T10:43:39Z",
+      "url": "https://arxiv.org/abs/2611.37227v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523028+00:00"
+    },
+    "2611.36793": {
+      "id": "2611.36793v1",
+      "title": "ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks",
+      "abstract": "Semantic communication marks a fundamental evolution for future artificial intelligence (AI)-native wireless networks, replacing bit-level reconstruction with task-oriented information exchange. In vehicular networks, where high mobility and strict latency make raw data exchange prohibitive, transmitting semantic meaning is vital for cooperative driving and safety. However, current systems rarely extend beyond basic semantic encoding and transmission, lacking the autonomous reasoning, multi-agent coordination, and adaptive decision-making needed to support these complex vehicle interactions. In this paper, we propose ARGUS (Agentic Reasoning over Grounded, Unified Semantics), an agentic semantic communication framework for autonomous vehicle networks that integrates large language-based models (LLMs) with neuro-symbolic causal reasoning and adaptive semantic communication into a unified multi-agent architecture. Each vehicle employs a vision-language model (VLM) to transform multimodal sensory observations into compact semantic representations, while an edge-based LLM agent performs semantic reasoning, correlates information across vehicles, and orchestrates cooperative decision-making. To further enhance network efficiency and reliability, the framework incorporates novelty-driven semantic adaptation for bandwidth-aware communication and a neuro-symbolic causal reasoning module for predictive hazard awareness. Compared across diverse baselines, spanning raw sensor transmission, rule-based semantic filtering, and VLM-based methods, ARGUS significantly reduces communication overhead while enhancing perception accuracy. ARGUS reduces average uplink bandwidth by 86%, while raising the hazard-detection rate from 0.69 to 0.88, and 6x higher detection throughput and the lowest end-to-end (E2E) latency.",
+      "authors": [
+        "Shavbo Salehi",
+        "Pedro Enrique Iturria-Rivera",
+        "Medhat Elsayed",
+        "Yigit Ozcan",
+        "Majid Bavand",
+        "Melike Erol-Kantarci"
+      ],
+      "published": "2026-11-27T02:01:06Z",
+      "updated": "2026-11-27T02:01:06Z",
+      "url": "https://arxiv.org/abs/2611.36793v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523054+00:00"
+    },
+    "2611.36445": {
+      "id": "2611.36445v1",
+      "title": "Apollo World: Building Driveable Worlds at Scale",
+      "abstract": "Autonomous driving requires experience with rare and unfamiliar situations, as well as interactions that change in response to the vehicle's actions. Driving logs provide an essential foundation, but each recording captures only one realization of a scene: one route, one set of conditions, and one sequence of interactions. To model how these interactions unfold under different driving decisions, we introduce Apollo World, an agentic multimodal world model for autonomous driving. Apollo World builds an Agentic World in which traffic participants are modeled as interacting AI-driven agents. Each agent pursues its own goal and adapts its behavior to the ego vehicle and other agents. These interactions drive world evolution, while Generative World jointly produces the corresponding multi-view camera and LiDAR observations in causal order. Generation is conditioned on predicted agent states through either layouts or, where reconstructions are available, Gaussian renderings of the reconstructed scene, which provide captured geometry and appearance. Apollo World enables autonomy stacks to explore driving worlds beyond recorded experience through closed-loop interaction, from individual scenarios to continuous virtual rides analogous to complete robotaxi trips. Scenario-level interactions support focused exploration and learning in controlled driving situations; trip-level interactions support training and evaluation through sustained experience as decisions and their consequences unfold over an entire journey.",
+      "authors": [
+        "Chao Ban",
+        "Yangyang Chang",
+        "Kai Cheng",
+        "Yu Guo",
+        "Baicheng Li",
+        "Jixuan Li",
+        "Nengjia Li",
+        "Shuyuan Li",
+        "Shurui Liu",
+        "Ruilin Lu",
+        "Zhongchang Luo",
+        "Linwei Song",
+        "Mai Su",
+        "Hao Sun",
+        "Rihui Sun",
+        "Xiaolin Sun",
+        "Yufan Sun",
+        "Aoze Wang",
+        "Xingshuo Wang",
+        "Dong Wu",
+        "Huaxing Yang",
+        "Jing Yang",
+        "Weifeng Yao",
+        "Jin Yu",
+        "Jingni Yuan",
+        "Qishi Zhang",
+        "Baozhu Zhao",
+        "Mingze Zhao",
+        "Liang Wang",
+        "Ze Yang"
+      ],
+      "published": "2026-11-26T17:34:23Z",
+      "updated": "2026-11-26T17:34:23Z",
+      "url": "https://arxiv.org/abs/2611.36445v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523102+00:00"
+    },
+    "2611.35184": {
+      "id": "2611.35184v1",
+      "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka",
+      "abstract": "Most autonomous driving systems are developed and evaluated on data from structured roads where traffic keeps to marked lanes. South Asia holds around 25.4% of the world's population, and its urban traffic often mixes cars, buses, CNG auto-rickshaws, cycle rickshaws, motorcycles and pedestrians on dense, heterogeneous and frequently unmarked roads. Perception and planning for such traffic can only be trained and tested on 3D data that records where every road user is and how it moves. There are comparatively few 3D driving datasets that capture this type of traffic and the interactions that occur within it. We present DhakaSense, a multimodal driving dataset and benchmark collected in Dhaka, Bangladesh, covering 14 h 35 min of driving across 175 scenes from afternoon into dusk. A low-cost sensor rig combines a Livox Mid-360 LiDAR, stereo depth cameras, six RGB cameras and post-processed GNSS/INS ego pose. The released sequences include 3D bounding boxes, per-point labels and instance identities across an 8-class taxonomy, with CNG auto-rickshaws and cycle rickshaws represented as distinct categories. The data are annotated by a semiautomatic pipeline that combines a COCO detector, a regionally fine-tuned detector and foundation-model segmentation lifted into the LiDAR point cloud. The benchmark covers 3D detection, point segmentation, odometry, localization, depth and occupancy, with every result reported per traffic-density level. In the initial baselines, detection accuracy varies with the distribution of keyframes across traffic conditions, while LiDAR odometry maintains metre-level error over kilometre-scale sequences. The dataset, collection rig, annotation pipeline and evaluation protocol are released to support further study of autonomous driving in South Asian urban environments.",
+      "authors": [
+        "Mollah Md Saif",
+        "Hironmoy Roy Rudra",
+        "Zamiul Rashid",
+        "Debjoty Bhowmik",
+        "MD Rafid Khan",
+        "Md Golam Rabiul Alam",
+        "Md. Khalilur Rhaman"
+      ],
+      "published": "2026-11-25T20:16:38Z",
+      "updated": "2026-11-25T20:16:38Z",
+      "url": "https://arxiv.org/abs/2611.35184v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523132+00:00"
+    },
+    "2611.35159": {
+      "id": "2611.35159v1",
+      "title": "EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving",
+      "abstract": "Mining large-scale driving logs plays a key role in the development and evaluation of models for autonomous driving. Multimodal embedding models are an attractive solution for this task, directly embedding raw video clips into a shared semantic latent space, allowing for straightforward semantic search. However, existing models primarily support conventional modalities, leaving critical autonomous driving sensor modalities, such as LiDAR and radar, unsupported. To address this gap, we introduce EmbedAnythingAV, the first demonstration of how to extend a general-purpose embedding model to novel LiDAR, radar and ego trajectory modalities for autonomous driving. Building on Qwen3-VL-Embedding, we extend its architecture with dedicated LiDAR and radar processing streams, leveraging modality-specific encoders and tokenization schemes to generate ingestible point cloud representations for the model backbone. Ego trajectories are incorporated through an engineered template structure that transforms the trajectories into a text sequence that is compatible with the existing text encoder. To accommodate differing levels of language supervision within driving data, we investigate two training strategies for EmbedAnythingAV: supervised contrastive learning, in which new modalities are directly supervised with text descriptions, and video-mediated contrastive learning, in which video is exploited as a bridge modality through LiDAR-video and radar-video contrastive learning. To evaluate our model's capabilities, we construct two retrieval benchmarks from the nuReasoning and CASCADE datasets, supporting text-to-video, text-to-LiDAR, text-to-trajectory, and text-to-radar retrieval. On these benchmarks, we demonstrate (1) successful semantic retrieval of the novel sensor modalities and (2) improvement over the video-only baseline using a linear late fusion scheme to combine multiple modality embeddings.",
+      "authors": [
+        "Philip Jacobson",
+        "Xin Ye",
+        "Jiaming Liu",
+        "Sungheon Park",
+        "Xinyue Wang",
+        "Zhen Li",
+        "Yimeng Zhang",
+        "Burhan Yaman"
+      ],
+      "published": "2026-11-25T19:42:19Z",
+      "updated": "2026-11-25T19:42:19Z",
+      "url": "https://arxiv.org/abs/2611.35159v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523161+00:00"
+    },
+    "2611.35146": {
+      "id": "2611.35146v1",
+      "title": "HESTIA: Temporally Consistent 3D Annotation of Dense Urban Traffic with Vision Language Verification",
+      "abstract": "Hand labeling 3D boxes for dense traffic is slow, and South Asian traffic adds vehicle classes unknown to pub- lic detectors. We present HESTIA, an annotation pipeline that decides in camera images which objects exist and lets LiDAR place them. Two merged 2D detectors, a bearing gate, Segment Anything Model (SAM) tracking and a blind vision language model (VLM) verifier produce masks and tracks. A lift, a box refiner, temporal fusion and a yaw model turn them into 3D boxes. The refiner and yaw model are trained on Waymo Open labels. On the nuScenes train split the HESTIA pseudo labels reach 0.337 eight class mean average precision (mAP). VESPA trains on no label and re- ports 0.110 there, and every box of both labelers carries a confidence score of one. A CenterPoint 3D detector trained on these labels scores 0.664 class agnostic mAP, against 0.530 with VESPA labels. On nuScenes val the smoothing of temporal fusion raises tracking accuracy AMOTA from 0.340 to 0.365. The second 2D detector is a YOLO11x fine tuned on South Asian road datasets and adds cycle rickshaws and auto rickshaws. The VLM verifier is fine tuned on driving and South Asian datasets. We release DHAKA200 with our 3D boxes and instance masks. It holds two hundred Dhaka scenes in nuScenes format. Every city that a self-driving or driver-assist system enters brings its own traffic mix and vehicle types. An automatic 3D labeler lets a team build training data for that city without months of hand labeling.",
+      "authors": [
+        "Zamiul Rashid",
+        "Mollah Md Saif",
+        "Hironmoy Roy Rudra",
+        "Debjoty Bhowmik",
+        "Md. Rafid Khan",
+        "Shahriar Hossain",
+        "Md Khalilur Rhaman",
+        "Md. Golam Rabiul Alam"
+      ],
+      "published": "2026-11-25T19:35:23Z",
+      "updated": "2026-11-25T19:35:23Z",
+      "url": "https://arxiv.org/abs/2611.35146v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-01T04:22:29.523190+00:00"
     }
   },
   "history": {
@@ -6087,6 +6434,159 @@
       "papers": [],
       "synthesis": {},
       "usage": {}
+    },
+    "actions-46575172757": {
+      "created_at": "2026-12-01T04:22:28.515151+00:00",
+      "papers": [
+        {
+          "id": "2611.36445v1",
+          "contribution": "Introduces Apollo World, an agentic multimodal world model for autonomous driving that simulates multi-agent interactions, generating multi-view camera and LiDAR observations conditioned on predicted agent states.",
+          "limitation": "Details on adaptability to unseen scenarios or real-time performance are not specified in the abstract.",
+          "gap": "Potential gap in generalization to highly dynamic and novel driving scenarios beyond recorded data."
+        },
+        {
+          "id": "2611.36793v1",
+          "contribution": "Proposes ARGUS, an agentic semantic communication framework integrating vision-language models, large language models, and neuro-symbolic reasoning for efficient, predictive, and cooperative autonomous vehicle network communication.",
+          "limitation": "The extent of real-world deployment and robustness under extreme network conditions is not discussed explicitly.",
+          "gap": "Lack of elaboration on limits under diverse vehicular mobility and heterogeneous network environments."
+        },
+        {
+          "id": "2611.38945v1",
+          "contribution": "Presents LandV, an asymmetric dual-stream multimodal world model that preserves modality-specific generations for LiDAR and video while enforcing geometric consistency via cross-attention and alignment losses.",
+          "limitation": "Evaluations limited to nuScenes benchmark; scalability and real-time applicability not detailed in abstract.",
+          "gap": "Possible gaps in handling diverse sensor failures and extreme environmental changes impacting generation quality."
+        },
+        {
+          "id": "2611.38400v1",
+          "contribution": "Develops Patronus, a hybrid neuro-symbolic architecture combining deterministic planning, safety layers, and asynchronous vision-language models for agentic driving in rare, ambiguous scenarios with online and offline components.",
+          "limitation": "System evaluation limited to CARLA simulator and audit on 36 episodes; real-world transferability details sparse.",
+          "gap": "Unclear how well the approach scales to large-scale or highly dynamic environments and different traffic contexts."
+        },
+        {
+          "id": "2611.37909v1",
+          "contribution": "Proposes Pisco Sour, a post-training method combining on-policy distillation from an RL teacher and human demonstrations to improve end-to-end driving models, enhancing closed-loop stability and driving norms.",
+          "limitation": "Relies on a privileged RL teacher and human data; generalization to diverse real-world conditions remains uncertain.",
+          "gap": "May lack robustness to edge cases unseen in RL or human demonstration data or requiring longer planning horizons."
+        },
+        {
+          "id": "2611.37512v1",
+          "contribution": "Introduces GLANCE-LT, a prompt-based framework integrating vision-language models with geometric reasoning to perform long-term (>2s) pedestrian crossing prediction by reasoning about human planning and intentions.",
+          "limitation": "Focused on pedestrian crossing prediction; multi-agent interactions and continuous driving contexts not addressed in detail.",
+          "gap": "Unclear how this approach integrates with vehicle decision-making or scales to complex traffic scenarios beyond pedestrian crossing."
+        },
+        {
+          "id": "2611.37227v1",
+          "contribution": "Proposes KROMA, an online adaptation framework for multimodal 3D object detection in changing driving conditions, employing context-aware knowledge reuse and knowledge-preserving learning for improved robustness.",
+          "limitation": "Requires supervised adaptation and semantic attribute organization; effectiveness under rapid unseen condition shifts uncertain.",
+          "gap": "Gap in autonomous unsupervised adaptation strategies for multimodal detection in highly dynamic environments."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal integration combining vision, LiDAR, radar, and language models enriches autonomous driving perception and world modeling.",
+            "uncertainty": "Optimal fusion strategies and scalability to real-time systems remain areas for investigation.",
+            "evidence_ids": [
+              "2611.36445v1",
+              "2611.38945v1",
+              "2611.35159v1",
+              "2611.36793v1"
+            ]
+          },
+          {
+            "finding": "Agentic or goal-driven architectures that model interactive agents and reasoning improve the simulation of complex traffic dynamics and cooperative decision-making.",
+            "uncertainty": "The robustness of such agentic systems under diverse, real-world traffic conditions is not fully validated.",
+            "evidence_ids": [
+              "2611.36445v1",
+              "2611.36793v1",
+              "2611.38400v1"
+            ]
+          },
+          {
+            "finding": "Combining learning-based approaches (e.g., RL, vision-language models) with modular, symbolic, or knowledge-preserving components aids in explainability and safe behavior in rare or ambiguous driving scenarios.",
+            "uncertainty": "Balancing responsiveness, computation overhead, and safety guarantees in large-scale deployment is not completely addressed.",
+            "evidence_ids": [
+              "2611.38400v1",
+              "2611.37909v1",
+              "2611.37512v1",
+              "2611.37227v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "LandV preserves specialized generative streams per modality while Apollo World jointly generates multimodal observations conditioned on agent states; LandV focuses on modality-aligned synthesis, Apollo World on multi-agent interaction.",
+            "limitation": "Neither approach details handling of rare edge cases or unexpected sensor failures explicitly.",
+            "evidence_ids": [
+              "2611.36445v1",
+              "2611.38945v1"
+            ]
+          },
+          {
+            "comparison": "ARGUS uses LLM-based neuro-symbolic reasoning for semantic communication and cooperative driving decisions; Patronus combines deterministic planning with asynchronous vision-language models for rare scenario safety, focusing on online-offline hybrid reasoning.",
+            "limitation": "Real-world scalability and continuous safety validation under network and environment variability require further assessment.",
+            "evidence_ids": [
+              "2611.36793v1",
+              "2611.38400v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can integrating agentic world models with neuro-symbolic reasoning enhance explainable cooperative decision-making in multimodal autonomous driving?",
+            "hypothesis": "Combining Apollo World's agentic interactions with ARGUS's neuro-symbolic LLM reasoning will improve safety and explanation quality under dynamic scenarios.",
+            "method": "Integrate Apollo World's multimodal world model with ARGUS's neuro-symbolic semantic communication framework for end-to-end cooperative driving.",
+            "datasets": "nuScenes, Apollo World scenarios, ARGUS semantic driving datasets (unverified).",
+            "baselines": "Apollo World, ARGUS standalone, modular fusion variants.",
+            "metrics": "Detection accuracy, hazard-detection rate, communication overhead, explanation fidelity.",
+            "compute": "Edge server with GPU for LLMs; onboard vehicle compute for multimodal perception; multiple seeds.",
+            "risk": "Complex integration may increase latency; real-world generalization unverified.",
+            "novelty_check": "No supplied paper directly combines multi-agent world modeling with neuro-symbolic semantic communication.",
+            "priority_rationale": "Targets cooperative driving and explainability with multimodal grounding, aligning with emerging trends.",
+            "evidence_ids": [
+              "2611.36445v1",
+              "2611.36793v1"
+            ]
+          },
+          {
+            "question": "Does post-training distillation of RL teachers with human demonstrations improve responsibility and robustness in multimodal end-to-end driving?",
+            "hypothesis": "Pisco Sour's combined distillation approach reduces compounding errors and restores human-driving norms better than RL or imitation alone.",
+            "method": "Train multimodal end-to-end driving models distilling an RL teacher with human data; evaluate closed-loop driving stability.",
+            "datasets": "AlpaSim, driving simulation logs with human demonstrations (unverified).",
+            "baselines": "RL teacher, human imitation, distillation without human data.",
+            "metrics": "Distance per infraction, closed-loop error accumulation, norm compliance.",
+            "compute": "Sensor simulators and graphics-capable GPUs; hundreds of episodes; multiple seeds.",
+            "risk": "RL teacher quality limits student; human data coverage gaps.",
+            "novelty_check": "Unique combination of on-policy RL teacher and human-driven distillation for multimodal driving.",
+            "priority_rationale": "Improves robustness and human-centered norms critical for safe end-to-end driving.",
+            "evidence_ids": [
+              "2611.37909v1"
+            ]
+          },
+          {
+            "question": "Can long-term pedestrian intention modeling via vision-language prompts enhance crossing prediction in multimodal driving systems?",
+            "hypothesis": "GLANCE-LT's planning-aware framework outperforms short-term prediction models by reasoning over behavioral and contextual cues for >2s horizons.",
+            "method": "Integrate GLANCE-LT pedestrian crossing predictions into driving behavior models for anticipatory planning.",
+            "datasets": "Pedestrian crossing benchmarks with multimodal data (unverified).",
+            "baselines": "Short-term crossing prediction models, multimodal baselines without planning awareness.",
+            "metrics": "Prediction accuracy, time horizon, false positive/negative rates.",
+            "compute": "Standard GPUs, moderate training time, multiple seeds.",
+            "risk": "Long-term predictions suffer from increased uncertainty and false alarms.",
+            "novelty_check": "Extends pedestrian crossing with explicit human planning cues using prompt-driven VLMs.",
+            "priority_rationale": "Supports safer driving via anticipatory behavior understanding, relevant for multimodal reasoning.",
+            "evidence_ids": [
+              "2611.37512v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0269488,
+        "status": "completed",
+        "estimated_cost_usd": 0.0062148,
+        "prompt_tokens": 8657,
+        "completion_tokens": 1720
+      }
     }
   },
   "zotero": {
@@ -6557,9 +7057,37 @@
         "2611.31802": {
           "status": "created",
           "item_key": "CUHPWJU9"
+        },
+        "2611.36445": {
+          "status": "created",
+          "item_key": "BPTREHMA"
+        },
+        "2611.36793": {
+          "status": "created",
+          "item_key": "ZACE9FQW"
+        },
+        "2611.37227": {
+          "status": "created",
+          "item_key": "V2BI4QVE"
+        },
+        "2611.37512": {
+          "status": "created",
+          "item_key": "XXJHPSCM"
+        },
+        "2611.37909": {
+          "status": "created",
+          "item_key": "2XG4PKDN"
+        },
+        "2611.38400": {
+          "status": "created",
+          "item_key": "V2E6SIR2"
+        },
+        "2611.38945": {
+          "status": "created",
+          "item_key": "MT5Q58A7"
         }
       },
-      "not_before": 1795901401.964019
+      "not_before": 1796098992.5012262
     }
   }
 }

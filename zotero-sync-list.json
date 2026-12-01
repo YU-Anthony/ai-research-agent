@@ -863,6 +863,55 @@
         "url": "https://arxiv.org/abs/2611.34698",
         "zotero_item_key": "T8XA5UH2",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2611.36445",
+        "title": "Apollo World: Building Driveable Worlds at Scale",
+        "url": "https://arxiv.org/abs/2611.36445",
+        "zotero_item_key": "BPTREHMA",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.36793",
+        "title": "ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks",
+        "url": "https://arxiv.org/abs/2611.36793",
+        "zotero_item_key": "ZACE9FQW",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.37227",
+        "title": "KROMA: Knowledge-Retaining Online Multimodal Adaptation for 3D Object Detection in Changing Driving Conditions",
+        "url": "https://arxiv.org/abs/2611.37227",
+        "zotero_item_key": "V2BI4QVE",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.37512",
+        "title": "GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction",
+        "url": "https://arxiv.org/abs/2611.37512",
+        "zotero_item_key": "XXJHPSCM",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.37909",
+        "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+        "url": "https://arxiv.org/abs/2611.37909",
+        "zotero_item_key": "2XG4PKDN",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.38400",
+        "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+        "url": "https://arxiv.org/abs/2611.38400",
+        "zotero_item_key": "V2E6SIR2",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2611.38945",
+        "title": "LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture",
+        "url": "https://arxiv.org/abs/2611.38945",
+        "zotero_item_key": "MT5Q58A7",
+        "status": "created"
       }
     ]
   }
