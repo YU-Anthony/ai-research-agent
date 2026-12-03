@@ -520,6 +520,38 @@
     "2611.37227": {
       "reported_at": "2026-12-01T04:22:28.515151+00:00",
       "version": "2611.37227v1"
+    },
+    "2611.40897": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2611.40897v1"
+    },
+    "2612.02720": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.02720v1"
+    },
+    "2612.00592": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.00592v1"
+    },
+    "2612.01806": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.01806v1"
+    },
+    "2612.03041": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.03041v1"
+    },
+    "2612.02961": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.02961v1"
+    },
+    "2612.00420": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.00420v1"
+    },
+    "2612.03001": {
+      "reported_at": "2026-12-03T16:13:08.803409+00:00",
+      "version": "2612.03001v1"
     }
   },
   "requests": {
@@ -676,6 +708,13 @@
       "estimated_cost_usd": 0.0062148,
       "prompt_tokens": 8657,
       "completion_tokens": 1720
+    },
+    "actions-47147762807": {
+      "ceiling_usd": 0.0323492,
+      "status": "completed",
+      "estimated_cost_usd": 0.007645600000000001,
+      "prompt_tokens": 11582,
+      "completion_tokens": 1883
     }
   },
   "papers": {
@@ -3127,7 +3166,7 @@
       "updated": "2026-11-29T07:08:58Z",
       "url": "https://arxiv.org/abs/2611.39407v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-01T04:22:29.522736+00:00"
+      "retrieved_at": "2026-12-03T16:13:12.816860+00:00"
     },
     "2611.39156": {
       "id": "2611.39156v1",
@@ -3145,7 +3184,7 @@
       "updated": "2026-11-28T23:21:21Z",
       "url": "https://arxiv.org/abs/2611.39156v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-01T04:22:29.522783+00:00"
+      "retrieved_at": "2026-12-03T16:13:12.816885+00:00"
     },
     "2611.38945": {
       "id": "2611.38945v1",
@@ -3184,7 +3223,7 @@
       "updated": "2026-11-28T09:46:30Z",
       "url": "https://arxiv.org/abs/2611.38696v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-01T04:22:29.522843+00:00"
+      "retrieved_at": "2026-12-03T16:13:12.816962+00:00"
     },
     "2611.38400": {
       "id": "2611.38400v1",
@@ -3238,7 +3277,7 @@
       "updated": "2026-11-27T17:35:21Z",
       "url": "https://arxiv.org/abs/2611.37802v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-01T04:22:29.522923+00:00"
+      "retrieved_at": "2026-12-03T16:13:12.817042+00:00"
     },
     "2611.37512": {
       "id": "2611.37512v1",
@@ -3268,7 +3307,7 @@
       "updated": "2026-11-27T12:30:19Z",
       "url": "https://arxiv.org/abs/2611.37358v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-01T04:22:29.522973+00:00"
+      "retrieved_at": "2026-12-03T16:13:12.817088+00:00"
     },
     "2611.37282": {
       "id": "2611.37282v1",
@@ -3285,7 +3324,7 @@
       "updated": "2026-11-27T11:18:50Z",
       "url": "https://arxiv.org/abs/2611.37282v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-01T04:22:29.523002+00:00"
+      "retrieved_at": "2026-12-03T16:13:12.817116+00:00"
     },
     "2611.37227": {
       "id": "2611.37227v1",
@@ -3424,6 +3463,313 @@
       "url": "https://arxiv.org/abs/2611.35146v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-01T04:22:29.523190+00:00"
+    },
+    "2612.03092": {
+      "id": "2612.03092v1",
+      "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
+      "abstract": "In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions. However, visual degradation can weaken spatial and motion cues in observations, affecting the instruction-following accuracy and trajectory quality of vision-language-action (VLA) models. To mitigate this issue, we draw on cross-frame relationships in visual sequences and introduce the prediction of future correspondence distributions as an auxiliary task for action learning. Our method represents similarities between local features across frames as correspondence distributions, preserving relative similarity information among multiple candidate matches within each neighborhood. The auxiliary prediction objective is jointly optimized with the action prediction objective. We evaluate the method on IndoorUAV-VLA under different types and severity levels of visual degradation. The experimental results show the method's potential for improving indoor UAV control under degraded visual conditions.",
+      "authors": [
+        "Zhouyi Zheng",
+        "Yaoyang Xu",
+        "Hongde Shen",
+        "Xin Ge",
+        "Bi Yuanjie",
+        "Yong-Sheng Huang"
+      ],
+      "published": "2026-12-02T03:51:53Z",
+      "updated": "2026-12-02T03:51:53Z",
+      "url": "https://arxiv.org/abs/2612.03092v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816368+00:00"
+    },
+    "2612.03041": {
+      "id": "2612.03041v1",
+      "title": "Intent Makes the Difference: Intention Diffusion for Action Anticipation",
+      "abstract": "Action anticipation predicts future actions from partially observed videos. Because observations are limited, it requires inferring hidden intentions, leading to two uncertainties: (1) observation-level uncertainty from partial or noisy visual evidence, and (2) intention-level uncertainty because the same observation can imply multiple plausible future intentions. Prior work largely models only observation-level uncertainty, limiting long-horizon anticipation where unobserved, evolving intentions drive behavior. We introduce IntenDiff, a hierarchical diffusion framework that explicitly models intention-level uncertainty via sub-intentions: temporally evolving short-term intentions that bridge the video's global intention and future actions. (1) Sub-Intention Diffusion starts from the global intention and stochastically samples sub-intention embeddings over time in a label-free manner. We ground these embeddings in language by co-fine-tuning with a vision-language model (VLM) using a contrastive alignment loss, producing multiple, linguistically coherent hypotheses beyond the visible frames. (2) Action Diffusion generates actions conditioned on sampled sub-intentions via uncertainty-aware conditioning, adaptively assigning higher weight to time segments where sub-intentions remain aligned with the global intention. By jointly capturing intention-level and observation-level uncertainty, IntenDiff yields intention-consistent and robust long-horizon predictions under partial observability. Empirically, IntenDiff achieves consistent gains across six benchmarks, advancing the state-of-the-art.",
+      "authors": [
+        "Seulgi Kim",
+        "Mohit Prabhushankar",
+        "Ghassan AlRegib"
+      ],
+      "published": "2026-12-02T02:59:16Z",
+      "updated": "2026-12-02T02:59:16Z",
+      "url": "https://arxiv.org/abs/2612.03041v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816413+00:00"
+    },
+    "2612.03001": {
+      "id": "2612.03001v1",
+      "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+      "abstract": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments. Existing hierarchical approaches often rely on dense oracle guidance or auxiliary object detectors, limiting navigation autonomy and potentially creating semantic gaps between multimodal perception and action. To address these limitations, we propose AeroVLA, a minimalist end-to-end vision-language-action framework. First, we introduce a dual-view perception strategy that reduces visual redundancy while preserving cues for forward navigation and precise grounding. Second, to improve navigation autonomy, we replace step-by-step oracle guidance with fuzzy hints that convey the approximate relative direction of the target. Finally, we unify continuous 3-degree-of-freedom kinematic commands and an intrinsic landing signal in a single control space, allowing the policy to decide when to stop without an external object detector. On TravelUAV, AeroVLA performs well in seen environments and shows strong generalization to unseen maps. We further examine the empirical basis of directional hint design, compare hint granularities and representations in closed loop, and probe policy attention and responses to textual edits. A Q8-quantized policy deployed on a Jetson Orin NX achieves an inference rate of 1.17 Hz, with real-world trials providing preliminary evidence of sim-to-real transfer without real-world fine-tuning.",
+      "authors": [
+        "Peng Xu",
+        "Chengcheng Wang",
+        "Linbo Wang",
+        "Xiaoheng Deng",
+        "Shaohua Wan"
+      ],
+      "published": "2026-12-02T02:17:11Z",
+      "updated": "2026-12-02T02:17:11Z",
+      "url": "https://arxiv.org/abs/2612.03001v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816443+00:00"
+    },
+    "2612.02961": {
+      "id": "2612.02961v1",
+      "title": "ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis",
+      "abstract": "Scene reconstruction and novel view synthesis enable realistic sensor simulation for autonomous driving, where radar is particularly valuable for its robustness in adverse weather. However, building a reusable radar scene representation is challenging because raw measurements entangle static scene geometry with imaging effects, including motion distortion and structured artifacts. We introduce ExRaGS, an end-to-end Gaussian splatting framework that explains radar observations through a unified forward model of direct-return formation and structured artifact generation. Our differentiable beamwise Gaussian rasterizer accounts for intra-scan motion and FMCW range shifts, allowing a shared scene geometry to explain direct returns across varying acquisition conditions. Within each beam, we model receiver saturation and repeated echoes from the same projected Gaussians via artifact propensities, linking artifact patterns to persistent scene sources rather than absorbing them into the underlying geometry. On Boreas and Oxford Radar RobotCar, ExRaGS achieves state-of-the-art performance in both held-out view synthesis and geometric reconstruction, and improves PSNR by $2.17$ and $2.28\\,\\text{dB}$ over RadarSplat, respectively, when revisiting scenes without further optimization. Evaluations on our real-world recordings further validate consistent scene-level map reuse across distinct trajectories and driving speeds.",
+      "authors": [
+        "Shuocheng Yang",
+        "Zikun Xu",
+        "Jiahao Wang",
+        "Jianqiang Wang",
+        "Shaobing Xu"
+      ],
+      "published": "2026-12-02T01:17:38Z",
+      "updated": "2026-12-02T01:17:38Z",
+      "url": "https://arxiv.org/abs/2612.02961v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816469+00:00"
+    },
+    "2612.02720": {
+      "id": "2612.02720v1",
+      "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+      "abstract": "Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged self-distillation framework that uses critiques of a model's failures as privileged supervision for trajectory-producing VLAs. After pretraining a driving VLA, we mine poor trajectory predictions and generate textual critiques with a VLM critic that diagnose each error using the ground-truth trajectory. We use the failed trajectory and critique as privileged context for a teacher, then distill its behavior into a student that receives only deployment-time inputs. To prevent the teacher from over-relying on information unavailable to the student, we introduce a privileged information bottleneck that regularizes it toward the original unprivileged VLA. We find that the most accurate privileged teacher is not the best distillation target, revealing a trade-off between exploiting corrective feedback and preserving distillability. Compared with continued supervised training, standard self-distillation, and variants without informative feedback, our method substantially improves downstream driving metrics. On the WOD-E2E benchmark, CritiqueWheel achieves state-of-the-art rater feedback score; on NAVSIM benchmarks, it improves pseudo-closed-loop planning across multiple VLA backbones and continues to improve over repeated cycles of failure mining. Our results demonstrate that self-distilling corrective critiques can turn privileged information available only during training into improved deployment-time policies, while showing that controlling teacher reliance on this information is important for effective transfer.",
+      "authors": [
+        "Milan Ganai",
+        "Brett Barkley",
+        "Katie Luo",
+        "Dragomir Anguelov",
+        "Mingxing Tan",
+        "Payam Nikdel",
+        "Kaylee Burns"
+      ],
+      "published": "2026-12-01T20:30:08Z",
+      "updated": "2026-12-01T20:30:08Z",
+      "url": "https://arxiv.org/abs/2612.02720v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816500+00:00"
+    },
+    "2612.02033": {
+      "id": "2612.02033v1",
+      "title": "Multimodal ISAC: Principles, Simulation, and Design Lessons",
+      "abstract": "Multimodal integrated sensing and communication (ISAC) combines wireless measurements with observations from complementary sensors to inform decisions about the physical world. An additional modality is useful when it resolves relevant uncertainty before an action. Visibility, calibration, and processing delays shape that value. Acquisition, computation, and transport determine its cost. Connecting these factors is essential for systems that must sense, communicate, and act in changing environments. This article develops three tests: resolve ambiguity, arrive in time, and justify cost. An Isaac Sim--Sionna workflow aligns camera and radio observations for consistent comparisons. An unmanned aerial vehicle tracking study examines visibility, delay, calibration, and reporting quality. The results show why tracking gains and radio acquisition savings must be evaluated together with report correctness. Research directions connect these design principles to multimodal ISAC for physical artificial intelligence.",
+      "authors": [
+        "Xingqin Lin"
+      ],
+      "published": "2026-12-01T15:31:32Z",
+      "updated": "2026-12-01T15:31:32Z",
+      "url": "https://arxiv.org/abs/2612.02033v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816519+00:00"
+    },
+    "2612.01806": {
+      "id": "2612.01806v1",
+      "title": "Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs",
+      "abstract": "Autoregressive vision-language-action (VLA) models enable expressive trajectory planning for autonomous driving. However, sequential action-token generation introduces substantial inference latency. Our observations reveal opportunities for acceleration: near-term waypoints admit inexpensive motion-based approximation, while lightweight contextual prediction and conversion from action tokens to physical coordinates incur little overhead. Motivated by these findings, this paper proposes Trailblazer, a speculative decoding framework in which a lightweight draft acts as a trailblazer, charting a candidate trajectory for the frozen autoregressive driving VLA to verify and complete. A compact draft head reuses multimodal prefill features and ego-motion inputs, combining a kinematic prior with learned coordinate residuals to predict all waypoints jointly. The head is supervised by trajectories generated through the frozen target's per-step Top-1 token selection, encouraging agreement with its planning behavior. The target evaluates the proposal in a single parallel verification pass, and geometric comparison in metric waypoint space determines the longest acceptable prefix. The target then completes the remaining trajectory without further drafting. Experiments on nuScenes achieve 2.17x and 2.89x decoding speedups on OpenDriveVLA-0.5B and the Qwen3-VL-4B driving policy trained with R&B-EnCoRe (trajectory-only), respectively. End-to-end speedups are 1.65x and 2.73x, with small changes in waypoint L2 error and collision rate.",
+      "authors": [
+        "Haibo Hu",
+        "Lianming Huang",
+        "Qiao Li",
+        "Chun Jason Xue"
+      ],
+      "published": "2026-12-01T13:39:01Z",
+      "updated": "2026-12-01T13:39:01Z",
+      "url": "https://arxiv.org/abs/2612.01806v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816544+00:00"
+    },
+    "2612.01351": {
+      "id": "2612.01351v1",
+      "title": "Focus then Discriminate: Discrepancy-Guided Visual Refinement for Multi-modal Vehicle Re-Identification",
+      "abstract": "Multi-modal vehicle re-identification aims to integrate complementary information from different modalities to retrieve images of the same vehicle. Although existing methods use vehicle descriptions generated from predefined attribute templates to focus model attention on vehicle foregrounds, they do not adequately account for the substantial overlap among template-based descriptions of different vehicle identities. Such overlap may bias models toward learning foreground visual features shared across identities, leading them to overlook the discriminative details essential for identifying individual vehicles. To address this issue, we propose Discrepancy-Guided Visual Refinement (DGVR), a framework comprising two synergistic modules. Foreground-Guided Feature Refinement (FGFR) combines foreground and background descriptions generated by vision-language models to localize vehicle regions and refine global visual representations by suppressing background interference and enhancing foreground information. Discrepancy-Guided Detail Learning (DGDL) exploits discrepancies between visual and sentence-level attention distributions over vehicle foregrounds to enhance identity-discriminative visual details insufficiently emphasized by template-based descriptions. Experiments on three multi-modal benchmarks show that DGVR achieves competitive retrieval performance compared with existing methods.",
+      "authors": [
+        "Changwei Peng",
+        "Tong Ding",
+        "Guangyu Huo",
+        "Yongxiang Li",
+        "Xu Wang",
+        "Yuan Sun",
+        "Chao Su"
+      ],
+      "published": "2026-12-01T09:19:36Z",
+      "updated": "2026-12-01T09:19:36Z",
+      "url": "https://arxiv.org/abs/2612.01351v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816574+00:00"
+    },
+    "2612.01211": {
+      "id": "2612.01211v1",
+      "title": "FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation",
+      "abstract": "In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them. Recent memory-based hierarchical approaches retrieve candidate landmark locations from memory and use a planner to select successive targets. However, several locations may match the same landmark description, so the planner must assess whether flying to each candidate would satisfy the instruction. If the UAV moves on after arrival without checking whether its flight followed the instruction, an incorrect choice can lead to further navigation errors. We propose FaB-Fly, a zero-shot hierarchical navigation framework that uses Foresight to select targets and Backtracking to recover from incorrect target choices. Foresight uses a video world model to generate a flight video for each candidate, based on the current observation and a candidate-specific movement instruction. A multimodal large language model compares the predicted videos against the corresponding part of the navigation instruction to select the target. After execution, Backtracking evaluates the observed flight against the same part of the instruction. If the observed flight does not match that part, the UAV returns to the previous decision point and retries with another candidate. Experiments on AerialVLN-S and AerialVLN-Fine show that FaB-Fly outperforms baseline methods in success rate. Further analyses confirm the effectiveness of both Foresight and Backtracking, and show a favorable trade-off between performance and computation time.",
+      "authors": [
+        "Masanari Oi",
+        "Taiki Miyanishi",
+        "Nakamasa Inoue",
+        "Daisuke Oba",
+        "Naoaki Okazaki"
+      ],
+      "published": "2026-12-01T07:51:22Z",
+      "updated": "2026-12-01T07:51:22Z",
+      "url": "https://arxiv.org/abs/2612.01211v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816602+00:00"
+    },
+    "2612.00716": {
+      "id": "2612.00716v1",
+      "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning",
+      "abstract": "Occupancy-based world models connect three-dimensional scene understanding with future prediction and planning for autonomous driving. Current methods have two limitations: limited perception quality leaves scene initialization incomplete, while the lack of explicit local rigidity constraints permits structural drift during prediction. We propose EvoGauss a multimodal structured Gaussian evolution world model that addresses scene initialization and predictive consistency within a unified framework. EvoGauss reuses semantic Gaussians and encoder features from camera--LiDAR perception, then recurrently evolves scene geometry and semantics together with ego-trajectory prediction. We further design a local consistency training objective that penalizes relative-distance changes within reliable source neighborhoods while allowing common translation and rotation. On Occ3D-nuScenes, EvoGauss achieves state-of-the-art performance among the compared sensor-input world models, with 33.54\\% mean mIoU and 57.38\\% mean IoU over 1/2/3\\,s under camera-mask evaluation at 9.21 FPS on a single RTX 4090.",
+      "authors": [
+        "Kanglin Ning",
+        "Xingtao Wang",
+        "Wenrui Li",
+        "Kaiyuan Dong",
+        "Yu Gong",
+        "Xiaopeng Fan"
+      ],
+      "published": "2026-12-01T01:55:28Z",
+      "updated": "2026-12-01T01:55:28Z",
+      "url": "https://arxiv.org/abs/2612.00716v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816626+00:00"
+    },
+    "2612.00592": {
+      "id": "2612.00592v1",
+      "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+      "abstract": "Models of human driver behavior support the development and testing of advanced driver assistance and automated driving systems, from interaction-aware planning to safety validation in simulation. Drift-diffusion models (DDMs), which describe decision-making as the accumulation of noisy evidence, are a promising tool for modeling human drivers' decisions and response times across a variety of safety-critical traffic scenarios. However, existing driving DDMs typically derive evidence from a single source and assume that drivers continuously perceive all relevant information. This limits the application of DDMs to scenarios such as highway merging, where drivers must switch their gaze between the side mirror (which conveys the kinematics of the target-lane vehicle) and the front view (which conveys the remaining time in the merging lane). This paper presents a novel DDM that incorporates gaze as an input to the driver's decision-making process. In our model, the drift rate is jointly determined by two evidence sources, with a gaze-gating mechanism that weights each source according to whether it is currently attended. We evaluate the model on the Now-or-Never dataset, which contains over 8,600 human highway merging decisions from a video-based eye-tracking experiment. The proposed model outperforms simpler variants in capturing the joint distributions of decisions and response times, and explains the empirical observation that, under time pressure, reduced mirror glancing is associated with more assertive merging decisions. These findings highlight the importance of accounting for visual attention in models of driver decision-making, and pave the way for gaze-aware driver models that support the development and testing of ADAS and ADS in scenarios with divided attention.",
+      "authors": [
+        "Muhammad Akmal Mohammed Zaffir",
+        "Takahiro Wada",
+        "Arkady Zgonnikov"
+      ],
+      "published": "2026-12-01T00:11:30Z",
+      "updated": "2026-12-01T00:11:30Z",
+      "url": "https://arxiv.org/abs/2612.00592v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816653+00:00"
+    },
+    "2612.00548": {
+      "id": "2612.00548v1",
+      "title": "CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis",
+      "abstract": "Urban cameras (traffic surveillance or in-vehicle dashcams) generate vast amounts of footage, creating a need for reusable representations that support retrieval and localization of new concepts without repeatedly processing the archive. Current methods either run over the archive again for each new question, or use image-level embeddings for retrieval only. CityPedia encodes each frame once into a sparse, spatially resolved visual encyclopedia that supports later queries without rerunning the image encoder. A sparse autoencoder decomposes patch tokens from a frozen vision-language model (VLM) into recurring visual atoms learned without labels. Visual examples connect these atoms to the concepts analysts wish to name and study. Given a few masked exemplars, a sparse head learns a weighted combination of atoms for each concept, while an atom co-occurrence graph improves exemplar efficiency. On three public urban datasets, CityPedia supports concept grounding and outperforms zero-shot retrieval using the same VLM's pooled embeddings on single-class and composite queries. On large-scale real-world footage from New York City traffic cameras, CityPedia enables urban analyses corroborated by third-party records and expert assessment, demonstrating the utility of its reusable representation for exploring city-scale visual archives.",
+      "authors": [
+        "Ruixuan Zhang",
+        "Juexiao Zhang",
+        "Zerun Liu",
+        "Kaan Ozbay",
+        "Chen Feng"
+      ],
+      "published": "2026-11-30T23:31:33Z",
+      "updated": "2026-11-30T23:31:33Z",
+      "url": "https://arxiv.org/abs/2612.00548v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816677+00:00"
+    },
+    "2612.00510": {
+      "id": "2612.00510v1",
+      "title": "Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study",
+      "abstract": "Recognizing the improvements that online self-improvement can bring to edge artificial intelligence (AI) agents, this article explores its integration with heterogeneous edge-cloud hardware, focusing on potential applications and challenges. Online self-improvement, with its capabilities of learning from deployment experience and adapting to individual users, improves various applications when combined with edge AI, such as personal assistants on phones and computers and fleets of vehicles and robots. Despite these promising applications, online self-improvement on heterogeneous hardware faces several challenges, such as each class of edge hardware and inference engine, called a tier, executing a different numerical copy of the same policy, learning from a family of behavior policies, as well as slow delivery of updates to low-bit tiers. To address these challenges, we propose a precision-aware framework, termed TIERFLOW (Twin-Informed Execution-aware Reinforcement learning with Frozen-grid Low-bit Online Weight delivery), to keep the policy that every tier executes close to the learner. By keeping a twin of each tier, an exact copy of its low-bit weights, at the learner and freezing each tier's quantization grid, the framework trains on the policy each tier actually runs and ships only what has changed, which stabilizes online learning and reduces delivery time and traffic. In a case study of self-improving multimodal agents on an edge-cloud testbed, TIERFLOW is then compared end to end with requantize-and-ship and adapter-based pipelines and achieves the highest task success on every tier with the least update traffic. Finally, we outline open research directions for self-improving AI agents on heterogeneous hardware.",
+      "authors": [
+        "Beining Wu",
+        "Zihao Ding",
+        "Jun Huang"
+      ],
+      "published": "2026-11-30T23:01:24Z",
+      "updated": "2026-11-30T23:01:24Z",
+      "url": "https://arxiv.org/abs/2612.00510v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816703+00:00"
+    },
+    "2612.00420": {
+      "id": "2612.00420v1",
+      "title": "A Vision for Hierarchical World Models for City-Scale Intelligence",
+      "abstract": "Cities are observed through vehicle cameras, roadside sensors, aerial platforms, and mobility records, yet these diverse sources rarely provide a unified view of how local events influence the wider urban system. World models offer a promising approach by learning predictive representations of an environment to support future decisions. However, extending them from individual vehicles or scenes to an entire city requires more than increasing model size: observations, interactions, and decisions must be coordinated across different spatial and temporal scales. We propose a vision of hierarchical world models (HWMs), a framework that organizes specialized world models across local sites, districts, and city-wide systems. Each model in the hierarchy follows an encode-predict-utilize process at its own temporal scale, sharing compact predictive representations with higher levels while receiving broader context and decision objectives from above. The framework addresses latent alignment, temporal coordination, and the feasibility of higher-level decisions through predictive rollouts. Using an illustrative example of two intersections, we argue why accurate local predictions alone may be insufficient for coordinated decisions across the urban network. We further discuss some open problems in the realization of hierarchical world models. This is a vision paper that establishes a structured foundation for multimodal urban state representation and hierarchical decision-making, providing a concrete research scope toward city-scale intelligence.",
+      "authors": [
+        "Muhammad Shahbaz",
+        "Fazle Rahat",
+        "Saumya Gupta",
+        "Shaurya Agarwal"
+      ],
+      "published": "2026-11-30T21:55:53Z",
+      "updated": "2026-11-30T21:55:53Z",
+      "url": "https://arxiv.org/abs/2612.00420v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816732+00:00"
+    },
+    "2612.00233": {
+      "id": "2612.00233v1",
+      "title": "Visualizing distributions of vehicle trajectories through naturalistic environments",
+      "abstract": "Distributions of vehicle trajectories through mixed urban/rural environments are challenging to visualize for a number of reasons. To assess which candidate visualizations of trajectories might support better task performance across the course of practice, we conducted two online experiments with human participants. In each experiment, participants completed a trajectory interception task in one of five possible visualization conditions. In the first experiment (N=256), after substantial improvements in task performance due to practice, the spaghetti plot and density contour plot slightly out-performed two visualizations that showed a single most likely trajectory, with all four far out-performing a visualization that showed only the start- and end-points for each trajectory. Experiment 2 (N=250) used a more complex version of the task, with results indicating that the spaghetti and density contour visualizations substantially out-performed the others. Taken together, these findings illustrate the advantages of visualizations that explicitly represent the distribution of trajectories, rather than showing only a single most likely trajectory. The surprisingly similar performance of the spaghetti and density contour visualizations following practice suggest that performance differences among distributional displays might be short-lived when participants have the opportunity to learn from iterated task performance with feedback.",
+      "authors": [
+        "Benjamin T. Files",
+        "Laura R. Marusich",
+        "Mark S. Dennison"
+      ],
+      "published": "2026-11-30T19:19:17Z",
+      "updated": "2026-11-30T19:19:17Z",
+      "url": "https://arxiv.org/abs/2612.00233v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816755+00:00"
+    },
+    "2612.00190": {
+      "id": "2612.00190v1",
+      "title": "Large Language and Vision-Language Models as World Models: A Survey",
+      "abstract": "Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation models, and hybrid mixtures of world models; and an application taxonomy covering autonomous driving, embodied robotics, interactive simulation and gaming, and social and agentic simulation. Synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next-token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding.",
+      "authors": [
+        "Azmine Toushik Wasi",
+        "Sadia Tasnim Meem",
+        "Riashat Islam",
+        "Md Rizwan Parvez"
+      ],
+      "published": "2026-11-30T19:03:21Z",
+      "updated": "2026-11-30T19:03:21Z",
+      "url": "https://arxiv.org/abs/2612.00190v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816777+00:00"
+    },
+    "2611.40972": {
+      "id": "2611.40972v1",
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "abstract": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks are developed largely outside the driving domain. To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-wise capability profiling and gated evaluation. We evaluate various vision-language models along with DriveStream-SFT, a supervised reference baseline trained on the benchmark's training split, under a unified streaming protocol. DriveStreamBench tests a basic but necessary capability, and all evaluated models fall short of it; current vision-language models are not yet ready for user-conditioned alerting in driving. Resources are available at https://github.com/AMAP-ML/DriveStreamBench and https://github.com/AMAP-ML/DriveStreamBench/releases.",
+      "authors": [
+        "Yi Wang",
+        "Xin Zhao",
+        "Tian Meng",
+        "Rui Dai",
+        "Chi Zhang",
+        "Cui Tang",
+        "Bingzheng Liu",
+        "Fucheng Wang",
+        "Haopeng Zhang",
+        "Ruidong Ding",
+        "Yang Li",
+        "Kaikui Liu",
+        "Xiangxiang Chu"
+      ],
+      "published": "2026-11-30T11:50:34Z",
+      "updated": "2026-11-30T11:50:34Z",
+      "url": "https://arxiv.org/abs/2611.40972v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816808+00:00"
+    },
+    "2611.40897": {
+      "id": "2611.40897v1",
+      "title": "GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models",
+      "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving, bringing the world knowledge and reasoning of large vision-language models to safety-critical trajectory planning, yet their reliability when cameras blur, darken, or compress remains poorly understood. It is unclear which design choices yield both accuracy and robustness, as methods differ in inputs, training recipes, and evaluation code, while clean benchmark scores reveal little about performance under corruption. We introduce GWMDriveVLA, a unified codebase and benchmark for driving VLAs that natively runs ten VLA families and a world-action reference on NAVSIM, nuScenes, and Bench2Drive, reproduces their reported results, and evaluates all methods with a common image-corruption layer and protocol. Our analysis reveals that ground-truth selection of the best sampled trajectory inflates PDMS by 0.90-1.34 points, exceeding many method gaps; clean accuracy does not predict robustness; and RL improves clean scores but has method-dependent effects on robustness. These findings motivate DriveBase+, a strong, robust baseline that adapts an 8B VLM with corruption augmentation before standard GRPO. On NAVSIM navtest, DriveBase+ ranks first among all compared methods on clean inputs (91.27 PDMS) and under every primary corruption (90.78 mean PDMS), while halving the degradation of its 2B predecessor. Code is available at https://github.com/GWM-Drive-Research/GWMDriveVLA.",
+      "authors": [
+        "Pinhan Fu",
+        "Xianda Guo",
+        "Qian Zhou",
+        "Ruijie Luo",
+        "Jian Liang",
+        "Yanlun Peng",
+        "Mang Ye"
+      ],
+      "published": "2026-11-30T10:49:14Z",
+      "updated": "2026-11-30T10:49:14Z",
+      "url": "https://arxiv.org/abs/2611.40897v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-03T16:13:12.816834+00:00"
     }
   },
   "history": {
@@ -6587,6 +6933,175 @@
         "prompt_tokens": 8657,
         "completion_tokens": 1720
       }
+    },
+    "actions-47147762807": {
+      "created_at": "2026-12-03T16:13:08.803409+00:00",
+      "papers": [
+        {
+          "id": "2611.40897v1",
+          "contribution": "Introduces GWMDriveVLA, a robust, unified benchmark and codebase evaluating 10 vision-language-action (VLA) models for autonomous driving across clean and corrupted conditions.",
+          "limitation": "Focuses on benchmark and evaluation; may not address multimodal fusion methods or real-time explanations in depth.",
+          "gap": "Needs improved model robustness and interpretability under visual corruptions for driving VLAs."
+        },
+        {
+          "id": "2612.02720v1",
+          "contribution": "Proposes CritiqueWheel, a privileged self-distillation framework using textual critiques of failure trajectories as privileged feedback to improve trajectory-producing VLAs for autonomous driving.",
+          "limitation": "Relies on availability and quality of critiques and a trade-off between teacher's reliance on privileged info and distillation efficacy.",
+          "gap": "How to optimally balance privileged feedback use and distillability to improve deployment-time model robustness remains open."
+        },
+        {
+          "id": "2612.00592v1",
+          "contribution": "Develops a gaze-dependent drift-diffusion model capturing human driver highway merging decisions by integrating gaze-dependent evidence accumulation from multiple visual sources.",
+          "limitation": "Model tested on a specific dataset with highway merging; generalization to other driving behaviors is not demonstrated.",
+          "gap": "Further exploration needed of gaze-based cognitive models for broader driving behavior understanding and explainable decision processes."
+        },
+        {
+          "id": "2612.01806v1",
+          "contribution": "Proposes Trailblazer, a speculative decoding framework that accelerates autoregressive VLA driving models by jointly proposing candidate waypoints and verifying them in parallel, achieving speedups with small accuracy loss.",
+          "limitation": "Evaluation limited to specific driving scenarios and models; impact on real-world deployment latency and safety requires study.",
+          "gap": "Extension to real-time, safety-critical settings and multimodal integration into faster decision loops is pending."
+        },
+        {
+          "id": "2612.03041v1",
+          "contribution": "Introduces IntenDiff, a hierarchical diffusion model that explicitly models evolving short-term sub-intentions to improve long-horizon action anticipation under partial observability.",
+          "limitation": "Focuses mainly on vision-based video anticipation benchmarks; application to driving behavior with multimodal inputs is untapped.",
+          "gap": "Modeling multimodal intentions including language and sensor data for driving behavior prediction needs further research."
+        },
+        {
+          "id": "2612.02961v1",
+          "contribution": "Presents ExRaGS, a Gaussian splatting radar model explaining radar measurements and structured artifacts for improved scene reconstruction and view synthesis relevant to autonomous driving.",
+          "limitation": "Emphasis is on radar data modeling and simulation; direct application to multimodal driving reasoning or explainability is limited.",
+          "gap": "Integration of radar-based scene understanding with other sensory modalities for robust autonomous driving remains a challenge."
+        },
+        {
+          "id": "2612.00420v1",
+          "contribution": "Proposes the concept of Hierarchical World Models (HWMs) organizing multimodal observations and decision-making across scales for city-scale intelligent urban driving and coordination.",
+          "limitation": "A visionary framework paper; lacks implemented models or empirical evaluation for autonomous driving behavior or reasoning.",
+          "gap": "Practical architectural designs and evaluations of HWMs for multimodal driving and behavior understanding are needed."
+        },
+        {
+          "id": "2612.03001v1",
+          "contribution": "Presents AeroVLA+, a minimalist end-to-end vision-language-action UAV navigation framework emphasizing dual-view perception and fuzzy directional hints without heavy object detectors.",
+          "limitation": "Demonstrated primarily in UAV navigation with language instructions; extension to automotive multimodal driving scenarios is not shown.",
+          "gap": "Adaptation of minimalist VLA frameworks to ground vehicle driving and multimodal traffic interaction understanding is open."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Vision-language-action (VLA) models are advancing for autonomous driving and UAV navigation but robustness under real-world corruptions or partial observability remains insufficient.",
+            "uncertainty": "The extent of robustness improvements transferable across modalities and scenarios is still uncertain.",
+            "evidence_ids": [
+              "2611.40897v1",
+              "2612.02720v1",
+              "2612.03092v1"
+            ]
+          },
+          {
+            "finding": "Incorporating privileged information such as failure critiques or intention-level uncertainties improves model anticipation and policy refinement beyond supervised training.",
+            "uncertainty": "Effective balancing of privileged feedback and deployment constraints requires further empirical validation.",
+            "evidence_ids": [
+              "2612.02720v1",
+              "2612.03041v1"
+            ]
+          },
+          {
+            "finding": "Multimodal temporal prediction and speculation mechanisms speed up planning without appreciable accuracy losses, suggesting promising acceleration for real-time decision-making.",
+            "uncertainty": "Safety and generalization of speculative decoding under complex multimodal conditions are yet to be demonstrated robustly.",
+            "evidence_ids": [
+              "2612.01806v1",
+              "2612.03041v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "CritiqueWheel (2612.02720v1) uses textual failure critiques for self-distillation, enhancing VLA robustness, whereas Trailblazer (2612.01806v1) accelerates autoregressive decoding through speculative trajectories without privileged feedback.",
+            "limitation": "Neither jointly exploits privileged feedback and decoding acceleration; integration of reasoning explanations and real-time constraints remains open.",
+            "evidence_ids": [
+              "2612.02720v1",
+              "2612.01806v1"
+            ]
+          },
+          {
+            "comparison": "Large-scale benchmarks like GWMDriveVLA (2611.40897v1) expose VLA model fragility under corruption; vision-only UAV navigation frameworks (2612.03001v1, 2612.03092v1) focus on robustness but with less comprehensive evaluation.",
+            "limitation": "Cross-domain transferability among UAV and automotive platforms is not yet validated.",
+            "evidence_ids": [
+              "2611.40897v1",
+              "2612.03001v1",
+              "2612.03092v1"
+            ]
+          },
+          {
+            "comparison": "Hierarchical World Models (2612.00420v1) propose a multiscale framework for city-scale driving intelligence, contrasting with data-driven vision-language models that focus on single-level policy learning and planning.",
+            "limitation": "HWMs lack empirical evaluation or multimodal fusion design; bridging theory with existing VLAs is needed.",
+            "evidence_ids": [
+              "2612.00420v1",
+              "2611.40897v1",
+              "2612.03001v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can integrating textual failure critiques into speculative trajectory decoding improve both robustness and latency of VLA driving models?",
+            "hypothesis": "Jointly using privileged critiques and speculative decoding yields more reliable, faster policy decisions than either alone.",
+            "method": "Combine CritiqueWheel's privileged self-distillation with Trailblazer's speculative decoding; evaluate on corrupted, real-time driving benchmarks.",
+            "datasets": "NAVSIM, nuScenes corrupted sets",
+            "baselines": "CritiqueWheel, Trailblazer, supervised VLA",
+            "metrics": "Planning accuracy, PDMS, decoding latency",
+            "compute": "Single RTX 4090 GPU, inference timing in ms, multiple seeds",
+            "risk": "Potential overfitting to privileged info or increased complexity affecting speed.",
+            "novelty_check": "First integration of failure critique distillation with decoding acceleration in VLAs.",
+            "priority_rationale": "High practical significance for safe, real-time autonomous driving control.",
+            "evidence_ids": [
+              "2612.02720v1",
+              "2612.01806v1",
+              "2611.40897v1"
+            ]
+          },
+          {
+            "question": "Does modeling gaze-dependent evidence accumulation improve interpretability and prediction of human-like driving behaviors across varied maneuvers?",
+            "hypothesis": "Extending gaze-conditioned DDMs to multiple driving scenarios enhances driver behavior understanding and enables faithful explainable predictions.",
+            "method": "Generalize 2612.00592v1 model to diverse datasets; integrate with sensor fusion and evaluate decision-response distributions.",
+            "datasets": "Now-or-Never, naturalistic driving datasets with gaze",
+            "baselines": "Standard DDMs without gaze; behavioral cloning",
+            "metrics": "Prediction accuracy, interpretability measures, likelihood of human actions",
+            "compute": "Moderate compute for behavioral modeling, standard desktop GPU",
+            "risk": "Limited gaze data availability and inter-subject variability.",
+            "novelty_check": "Extends driver cognitive modeling with multimodal attention, aligned with explainable driving reasoning.",
+            "priority_rationale": "Vital for human-centered autonomous systems and safety validation.",
+            "evidence_ids": [
+              "2612.00592v1",
+              "2611.39156v1"
+            ]
+          },
+          {
+            "question": "Can hierarchical world models coordinate multimodal perception and prediction across city-scale autonomous driving to improve traffic interaction understanding?",
+            "hypothesis": "Hierarchically structured predictive models that share latent state and context yield improved coordination and forecasting at urban scale.",
+            "method": "Implement HWMs with multimodal encoder-decoders at local/intersection/city levels, trained on city-scale datasets; evaluate traffic event coordination.",
+            "datasets": "City-scale datasets combining cameras, radar, satellite maps (e.g., nuScenes expanded)",
+            "baselines": "Flat VLA models; per-intersection localized planners",
+            "metrics": "Prediction accuracy, coordination metrics, computational efficiency",
+            "compute": "High compute clusters, multi-GPU training, temporal rollouts",
+            "risk": "Model complexity and alignment across scales may increase training difficulty.",
+            "novelty_check": "First comprehensive hierarchical world modeling for city-scale multimodal driving behavior.",
+            "priority_rationale": "Advances scalable, explainable urban autonomous driving and traffic management.",
+            "evidence_ids": [
+              "2612.00420v1",
+              "2612.02961v1",
+              "2611.40897v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0323492,
+        "status": "completed",
+        "estimated_cost_usd": 0.007645600000000001,
+        "prompt_tokens": 11582,
+        "completion_tokens": 1883
+      }
     }
   },
   "zotero": {
@@ -7085,9 +7600,41 @@
         "2611.38945": {
           "status": "created",
           "item_key": "MT5Q58A7"
+        },
+        "2611.40897": {
+          "status": "created",
+          "item_key": "WRV9RRER"
+        },
+        "2612.00420": {
+          "status": "created",
+          "item_key": "3UJM6ZK7"
+        },
+        "2612.00592": {
+          "status": "created",
+          "item_key": "Z4X2RD2D"
+        },
+        "2612.01806": {
+          "status": "created",
+          "item_key": "SZDMKTE8"
+        },
+        "2612.02720": {
+          "status": "created",
+          "item_key": "U4IUKZCJ"
+        },
+        "2612.02961": {
+          "status": "created",
+          "item_key": "HXF7JP33"
+        },
+        "2612.03001": {
+          "status": "created",
+          "item_key": "8CIHS8GX"
+        },
+        "2612.03041": {
+          "status": "created",
+          "item_key": "WARC37RK"
         }
       },
-      "not_before": 1796098992.5012262
+      "not_before": 1796314493.8698015
     }
   }
 }

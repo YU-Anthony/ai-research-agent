@@ -912,6 +912,62 @@
         "url": "https://arxiv.org/abs/2611.38945",
         "zotero_item_key": "MT5Q58A7",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2611.40897",
+        "title": "GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2611.40897",
+        "zotero_item_key": "WRV9RRER",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.00420",
+        "title": "A Vision for Hierarchical World Models for City-Scale Intelligence",
+        "url": "https://arxiv.org/abs/2612.00420",
+        "zotero_item_key": "3UJM6ZK7",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.00592",
+        "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+        "url": "https://arxiv.org/abs/2612.00592",
+        "zotero_item_key": "Z4X2RD2D",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.01806",
+        "title": "Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs",
+        "url": "https://arxiv.org/abs/2612.01806",
+        "zotero_item_key": "SZDMKTE8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.02720",
+        "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.02720",
+        "zotero_item_key": "U4IUKZCJ",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.02961",
+        "title": "ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis",
+        "url": "https://arxiv.org/abs/2612.02961",
+        "zotero_item_key": "HXF7JP33",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.03001",
+        "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+        "url": "https://arxiv.org/abs/2612.03001",
+        "zotero_item_key": "8CIHS8GX",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.03041",
+        "title": "Intent Makes the Difference: Intention Diffusion for Action Anticipation",
+        "url": "https://arxiv.org/abs/2612.03041",
+        "zotero_item_key": "WARC37RK",
+        "status": "created"
       }
     ]
   }
