@@ -921,6 +921,20 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2611.40972",
+        "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+        "url": "https://arxiv.org/abs/2611.40972",
+        "zotero_item_key": "DJ9I8XAZ",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.00190",
+        "title": "Large Language and Vision-Language Models as World Models: A Survey",
+        "url": "https://arxiv.org/abs/2612.00190",
+        "zotero_item_key": "TJ8D25SB",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.00420",
         "title": "A Vision for Hierarchical World Models for City-Scale Intelligence",
         "url": "https://arxiv.org/abs/2612.00420",
@@ -932,6 +946,13 @@
         "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
         "url": "https://arxiv.org/abs/2612.00592",
         "zotero_item_key": "Z4X2RD2D",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.00716",
+        "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning",
+        "url": "https://arxiv.org/abs/2612.00716",
+        "zotero_item_key": "A6MJECA5",
         "status": "created"
       },
       {
@@ -967,6 +988,41 @@
         "title": "Intent Makes the Difference: Intention Diffusion for Action Anticipation",
         "url": "https://arxiv.org/abs/2612.03041",
         "zotero_item_key": "WARC37RK",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.04922",
+        "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+        "url": "https://arxiv.org/abs/2612.04922",
+        "zotero_item_key": "85Q3M6SH",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.05038",
+        "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.05038",
+        "zotero_item_key": "CFJDV9X7",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.05069",
+        "title": "CAMEO: Context-Aware Multimodal End-to-End Optimal Control",
+        "url": "https://arxiv.org/abs/2612.05069",
+        "zotero_item_key": "Z8TMIC8W",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.05416",
+        "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.05416",
+        "zotero_item_key": "6URUHTTI",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.06007",
+        "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.06007",
+        "zotero_item_key": "SWT25M5H",
         "status": "created"
       }
     ]

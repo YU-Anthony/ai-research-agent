@@ -552,6 +552,38 @@
     "2612.03001": {
       "reported_at": "2026-12-03T16:13:08.803409+00:00",
       "version": "2612.03001v1"
+    },
+    "2612.05416": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.05416v1"
+    },
+    "2612.04922": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.04922v1"
+    },
+    "2612.06007": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.06007v1"
+    },
+    "2612.05038": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.05038v1"
+    },
+    "2612.05069": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.05069v1"
+    },
+    "2612.00716": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.00716v1"
+    },
+    "2611.40972": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2611.40972v1"
+    },
+    "2612.00190": {
+      "reported_at": "2026-12-04T21:45:58.698742+00:00",
+      "version": "2612.00190v1"
     }
   },
   "requests": {
@@ -715,6 +747,13 @@
       "estimated_cost_usd": 0.007645600000000001,
       "prompt_tokens": 11582,
       "completion_tokens": 1883
+    },
+    "actions-47431666381": {
+      "ceiling_usd": 0.0281792,
+      "status": "completed",
+      "estimated_cost_usd": 0.006667200000000001,
+      "prompt_tokens": 9412,
+      "completion_tokens": 1814
     }
   },
   "papers": {
@@ -3166,7 +3205,7 @@
       "updated": "2026-11-29T07:08:58Z",
       "url": "https://arxiv.org/abs/2611.39407v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816860+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635686+00:00"
     },
     "2611.39156": {
       "id": "2611.39156v1",
@@ -3184,7 +3223,7 @@
       "updated": "2026-11-28T23:21:21Z",
       "url": "https://arxiv.org/abs/2611.39156v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816885+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635710+00:00"
     },
     "2611.38945": {
       "id": "2611.38945v1",
@@ -3223,7 +3262,7 @@
       "updated": "2026-11-28T09:46:30Z",
       "url": "https://arxiv.org/abs/2611.38696v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816962+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635765+00:00"
     },
     "2611.38400": {
       "id": "2611.38400v1",
@@ -3480,7 +3519,7 @@
       "updated": "2026-12-02T03:51:53Z",
       "url": "https://arxiv.org/abs/2612.03092v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816368+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635182+00:00"
     },
     "2612.03041": {
       "id": "2612.03041v1",
@@ -3561,7 +3600,7 @@
       "updated": "2026-12-01T15:31:32Z",
       "url": "https://arxiv.org/abs/2612.02033v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816519+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635334+00:00"
     },
     "2612.01806": {
       "id": "2612.01806v1",
@@ -3596,7 +3635,7 @@
       "updated": "2026-12-01T09:19:36Z",
       "url": "https://arxiv.org/abs/2612.01351v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816574+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635384+00:00"
     },
     "2612.01211": {
       "id": "2612.01211v1",
@@ -3613,7 +3652,7 @@
       "updated": "2026-12-01T07:51:22Z",
       "url": "https://arxiv.org/abs/2612.01211v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816602+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635409+00:00"
     },
     "2612.00716": {
       "id": "2612.00716v1",
@@ -3631,7 +3670,7 @@
       "updated": "2026-12-01T01:55:28Z",
       "url": "https://arxiv.org/abs/2612.00716v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816626+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635434+00:00"
     },
     "2612.00592": {
       "id": "2612.00592v1",
@@ -3663,7 +3702,7 @@
       "updated": "2026-11-30T23:31:33Z",
       "url": "https://arxiv.org/abs/2612.00548v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816677+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635510+00:00"
     },
     "2612.00510": {
       "id": "2612.00510v1",
@@ -3678,7 +3717,7 @@
       "updated": "2026-11-30T23:01:24Z",
       "url": "https://arxiv.org/abs/2612.00510v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816703+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635535+00:00"
     },
     "2612.00420": {
       "id": "2612.00420v1",
@@ -3709,7 +3748,7 @@
       "updated": "2026-11-30T19:19:17Z",
       "url": "https://arxiv.org/abs/2612.00233v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816755+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635581+00:00"
     },
     "2612.00190": {
       "id": "2612.00190v1",
@@ -3725,7 +3764,7 @@
       "updated": "2026-11-30T19:03:21Z",
       "url": "https://arxiv.org/abs/2612.00190v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816777+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635603+00:00"
     },
     "2611.40972": {
       "id": "2611.40972v1",
@@ -3750,7 +3789,7 @@
       "updated": "2026-11-30T11:50:34Z",
       "url": "https://arxiv.org/abs/2611.40972v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-03T16:13:12.816808+00:00"
+      "retrieved_at": "2026-12-04T21:45:59.635634+00:00"
     },
     "2611.40897": {
       "id": "2611.40897v1",
@@ -3770,6 +3809,131 @@
       "url": "https://arxiv.org/abs/2611.40897v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-03T16:13:12.816834+00:00"
+    },
+    "2612.06007": {
+      "id": "2612.06007v1",
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source patches around them. To address this challenge, we introduce DriveZip, a geometry- and semantics-guided compression framework that operates within the vision transformer to reduce computation in subsequent visual blocks and the language model. For representative selection, DriveZip combines predicted actor and road support with visual diversity to prioritize driving-relevant regions while maintaining visual coverage. To construct informative representations around the selected tokens, it complements image-plane proximity with predicted relative depth for patch grouping and learns aggregation weights under the trajectory planning objective. At 10% post-compression token retention, DriveZip achieves the lowest average collision rates among the evaluated compression methods on both nuScenes planners. On NAVSIM, it achieves a Predictive Driver Model Score of 87.55, exceeding the strongest compression baseline by 3.28 points and retaining 95.2% of the uncompressed planner's score. On the evaluated NeuroNCAP rollouts, DriveZip obtains mean and macro scores of 2.22 and 2.07, compared with 2.14 and 2.02 for the uncompressed planner. Alongside these planning results, DriveZip delivers end-to-end speedups of $1.32$--$1.64\\times$ across four inference configurations, including $1.40\\times$ under SGLang compared with $1.18\\times$ for the fastest compression baseline.",
+      "authors": [
+        "Lin Sha",
+        "Qinghai Miao",
+        "Min Huang",
+        "Wei Ji",
+        "Chaoyang Zhao",
+        "Haiyun Guo",
+        "Jinqiao Wang"
+      ],
+      "published": "2026-12-03T16:20:39Z",
+      "updated": "2026-12-03T16:20:39Z",
+      "url": "https://arxiv.org/abs/2612.06007v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635010+00:00"
+    },
+    "2612.05634": {
+      "id": "2612.05634v1",
+      "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+      "abstract": "Autonomous-driving MLLMs take long videos from multiple high-resolution cameras as visual input. These inputs are encoded into extensive visual-token sequences that substantially increase computational cost and inference latency. Existing methods reduce this overhead by retaining only highly ranked tokens and discarding the remainder. Yet the discarded tokens may collectively encode complementary scene context that remains valuable for driving-related reasoning. Motivated by this observation, we propose DriveSink, a visual token compression framework that separates token selection from information compensation. DriveSink first derives a unified relevance score from token utility and view-wise scene importance. Guided by this score, the compression branch retains diverse and task-relevant visual evidence, while the attention-sink branch summarizes the remaining information into the BOS attention sink. This independent design preserves broader scene information under aggressive token reduction. Experiments on four driving benchmarks show that DriveSink maintains robust performance with only 10\\%--25\\% of visual tokens and achieves up to a $3.19\\times$ prefill speedup with negligible additional overhead. The code is available at https://github.com/msls38/DriveSink",
+      "authors": [
+        "Qianlong Yang",
+        "Xiaozhen Qiao",
+        "Ziheng Jiao",
+        "Yanlun Peng",
+        "Qian Zhou",
+        "Hongyuan Zhang",
+        "Xianda Guo"
+      ],
+      "published": "2026-12-03T13:01:47Z",
+      "updated": "2026-12-03T13:01:47Z",
+      "url": "https://arxiv.org/abs/2612.05634v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635055+00:00"
+    },
+    "2612.05416": {
+      "id": "2612.05416v1",
+      "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+      "abstract": "Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal dynamics by a 4D occupancy forecaster, or ratiocinate 3D scenarios using a Vision-Language Model (VLM), with these two functionalities confined to separate systems. To bridge this divide, we propose UniCORN, a vision-centric framework that unifies 4D perception and reasoning within a consolidated VLM. By aligning 4D geometric representation and textual semantics into a shared latent space using a semantic-guided interaction module, UniCORN unifies the understanding and causal reasoning of 4D scene dynamics with a consolidated model. To support the training and standardized evaluation of future-oriented 4D reasoning, we introduce DriveReason-4D, the first largescale and temporally grounded 4D Visual Question Answering (VQA) benchmark for dynamic driving scenes. Given only historical multi-view observations, models are required to reason about future scene evolution. DriveReason-4D contains over 102K future-oriented QA pairs with human-verified Chain-of-Thought (CoT) rationales. Extensive experiments on nuScenes, OpenOccupancy, and DriveReason-4D demonstrate that UniCORN achieves competitive or better performance in both 4D occupancy forecasting and future-oriented scene reasoning.",
+      "authors": [
+        "Yuxiang Yang",
+        "Jiaru Zhong",
+        "Huaiyuan Xu",
+        "Junliang Chen",
+        "Yi Wang",
+        "Lap-Pui Chau"
+      ],
+      "published": "2026-12-03T10:20:47Z",
+      "updated": "2026-12-03T10:20:47Z",
+      "url": "https://arxiv.org/abs/2612.05416v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635084+00:00"
+    },
+    "2612.05069": {
+      "id": "2612.05069v1",
+      "title": "CAMEO: Context-Aware Multimodal End-to-End Optimal Control",
+      "abstract": "This paper proposes Context-Aware Multimodal End-to-End Optimal Control (CAMEO), a framework that learns task objective functions from demonstrations while embedding them within a model-based solver that rigidly preserves analytical system dynamics and explicit constraints. The learned objective evaluates trajectories conditioned on visual observations, task context, and system information. Sampling-Based Optimization generates control sequences through model rollouts and objective evaluations, avoiding repeated differentiation of the multimodal objective during trajectory optimization. To train the objective end-to-end, we develop a Gradient Generator that efficiently computes analytical trajectory gradients without Hessian computations or a control-Hessian invertibility requirement. The proposed framework is validated on the LIBERO benchmark and the Waymo Open Dataset. The run-time inference frequency is 27.6 Hz for manipulation and 221 Hz for autonomous driving. The experiments also demonstrate zero-shot adaptability to varying constraints and obstacle avoidance without retraining.",
+      "authors": [
+        "Tianyu Zhou",
+        "Zihao Liang",
+        "Zehui Lu",
+        "Shunan Yin",
+        "Shaoshuai Mou"
+      ],
+      "published": "2026-12-03T06:17:40Z",
+      "updated": "2026-12-03T06:17:40Z",
+      "url": "https://arxiv.org/abs/2612.05069v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635108+00:00"
+    },
+    "2612.05038": {
+      "id": "2612.05038v1",
+      "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+      "abstract": "Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existing benchmarks equate absent surface returns with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty. Across 4,649 SemanticKITTI SSC keyframes, we audit 36,134 diagnostic QA pairs and build OccReason-KITTI-Clean (21,049 train / 4,716 Val 08) with single-scan visible anchors, chance-level text/letter probes, and 1:1 matched-occluded-zone occupancy tests (ENV), where 10-feature geometric rules reach 54.68% AUROC. We propose Dual-Head QG-3DGC, uniting 3D frustum completion, paraxial Beer-Lambert attenuation, Metric 3D RoI context-halo pooling, stop-gradient heads, and a 36-token Qwen2.5-VL-7B LoRA bridge. On Val 08, RGB-Only LoRA leads All-6, whereas pure-3D QG-3DGC reaches 72.05% ENV AUROC (75.00% 1:1 bipartite matching, 4.6* lower ECE), cuts horizon MAE to 2.66 m (+17.06%), and cuts AURC to 30.50%, while 36-token LoRA attains 57.55% All-6, 68.83% ENV AUROC, and 27.23% AURC.",
+      "authors": [
+        "Zhenyu Li"
+      ],
+      "published": "2026-12-03T05:42:41Z",
+      "updated": "2026-12-03T05:42:41Z",
+      "url": "https://arxiv.org/abs/2612.05038v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635127+00:00"
+    },
+    "2612.04922": {
+      "id": "2612.04922v1",
+      "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+      "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit this gap through Coarse-to-Refine (C2R), a trajectory self-refinement framework for driving VLA that completes refinement in a single autoregressive pass. C2R first predicts a coarse trajectory, performs explicit reasoning over it, and then generates a refined trajectory autoregressively. We show that the refinement formulation itself drives Imitation Learning improvement while enabling Reinforcement Learning to utilize reasoning content for further optimization. C2R establishes VLA state-of-the-art performance across standard and challenging benchmarks, achieving 92.1 PDMS on NAVSIM v1, 90.4 EPDMS$^\\dagger$ on NAVSIM v2, and 49.6 EPDMS on NavHard. EPDMS$^\\dagger$ denotes the bug-fixed EPDMS metric released by the official repository of NAVSIM v2. Code: https://mashiroln.github.io/coarse2refine/ .",
+      "authors": [
+        "Canyu Chen",
+        "Yuguang Yang",
+        "Jianing Pang",
+        "Zhewen Tan",
+        "Cheng Chi",
+        "Chunyang Liu",
+        "Kehua Sheng",
+        "Linlin Yang",
+        "Xiaoyan Luo",
+        "Bo Zhang",
+        "Yan Wang",
+        "Baochang Zhang"
+      ],
+      "published": "2026-12-03T03:50:05Z",
+      "updated": "2026-12-03T03:50:05Z",
+      "url": "https://arxiv.org/abs/2612.04922v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635157+00:00"
+    },
+    "2612.04397": {
+      "id": "2612.04397v1",
+      "title": "AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges",
+      "abstract": "Advanced Driver Assistance Systems (ADAS) are rapidly evolving toward AI-driven, software-defined vehicle (SDV) architectures. Despite significant advances, ensuring robust safety, validation, cybersecurity, and driver trust remains a critical challenge. This paper presents a structured review of recent developments in ADAS, focusing on deep learning-based perception, multimodal sensor fusion, centralized and zonal computing, and lifecycle-oriented safety governance. A qualitative review methodology is adopted, analyzing peer-reviewed literature, international standards, and industry reports published between 2018 and 2025. The results indicate a clear shift from rule-based systems to data-driven architectures using Bird's Eye View representations, transformer-based models, and over-the-air software updates. The study concludes that a holistic lifecycle approach integrating AI performance monitoring, SOTIF, cybersecurity, and human-centered design is essential for the safe and trustworthy deployment of ADAS in software-defined vehicles.",
+      "authors": [
+        "Nitin Vishnoi",
+        "Rama Kiran Kumar Indrakanti",
+        "K V S R P Varma"
+      ],
+      "published": "2026-12-01T01:41:01Z",
+      "updated": "2026-12-01T01:41:01Z",
+      "url": "https://arxiv.org/abs/2612.04397v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-04T21:45:59.635458+00:00"
     }
   },
   "history": {
@@ -7102,6 +7266,168 @@
         "prompt_tokens": 11582,
         "completion_tokens": 1883
       }
+    },
+    "actions-47431666381": {
+      "created_at": "2026-12-04T21:45:58.698742+00:00",
+      "papers": [
+        {
+          "id": "2612.05416v1",
+          "contribution": "UniCORN unifies 4D occupancy forecasting and reasoning in a consolidated vision-language model using semantic-guided alignment and introduces DriveReason-4D, a large-scale benchmark with future-oriented 4D VQA and chain-of-thought rationales.",
+          "limitation": "No explicit limitations stated; potential challenges in scaling or real-time deployment remain unclear.",
+          "gap": "Integration of perception and causal reasoning is novel, but deeper exploration of real-world generalization and interactive scenarios is lacking."
+        },
+        {
+          "id": "2612.04922v1",
+          "contribution": "Coarse-to-Refine (C2R) introduces single-pass autoregressive trajectory self-refinement in vision-language-action models, improving imitation and reinforcement learning with explicit reasoning on autonomous driving trajectory planning.",
+          "limitation": "Focuses on simulation benchmarks; applicability to real-world noisy data and complex multimodal inputs is not detailed.",
+          "gap": "How self-refinement mechanisms scale with diverse driving behaviors and real-time constraints needs further study."
+        },
+        {
+          "id": "2612.06007v1",
+          "contribution": "DriveZip presents a geometry- and semantics-guided visual token compression method within vision transformers to reduce inference costs while preserving driving-relevant information, achieving improved planning and speedup.",
+          "limitation": "Compression focus may omit subtle contextual cues not captured by token selection heuristics; tested on specific benchmarks only.",
+          "gap": "Balancing compression with explainable and faithful driving reasoning under diverse scenarios requires exploration."
+        },
+        {
+          "id": "2612.05038v1",
+          "contribution": "Dual-Head QG-3DGC addresses disentangling 3D geometric occlusion and uncertainty in autonomous driving vision-language models, proposing novel occupancy reasoning with improved AUROC and uncertainty calibration on SemanticKITTI-based data.",
+          "limitation": "Evaluation limited to specific benchmark; adaptation to multimodal fusion and interactive behavior prediction not discussed.",
+          "gap": "Bridging geometry and uncertainty modeling with explainable driving behavior for multimodal inputs remains open."
+        },
+        {
+          "id": "2612.05069v1",
+          "contribution": "CAMEO learns context-aware multimodal task objective functions within model-based trajectory optimization for autonomous driving, enabling zero-shot adaptability to constraints and obstacles with efficient gradient generation.",
+          "limitation": "Primarily validated on LIBERO and Waymo datasets; scalability to more diverse driving scenarios and multimodal fusion is not clarified.",
+          "gap": "Exploration of explainable driving reasoning in learned objectives and interaction-aware behavior understanding needs advancement."
+        },
+        {
+          "id": "2612.00716v1",
+          "contribution": "EvoGauss proposes a structured Gaussian world model evolving semantic-scene geometry and ego-trajectory jointly, enforcing local consistency constraints for improved 4D occupancy forecasting and planning using multimodal sensor input.",
+          "limitation": "Relies on specific perception modality fusion; real-time deployment efficiency and integration with language reasoning are not addressed.",
+          "gap": "Unified models that perform both geometric forecasting and explainable reasoning from multimodal inputs are not explored."
+        },
+        {
+          "id": "2611.40972v1",
+          "contribution": "DriveStreamBench introduces a streaming-driving-video benchmark for user-conditioned watch-and-notify tasks, evaluating vision-language models’ causal monitoring capabilities and exposing current limitations in real-time alerting.",
+          "limitation": "Focuses on narrow streaming alerting tasks; connection to multimodal behavior understanding and explainable decision reasoning is indirect.",
+          "gap": "Bridging real-time streaming perception with faithful explainable driving assistance remains underexplored."
+        },
+        {
+          "id": "2612.00190v1",
+          "contribution": "Survey analyzing LLMs and VLMs as internal world models capable of modeling causality and dynamics, categorizing architectures and applications in autonomous driving and embodied AI.",
+          "limitation": "Survey nature limits empirical validation; emphasizes need to go beyond next-token prediction towards hybrid models with symbolic grounding.",
+          "gap": "Developing hybrid generative-symbolic world models for explainable, multimodal autonomous driving reasoning is an open challenge."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Unified models jointly address 4D occupancy prediction and vision-language reasoning to support future-oriented driving decisions.",
+            "uncertainty": "Effectiveness in diverse real-world, interactive driving situations remains to be validated.",
+            "evidence_ids": [
+              "2612.05416v1",
+              "2612.00716v1"
+            ]
+          },
+          {
+            "finding": "Visual token compression techniques reduce multimodal inference costs while attempting to preserve task-relevant driving information.",
+            "uncertainty": "Trade-offs between compression efficiency and maintaining rich contextual info for reasoning are yet to be balanced.",
+            "evidence_ids": [
+              "2612.06007v1",
+              "2612.05634v1"
+            ]
+          },
+          {
+            "finding": "Explicit trajectory self-refinement and foresight models enhance planning and decision-making by anticipating action consequences before execution.",
+            "uncertainty": "Scalability to real-time multimodal noisy environments and interactive behaviors needs further exploration.",
+            "evidence_ids": [
+              "2612.04922v1",
+              "2611.38696v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "DriveZip's geometry- and semantics-guided token compression achieves better planning metrics and speedup than previous token reduction baselines, while DriveSink adds attention-sink compensation to preserve scene info.",
+            "limitation": "Both focus mostly on compression metrics; integration with downstream reasoning and explainability is not directly evaluated.",
+            "evidence_ids": [
+              "2612.06007v1",
+              "2612.05634v1"
+            ]
+          },
+          {
+            "comparison": "UniCORN unifies occupancy forecasting and reasoning into a consolidated vision-language model versus separate methods tackling these separately, achieving competitive performance across tasks.",
+            "limitation": "Unified approach's robustness and scalability beyond curated benchmarks to open real-world driving scenarios remain untested.",
+            "evidence_ids": [
+              "2612.05416v1"
+            ]
+          },
+          {
+            "comparison": "Coarse-to-Refine achieves improved trajectory planning by autoregressive self-refinement, complementing planning objectives learned in CAMEO; both contribute differently to driving behavior reasoning and control.",
+            "limitation": "Their approaches address related aspects but evaluation is on different datasets and setups, limiting direct comparison.",
+            "evidence_ids": [
+              "2612.04922v1",
+              "2612.05069v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can unified 4D occupancy forecasting and vision-language reasoning enhance explainable future behavior prediction in autonomous driving?",
+            "hypothesis": "Combining 4D occupancy predictions with semantic reasoning improves planning accuracy and explanation fidelity compared to separate models.",
+            "method": "Develop joint transformer-based VLM performing occupancy forecasting and textual QA; compare to baseline separated occupancy and reasoning models.",
+            "datasets": "nuScenes, DriveReason-4D",
+            "baselines": "Separate occupancy forecaster + VLM-based reasoning",
+            "metrics": "Occlusion IoU, QA accuracy, planning success rate",
+            "compute": "High GPU; ~10k training steps; multiple seeds",
+            "risk": "Model complexity may hinder real-time inference",
+            "novelty_check": "First known integration of 4D forecasting with VLM reasoning in autonomous driving",
+            "priority_rationale": "Combines two critical capabilities for driving behavior understanding and explainability (high significance, moderate feasibility)",
+            "evidence_ids": [
+              "2612.05416v1",
+              "2612.00716v1"
+            ]
+          },
+          {
+            "question": "How does visual token compression with attention compensation impact multimodal driving reasoning speed and robustness?",
+            "hypothesis": "Token compression with attention-sink preserves critical context, maintaining downstream planning and reasoning performance while reducing inference latency.",
+            "method": "Implement DriveSink and DriveZip-like compression in same VLA model; benchmark planning and reasoning performance versus inference speed under compression.",
+            "datasets": "nuScenes planners, NAVSIM",
+            "baselines": "Full token input VLA model; naive top-ranked token selection",
+            "metrics": "Collision rate, Predictive Driver Model Score, inference runtime",
+            "compute": "Moderate GPU; inference-focused evaluation",
+            "risk": "Compression artifacts may degrade rare critical event recognition",
+            "novelty_check": "Comparative study of advanced compression techniques focusing on driving reasoning tasks",
+            "priority_rationale": "Addresses scaling bottleneck in multimodal real-time autonomous driving models (high feasibility, substantial impact)",
+            "evidence_ids": [
+              "2612.06007v1",
+              "2612.05634v1"
+            ]
+          },
+          {
+            "question": "Can trajectory self-refinement frameworks improve driving behavior understanding and policy adaptivity through explicit multimodal reasoning?",
+            "hypothesis": "Single-pass autoregressive refinement enhances policy performance by enabling integrated reasoning over initial and refined trajectories.",
+            "method": "Apply Coarse-to-Refine method on benchmark driving datasets; compare with baseline VLA models without reasoning refinement; ablate reasoning components.",
+            "datasets": "NAVSIM v1/v2, NavHard",
+            "baselines": "Standard VLA models without refinement",
+            "metrics": "PDMS, EPDMS, task completion rates",
+            "compute": "Moderate GPU training, real-time capable inference",
+            "risk": "Autoregressive refinement may increase latency; reasoning effectiveness depends on training data variety",
+            "novelty_check": "Exploits VLA reasoning in trajectory refinement uniquely in driving domain",
+            "priority_rationale": "Bridges multimodal reasoning and driving behavior refinement for improved policy (high significance, tested feasibility)",
+            "evidence_ids": [
+              "2612.04922v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0281792,
+        "status": "completed",
+        "estimated_cost_usd": 0.006667200000000001,
+        "prompt_tokens": 9412,
+        "completion_tokens": 1814
+      }
     }
   },
   "zotero": {
@@ -7632,9 +7958,41 @@
         "2612.03041": {
           "status": "created",
           "item_key": "WARC37RK"
+        },
+        "2611.40972": {
+          "status": "created",
+          "item_key": "DJ9I8XAZ"
+        },
+        "2612.00190": {
+          "status": "created",
+          "item_key": "TJ8D25SB"
+        },
+        "2612.00716": {
+          "status": "created",
+          "item_key": "A6MJECA5"
+        },
+        "2612.04922": {
+          "status": "created",
+          "item_key": "85Q3M6SH"
+        },
+        "2612.05038": {
+          "status": "created",
+          "item_key": "CFJDV9X7"
+        },
+        "2612.05069": {
+          "status": "created",
+          "item_key": "Z8TMIC8W"
+        },
+        "2612.05416": {
+          "status": "created",
+          "item_key": "6URUHTTI"
+        },
+        "2612.06007": {
+          "status": "created",
+          "item_key": "SWT25M5H"
         }
       },
-      "not_before": 1796314493.8698015
+      "not_before": 1796420805.6792324
     }
   }
 }
