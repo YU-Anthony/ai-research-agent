@@ -584,6 +584,26 @@
     "2612.00190": {
       "reported_at": "2026-12-04T21:45:58.698742+00:00",
       "version": "2612.00190v1"
+    },
+    "2612.05634": {
+      "reported_at": "2026-12-05T21:40:13.401427+00:00",
+      "version": "2612.05634v1"
+    },
+    "2612.04397": {
+      "reported_at": "2026-12-05T21:40:13.401427+00:00",
+      "version": "2612.04397v1"
+    },
+    "2612.01211": {
+      "reported_at": "2026-12-05T21:40:13.401427+00:00",
+      "version": "2612.01211v1"
+    },
+    "2611.39156": {
+      "reported_at": "2026-12-05T21:40:13.401427+00:00",
+      "version": "2611.39156v1"
+    },
+    "2612.03092": {
+      "reported_at": "2026-12-05T21:40:13.401427+00:00",
+      "version": "2612.03092v1"
     }
   },
   "requests": {
@@ -754,6 +774,13 @@
       "estimated_cost_usd": 0.006667200000000001,
       "prompt_tokens": 9412,
       "completion_tokens": 1814
+    },
+    "actions-47572427704": {
+      "ceiling_usd": 0.021630800000000002,
+      "status": "completed",
+      "estimated_cost_usd": 0.0046576000000000005,
+      "prompt_tokens": 5288,
+      "completion_tokens": 1589
     }
   },
   "papers": {
@@ -3205,7 +3232,7 @@
       "updated": "2026-11-29T07:08:58Z",
       "url": "https://arxiv.org/abs/2611.39407v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635686+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293446+00:00"
     },
     "2611.39156": {
       "id": "2611.39156v1",
@@ -3223,7 +3250,7 @@
       "updated": "2026-11-28T23:21:21Z",
       "url": "https://arxiv.org/abs/2611.39156v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635710+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293484+00:00"
     },
     "2611.38945": {
       "id": "2611.38945v1",
@@ -3519,7 +3546,7 @@
       "updated": "2026-12-02T03:51:53Z",
       "url": "https://arxiv.org/abs/2612.03092v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635182+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.292727+00:00"
     },
     "2612.03041": {
       "id": "2612.03041v1",
@@ -3600,7 +3627,7 @@
       "updated": "2026-12-01T15:31:32Z",
       "url": "https://arxiv.org/abs/2612.02033v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635334+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.292913+00:00"
     },
     "2612.01806": {
       "id": "2612.01806v1",
@@ -3635,7 +3662,7 @@
       "updated": "2026-12-01T09:19:36Z",
       "url": "https://arxiv.org/abs/2612.01351v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635384+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.292987+00:00"
     },
     "2612.01211": {
       "id": "2612.01211v1",
@@ -3652,7 +3679,7 @@
       "updated": "2026-12-01T07:51:22Z",
       "url": "https://arxiv.org/abs/2612.01211v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635409+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293024+00:00"
     },
     "2612.00716": {
       "id": "2612.00716v1",
@@ -3702,7 +3729,7 @@
       "updated": "2026-11-30T23:31:33Z",
       "url": "https://arxiv.org/abs/2612.00548v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635510+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293181+00:00"
     },
     "2612.00510": {
       "id": "2612.00510v1",
@@ -3717,7 +3744,7 @@
       "updated": "2026-11-30T23:01:24Z",
       "url": "https://arxiv.org/abs/2612.00510v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635535+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293217+00:00"
     },
     "2612.00420": {
       "id": "2612.00420v1",
@@ -3748,7 +3775,7 @@
       "updated": "2026-11-30T19:19:17Z",
       "url": "https://arxiv.org/abs/2612.00233v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635581+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293285+00:00"
     },
     "2612.00190": {
       "id": "2612.00190v1",
@@ -3846,7 +3873,7 @@
       "updated": "2026-12-03T13:01:47Z",
       "url": "https://arxiv.org/abs/2612.05634v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635055+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.292536+00:00"
     },
     "2612.05416": {
       "id": "2612.05416v1",
@@ -3933,7 +3960,7 @@
       "updated": "2026-12-01T01:41:01Z",
       "url": "https://arxiv.org/abs/2612.04397v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-04T21:45:59.635458+00:00"
+      "retrieved_at": "2026-12-05T21:40:14.293104+00:00"
     }
   },
   "history": {
@@ -7428,6 +7455,144 @@
         "prompt_tokens": 9412,
         "completion_tokens": 1814
       }
+    },
+    "actions-47572427704": {
+      "created_at": "2026-12-05T21:40:13.401427+00:00",
+      "papers": [
+        {
+          "id": "2612.05634v1",
+          "contribution": "Proposes DriveSink, a visual token compression framework for driving MLLMs that separates token selection and information compensation, retaining diverse scene context while reducing tokens to 10%-25%, achieving up to 3.19× speedup with minor overhead.",
+          "limitation": "May require validation on broader driving scenarios and diverse environments to confirm generalization and impact on different model architectures.",
+          "gap": "Explicit evaluation of explanation quality or driving behavior understanding beyond token compression is not provided."
+        },
+        {
+          "id": "2612.04397v1",
+          "contribution": "Presents a structured review of AI-driven ADAS in software-defined vehicles, highlighting the shift to data-driven architectures with Bird's Eye View and transformer models, emphasizing lifecycle safety, cybersecurity, and human-centered design.",
+          "limitation": "Being a literature review, lacks direct empirical validation and specific algorithmic advancements for explainability or multimodal interaction in driving behavior.",
+          "gap": "Need for integrating human-centered driver-state modeling and real-time explainable reasoning in ADAS systems remains open."
+        },
+        {
+          "id": "2612.01211v1",
+          "contribution": "Introduces FaB-Fly, a zero-shot hierarchical UAV navigation framework employing Foresight (predictive flight video) and Backtracking to select and verify landmark targets via a multimodal large language model, improving success rates in aerial vision-and-language navigation.",
+          "limitation": "Focus is on aerial UAV navigation rather than ground autonomous driving; computational trade-offs noted but scalability to real-time driving not assessed.",
+          "gap": "Adaptation for multimodal autonomous driving and explicit explainable reasoning for decision-making remains unaddressed."
+        },
+        {
+          "id": "2611.39156v1",
+          "contribution": "Develops a behavioral modeling and clustering-based evolutionary algorithm for diverse and safety-critical scenario generation in automated vehicles, optimizing scenario criticality while ensuring feature-based diversity in simulation.",
+          "limitation": "Relies on simulation and specific criticality metrics; transferability to real-world scenario diversity or explanation of generated scenario reasoning may be limited.",
+          "gap": "Linking generated safety-critical scenarios to interpretable explanations or understanding of driving behavior is not detailed."
+        },
+        {
+          "id": "2612.03092v1",
+          "contribution": "Proposes an auxiliary task predicting future correspondence distributions across visual frames to improve vision-language-action model robustness in indoor UAV control under visual degradation.",
+          "limitation": "Study focused on indoor UAVs with degraded vision; applicability to multimodal autonomous driving and comprehensive driving behavior understanding is uncertain.",
+          "gap": "No direct explanation of driving reasoning or integration with multimodal driving cues beyond vision and language."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal inputs and token compression are crucial for managing computational cost in autonomous systems while preserving meaningful scene context (DriveSink).",
+            "uncertainty": "Effectiveness of such approaches across different driving environments and modalities beyond visual tokens is uncertain.",
+            "evidence_ids": [
+              "2612.05634v1"
+            ]
+          },
+          {
+            "finding": "Safety-critical scenario generation increasingly uses optimization with feature-based diversity to enrich scenario sets for testing automated vehicles (2611.39156v1).",
+            "uncertainty": "Linking scenario diversity to explainable or interpretable driving behavior understanding remains to be demonstrated.",
+            "evidence_ids": [
+              "2611.39156v1"
+            ]
+          },
+          {
+            "finding": "Vision-language-action control frameworks benefit from predicting temporal visual correspondences to handle visual degradation for UAVs, suggesting potential benefits in multimodal robustness (2612.03092v1).",
+            "uncertainty": "Transferability of methods to ground autonomous driving and broader multimodal inputs is speculative.",
+            "evidence_ids": [
+              "2612.03092v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "DriveSink separates token selection from attention-based compensation yielding more robust token compression for driving MLLMs compared to methods discarding tokens outright.",
+            "limitation": "Focus is on inference speed and token utility rather than direct explainability or driving behavior analysis.",
+            "evidence_ids": [
+              "2612.05634v1"
+            ]
+          },
+          {
+            "comparison": "FaB-Fly integrates predictive foresight and backtracking using video generation and LLMs for navigation decision verification, contrasting with prior UAV navigation lacking backtracking.",
+            "limitation": "Applicability limited primarily to aerial navigation with natural language instructions, not vehicle driving on roads.",
+            "evidence_ids": [
+              "2612.01211v1"
+            ]
+          },
+          {
+            "comparison": "Scenario generation work (2611.39156v1) emphasizes diversity and criticality with clustering evolutionary algorithms over previous methods focused on single optimal scenarios.",
+            "limitation": "Does not explicitly connect scenario diversity with driver behavior understanding or explanation.",
+            "evidence_ids": [
+              "2611.39156v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can visual token compression with attention-sink compensation improve multimodal driving behavior understanding and real-time explainable reasoning?",
+            "hypothesis": "DriveSink's token compression and attention-sink methods preserve critical information for interpretable multimodal driving decisions without major accuracy loss.",
+            "method": "Integrate DriveSink compression into driving MLLMs with modules for driving behavior explanation; evaluate on public driving datasets with multimodal inputs.",
+            "datasets": "Use established driving benchmarks as in DriveSink plus datasets with annotated driving explanations (unverified).",
+            "baselines": "Original full-token models without compression; single-branch token pruning methods.",
+            "metrics": "Inference speedup, task accuracy, explanation faithfulness and user comprehension metrics.",
+            "compute": "Moderate GPU (e.g., RTX 3080), standard memory; multiple seeds for reproducibility.",
+            "risk": "Compressed tokens may lose subtle cues needed for fine explainability.",
+            "novelty_check": "DriveSink token compression applied to explanation modules for driving is novel per current literature.",
+            "priority_rationale": "Combines SOTA compression with explainable driving needs to improve feasible real-time multimodal understanding.",
+            "evidence_ids": [
+              "2612.05634v1"
+            ]
+          },
+          {
+            "question": "Does adding foresight and backtracking mechanisms with multimodal language models improve autonomous driving decision correctness and explainability?",
+            "hypothesis": "Foresight-generated scenario predictions combined with backtracking enable error recovery, improving success rate and decision interpretability in driving navigation.",
+            "method": "Adapt FaB-Fly framework for ground autonomous vehicles, incorporating LLM-based video scenario prediction and backtracking with controller feedback.",
+            "datasets": "Use urban driving navigation datasets with multimodal instruction (unverified) and synthetic scenarios.",
+            "baselines": "Standard autonomous navigation pipelines without foresight/backtracking; rule-based planners.",
+            "metrics": "Navigation success rate, error recovery frequency, user-rated explanation clarity.",
+            "compute": "High compute for video simulation and LLM inference; real-time constraints considered.",
+            "risk": "High compute may limit deployment; backward navigation may cause delays.",
+            "novelty_check": "Adaptation of foresight/backtracking with LLMs from UAV to autonomous driving unexplored.",
+            "priority_rationale": "Potential large impact on driving reliability and explainability; feasible with advances in onboard compute.",
+            "evidence_ids": [
+              "2612.01211v1"
+            ]
+          },
+          {
+            "question": "Can clustering-based multimodal behavioral scenario generation be linked with explainable driver behavior models to improve safety analysis?",
+            "hypothesis": "Integrating diverse safety-critical scenario generation with behavior models enables interpretable scenario explanations facilitating targeted safety interventions.",
+            "method": "Combine feature-driven scenario clustering algorithms with interpretable driving behavior prediction models; evaluate scenario explanation quality.",
+            "datasets": "Simulation-based scenario datasets as in 2611.39156v1; driving behavior datasets with explanation annotations (unverified).",
+            "baselines": "Scenario generation without explanation integration; opaque behavior models.",
+            "metrics": "Scenario diversity, explanation fidelity, safety-critical event prediction accuracy.",
+            "compute": "Moderate compute for simulation and clustering; typical deep model training.",
+            "risk": "Complexity in mapping scenarios to behavior explanations may reduce clarity.",
+            "novelty_check": "Cross-linking scenario generation and explainable behavior modeling is novel based on supplied papers.",
+            "priority_rationale": "Bridges scenario testing and human-centered explainable understanding, enhancing safety.",
+            "evidence_ids": [
+              "2611.39156v1",
+              "2612.05634v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.021630800000000002,
+        "status": "completed",
+        "estimated_cost_usd": 0.0046576000000000005,
+        "prompt_tokens": 5288,
+        "completion_tokens": 1589
+      }
     }
   },
   "zotero": {
@@ -7990,9 +8155,29 @@
         "2612.06007": {
           "status": "created",
           "item_key": "SWT25M5H"
+        },
+        "2611.39156": {
+          "status": "created",
+          "item_key": "W9BID9Q4"
+        },
+        "2612.01211": {
+          "status": "created",
+          "item_key": "5FHR7SJR"
+        },
+        "2612.03092": {
+          "status": "created",
+          "item_key": "AH8KICB3"
+        },
+        "2612.04397": {
+          "status": "created",
+          "item_key": "2CGSVG78"
+        },
+        "2612.05634": {
+          "status": "created",
+          "item_key": "UPZIK4CH"
         }
       },
-      "not_before": 1796420805.6792324
+      "not_before": 1796506848.7886717
     }
   }
 }

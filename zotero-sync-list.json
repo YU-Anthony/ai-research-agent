@@ -914,6 +914,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2611.39156",
+        "title": "Diverse Safety-Critical Scenario Generation for Automated Vehicles: A Feature-Driven Optimization Approach",
+        "url": "https://arxiv.org/abs/2611.39156",
+        "zotero_item_key": "W9BID9Q4",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2611.40897",
         "title": "GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models",
         "url": "https://arxiv.org/abs/2611.40897",
@@ -956,6 +963,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.01211",
+        "title": "FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation",
+        "url": "https://arxiv.org/abs/2612.01211",
+        "zotero_item_key": "5FHR7SJR",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.01806",
         "title": "Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs",
         "url": "https://arxiv.org/abs/2612.01806",
@@ -991,6 +1005,20 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.03092",
+        "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
+        "url": "https://arxiv.org/abs/2612.03092",
+        "zotero_item_key": "AH8KICB3",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.04397",
+        "title": "AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges",
+        "url": "https://arxiv.org/abs/2612.04397",
+        "zotero_item_key": "2CGSVG78",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.04922",
         "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
         "url": "https://arxiv.org/abs/2612.04922",
@@ -1016,6 +1044,13 @@
         "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.05416",
         "zotero_item_key": "6URUHTTI",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.05634",
+        "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+        "url": "https://arxiv.org/abs/2612.05634",
+        "zotero_item_key": "UPZIK4CH",
         "status": "created"
       },
       {
