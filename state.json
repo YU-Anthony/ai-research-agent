@@ -604,6 +604,26 @@
     "2612.03092": {
       "reported_at": "2026-12-05T21:40:13.401427+00:00",
       "version": "2612.03092v1"
+    },
+    "2612.02033": {
+      "reported_at": "2026-12-06T21:35:37.066350+00:00",
+      "version": "2612.02033v1"
+    },
+    "2612.01351": {
+      "reported_at": "2026-12-06T21:35:37.066350+00:00",
+      "version": "2612.01351v1"
+    },
+    "2612.00548": {
+      "reported_at": "2026-12-06T21:35:37.066350+00:00",
+      "version": "2612.00548v1"
+    },
+    "2612.00510": {
+      "reported_at": "2026-12-06T21:35:37.066350+00:00",
+      "version": "2612.00510v1"
+    },
+    "2612.00233": {
+      "reported_at": "2026-12-06T21:35:37.066350+00:00",
+      "version": "2612.00233v1"
     }
   },
   "requests": {
@@ -781,6 +801,13 @@
       "estimated_cost_usd": 0.0046576000000000005,
       "prompt_tokens": 5288,
       "completion_tokens": 1589
+    },
+    "actions-47704775680": {
+      "ceiling_usd": 0.0172584,
+      "status": "completed",
+      "estimated_cost_usd": 0.0036720000000000004,
+      "prompt_tokens": 2756,
+      "completion_tokens": 1606
     }
   },
   "papers": {
@@ -3627,7 +3654,7 @@
       "updated": "2026-12-01T15:31:32Z",
       "url": "https://arxiv.org/abs/2612.02033v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-05T21:40:14.292913+00:00"
+      "retrieved_at": "2026-12-06T21:35:38.102745+00:00"
     },
     "2612.01806": {
       "id": "2612.01806v1",
@@ -3662,7 +3689,7 @@
       "updated": "2026-12-01T09:19:36Z",
       "url": "https://arxiv.org/abs/2612.01351v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-05T21:40:14.292987+00:00"
+      "retrieved_at": "2026-12-06T21:35:38.102818+00:00"
     },
     "2612.01211": {
       "id": "2612.01211v1",
@@ -3729,7 +3756,7 @@
       "updated": "2026-11-30T23:31:33Z",
       "url": "https://arxiv.org/abs/2612.00548v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-05T21:40:14.293181+00:00"
+      "retrieved_at": "2026-12-06T21:35:38.103019+00:00"
     },
     "2612.00510": {
       "id": "2612.00510v1",
@@ -3744,7 +3771,7 @@
       "updated": "2026-11-30T23:01:24Z",
       "url": "https://arxiv.org/abs/2612.00510v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-05T21:40:14.293217+00:00"
+      "retrieved_at": "2026-12-06T21:35:38.103054+00:00"
     },
     "2612.00420": {
       "id": "2612.00420v1",
@@ -3775,7 +3802,7 @@
       "updated": "2026-11-30T19:19:17Z",
       "url": "https://arxiv.org/abs/2612.00233v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-05T21:40:14.293285+00:00"
+      "retrieved_at": "2026-12-06T21:35:38.103122+00:00"
     },
     "2612.00190": {
       "id": "2612.00190v1",
@@ -7593,6 +7620,149 @@
         "prompt_tokens": 5288,
         "completion_tokens": 1589
       }
+    },
+    "actions-47704775680": {
+      "created_at": "2026-12-06T21:35:37.066350+00:00",
+      "papers": [
+        {
+          "id": "2612.02033v1",
+          "contribution": "Proposes multimodal ISAC design principles linking sensor modalities, delay, calibration, and cost for integrated sensing and communication, demonstrated via UAV tracking with camera and radio modalities.",
+          "limitation": "Focuses on UAV tracking and theoretical framework; applicability to autonomous driving scenarios and driving behavior understanding remains to be validated.",
+          "gap": "Needs extension to multimodal driving data and explainable driving reasoning applications, especially for traffic interactions and driver-state understanding."
+        },
+        {
+          "id": "2612.01351v1",
+          "contribution": "Introduces Discrepancy-Guided Visual Refinement (DGVR) for multimodal vehicle re-identification, combining foreground/background attention from vision-language models to refine discriminative visual features across modalities.",
+          "limitation": "Targets vehicle re-identification rather than behavior understanding or driving decision explanations; multimodal fusion primarily for visual identity, not behavior analysis.",
+          "gap": "Limited insight into multimodal fusion for dynamic driving behavior understanding or explainable reasoning in autonomous driving contexts."
+        },
+        {
+          "id": "2612.00548v1",
+          "contribution": "Presents CityPedia using masked autoencoders and visual atoms for spatially-resolved concept grounding in urban camera footage, enabling efficient retrieval and localization of complex urban visual concepts.",
+          "limitation": "Focuses on urban visual concept retrieval and grounding; direct application to multimodal driving behavior modeling or explainable driving reasoning is indirect.",
+          "gap": "Translating reusable visual encyclopedias into interpretable driving behavior representations and multimodal reasoning remains unexplored."
+        },
+        {
+          "id": "2612.00510v1",
+          "contribution": "Proposes TIERFLOW, a precision-aware framework for self-improving AI agents on heterogeneous edge-cloud hardware, stabilizing online learning with quantization twins, demonstrated on multimodal agents.",
+          "limitation": "Case study does not specifically address autonomous driving tasks or driving behavior understanding; hardware-centric focus may limit behavioral insights.",
+          "gap": "Integration of evolving driving behavior models and explainable reasoning in edge-cloud multimodal systems needs further investigation."
+        },
+        {
+          "id": "2612.00233v1",
+          "contribution": "Evaluates visualizations for vehicle trajectory distributions, finding that explicit distributional displays (spaghetti and density contour plots) aid human interception tasks better than single-trajectory views.",
+          "limitation": "Focuses on human visualization of trajectories; does not address machine multimodal modeling or explainability in autonomous driving systems.",
+          "gap": "Bridging from trajectory visualization to explainable multimodal driving reasoning and behavior understanding is yet to be achieved."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal approaches leverage complementary sensor or modality information to improve aspects of vehicle or environment understanding (e.g., ISAC principles, visual refinement).",
+            "uncertainty": "Whether principles from sensor integration or visual refinement techniques translate effectively to behavior analysis and explainable reasoning is unclear.",
+            "evidence_ids": [
+              "2612.02033v1",
+              "2612.01351v1"
+            ]
+          },
+          {
+            "finding": "Reusable, spatially-resolved visual representations (CityPedia) and effective visualizations (trajectory distributions) enhance urban scene understanding and retrieval.",
+            "uncertainty": "Their utility for dynamic driving behavior modeling or explanation in multimodal autonomous driving systems remains to be demonstrated.",
+            "evidence_ids": [
+              "2612.00548v1",
+              "2612.00233v1"
+            ]
+          },
+          {
+            "finding": "Self-improving AI agents on heterogeneous hardware can improve adaptation and efficiency (TIERFLOW), suggesting potential for embedded autonomous driving agents.",
+            "uncertainty": "The challenge of integrating online learning with explainable multimodal driving reasoning in constrained edge environments requires further exploration.",
+            "evidence_ids": [
+              "2612.00510v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "2612.02033v1 and 2612.00548v1 both emphasize multimodal data but focus differently: ISAC targets sensor integration for physical actions, CityPedia centers on visual concept grounding for urban analysis.",
+            "limitation": "Neither directly addresses driving behavior understanding or explainable driving reasoning comprehensively.",
+            "evidence_ids": [
+              "2612.02033v1",
+              "2612.00548v1"
+            ]
+          },
+          {
+            "comparison": "2612.01351v1 concentrates on multimodal vehicle identity features with vision-language models, while 2612.00233v1 explores human-interpretable trajectory visualizations for task performance.",
+            "limitation": "One targets machine perception, the other human visualization; both fall short on integrated autonomous driving behavior modeling or reasoning.",
+            "evidence_ids": [
+              "2612.01351v1",
+              "2612.00233v1"
+            ]
+          },
+          {
+            "comparison": "2612.00510v1 proposes efficient online learning on diverse hardware platforms, potentially enabling adaptive multimodal agents, contrasting with offline, static modeling approaches in other papers.",
+            "limitation": "Not specialized for driving scenarios or explainability, indicating a gap toward seamless multimodal driving behavior adaptation and transparency.",
+            "evidence_ids": [
+              "2612.00510v1",
+              "2612.02033v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can multimodal ISAC principles improve explainable driving behavior understanding in urban autonomous vehicles?",
+            "hypothesis": "Integrating complementary sensing modalities with timing and cost considerations enhances behavior perception and explanation accuracy.",
+            "method": "Extend ISAC framework to combine camera, radar, and communication data in driving scenarios; evaluate behavior classification and explanation fidelity.",
+            "datasets": "Public urban driving datasets with multimodal sensors (e.g., nuScenes, Waymo); simulated multimodal data for controlled studies.",
+            "baselines": "Single-modality models; conventional sensor fusion without cost-delay modeling.",
+            "metrics": "Behavior classification accuracy, explanation faithfulness, latency, computational cost.",
+            "compute": "Moderate GPU clusters; sensor data preprocessing; multiple seeds; memory for multimodal data storage.",
+            "risk": "Complexity in balancing modalities and delays; real-time constraints may limit model size.",
+            "novelty_check": "No existing ISAC-based driving behavior explanation reported; novel integration combining cost-delay with explainable AI.",
+            "priority_rationale": "Addresses fundamental multimodal behavior understanding and explanation in real settings, bridging communication and sensing.",
+            "evidence_ids": [
+              "2612.02033v1",
+              "2612.00548v1"
+            ]
+          },
+          {
+            "question": "Does discrepancy-guided visual refinement improve interpretable driving behavior recognition from multimodal in-vehicle sensors?",
+            "hypothesis": "Using attention discrepancy between modalities highlights discriminative behavior cues, enhancing recognition and explanation clarity.",
+            "method": "Adapt DGVR modules to fuse camera and sensor data for driver behavior classification; analyze attention-based explanations.",
+            "datasets": "Driver action and state datasets with multimodal inputs (e.g., HEV-I, DAD).",
+            "baselines": "Standard multimodal fusion models without discrepancy refinement.",
+            "metrics": "Recognition accuracy, explanation alignment with expert labels, computational efficiency.",
+            "compute": "Standard GPUs, multiple runs for robustness.",
+            "risk": "Differences in driver behavior versus identity recognition may reduce discrepancy utility.",
+            "novelty_check": "First adaption of DGVR style attention discrepancy for driving behavior recognition and explanation.",
+            "priority_rationale": "Leverages successful vehicle ID method for behavior explainability focusing on discriminative cues.",
+            "evidence_ids": [
+              "2612.01351v1"
+            ]
+          },
+          {
+            "question": "Can spatially resolved visual encyclopedias like CityPedia support human-centered explainable traffic interaction analyses?",
+            "hypothesis": "Reusing sparse concept atoms facilitates efficient querying and explanation of complex traffic behaviors from extensive footage.",
+            "method": "Apply CityPedia to urban driving videos for behavior pattern retrieval and explanation; compare to zero-shot embeddings.",
+            "datasets": "Large-scale urban dashcam or surveillance datasets with labeled behaviors.",
+            "baselines": "Zero-shot retrieval; traditional embedding-based concept localization.",
+            "metrics": "Query accuracy, explanation relevance, computational speed.",
+            "compute": "High performance GPUs for large-scale video processing; memory for encyclopedia storage.",
+            "risk": "Sparse atoms may not capture dynamic behavior changes fully.",
+            "novelty_check": "Extends concept grounding to dynamic behavior explanations in traffic scenes.",
+            "priority_rationale": "Bridges visual concept grounding with human-centered explainable traffic behavior analysis.",
+            "evidence_ids": [
+              "2612.00548v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0172584,
+        "status": "completed",
+        "estimated_cost_usd": 0.0036720000000000004,
+        "prompt_tokens": 2756,
+        "completion_tokens": 1606
+      }
     }
   },
   "zotero": {
@@ -8175,9 +8345,29 @@
         "2612.05634": {
           "status": "created",
           "item_key": "UPZIK4CH"
+        },
+        "2612.00233": {
+          "status": "created",
+          "item_key": "FBXZ3Z5T"
+        },
+        "2612.00510": {
+          "status": "created",
+          "item_key": "T6X5TD7M"
+        },
+        "2612.00548": {
+          "status": "created",
+          "item_key": "VQV3988E"
+        },
+        "2612.01351": {
+          "status": "created",
+          "item_key": "TNM9FEWJ"
+        },
+        "2612.02033": {
+          "status": "created",
+          "item_key": "8B4W3APT"
         }
       },
-      "not_before": 1796506848.7886717
+      "not_before": 1796592974.4356081
     }
   }
 }

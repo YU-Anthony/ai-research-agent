@@ -942,10 +942,31 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.00233",
+        "title": "Visualizing distributions of vehicle trajectories through naturalistic environments",
+        "url": "https://arxiv.org/abs/2612.00233",
+        "zotero_item_key": "FBXZ3Z5T",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.00420",
         "title": "A Vision for Hierarchical World Models for City-Scale Intelligence",
         "url": "https://arxiv.org/abs/2612.00420",
         "zotero_item_key": "3UJM6ZK7",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.00510",
+        "title": "Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study",
+        "url": "https://arxiv.org/abs/2612.00510",
+        "zotero_item_key": "T6X5TD7M",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.00548",
+        "title": "CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis",
+        "url": "https://arxiv.org/abs/2612.00548",
+        "zotero_item_key": "VQV3988E",
         "status": "created"
       },
       {
@@ -970,10 +991,24 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.01351",
+        "title": "Focus then Discriminate: Discrepancy-Guided Visual Refinement for Multi-modal Vehicle Re-Identification",
+        "url": "https://arxiv.org/abs/2612.01351",
+        "zotero_item_key": "TNM9FEWJ",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.01806",
         "title": "Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs",
         "url": "https://arxiv.org/abs/2612.01806",
         "zotero_item_key": "SZDMKTE8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.02033",
+        "title": "Multimodal ISAC: Principles, Simulation, and Design Lessons",
+        "url": "https://arxiv.org/abs/2612.02033",
+        "zotero_item_key": "8B4W3APT",
         "status": "created"
       },
       {
