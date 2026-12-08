@@ -1094,6 +1094,41 @@
         "url": "https://arxiv.org/abs/2612.06007",
         "zotero_item_key": "SWT25M5H",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.06581",
+        "title": "AGI-Coop: A Real-World Air-Ground-Infrastructure Cooperative Perception Dataset",
+        "url": "https://arxiv.org/abs/2612.06581",
+        "zotero_item_key": "I2UQ955B",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.06583",
+        "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.06583",
+        "zotero_item_key": "3XTHTHGG",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.06674",
+        "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+        "url": "https://arxiv.org/abs/2612.06674",
+        "zotero_item_key": "NQWED5EW",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.06771",
+        "title": "EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions",
+        "url": "https://arxiv.org/abs/2612.06771",
+        "zotero_item_key": "ADRBFMID",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.07032",
+        "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.07032",
+        "zotero_item_key": "8DESSHCZ",
+        "status": "created"
       }
     ]
   }

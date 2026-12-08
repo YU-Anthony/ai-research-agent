@@ -624,6 +624,26 @@
     "2612.00233": {
       "reported_at": "2026-12-06T21:35:37.066350+00:00",
       "version": "2612.00233v1"
+    },
+    "2612.07032": {
+      "reported_at": "2026-12-08T03:17:25.658300+00:00",
+      "version": "2612.07032v1"
+    },
+    "2612.06581": {
+      "reported_at": "2026-12-08T03:17:25.658300+00:00",
+      "version": "2612.06581v1"
+    },
+    "2612.06771": {
+      "reported_at": "2026-12-08T03:17:25.658300+00:00",
+      "version": "2612.06771v1"
+    },
+    "2612.06583": {
+      "reported_at": "2026-12-08T03:17:25.658300+00:00",
+      "version": "2612.06583v1"
+    },
+    "2612.06674": {
+      "reported_at": "2026-12-08T03:17:25.658300+00:00",
+      "version": "2612.06674v1"
     }
   },
   "requests": {
@@ -808,6 +828,13 @@
       "estimated_cost_usd": 0.0036720000000000004,
       "prompt_tokens": 2756,
       "completion_tokens": 1606
+    },
+    "actions-47977543177": {
+      "ceiling_usd": 0.018084,
+      "status": "completed",
+      "estimated_cost_usd": 0.0038891999999999998,
+      "prompt_tokens": 3483,
+      "completion_tokens": 1560
     }
   },
   "papers": {
@@ -3988,6 +4015,128 @@
       "url": "https://arxiv.org/abs/2612.04397v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-05T21:40:14.293104+00:00"
+    },
+    "2612.07032": {
+      "id": "2612.07032v1",
+      "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+      "abstract": "End-to-end (E2E) autonomous driving has advanced rapidly, with growing emphasis on ensuring driving safety. However, reaching a destination along a prescribed route also requires navigation reasoning, such as choosing the right lane well before an upcoming turn, which has been largely overlooked as an explicit decision in E2E planning. To this end, we propose NaviDrive, an E2E framework that first decides the navigation intent and then plans the trajectory to realize it. Specifically, IntentGuide predicts a navigation meta-action from the standard-definition (SD) route and sensor observations, and IntentExpert executes it with a dedicated trajectory expert under Safety Guardrail. Furthermore, to address the scarcity of lane changes and turns in real-world logs, Counterfactual Navigation Augmentation renders photorealistic demonstrations of the maneuvers required under alternative lanes or routes. As a result, NaviDrive achieves state-of-the-art performance, with a RouteDS of 74.4 in closed-loop evaluation on Odyssey and an EPDMS of 90.8 in open-loop evaluation on NAVSIM.",
+      "authors": [
+        "Jungho Kim",
+        "Jiyong Oh",
+        "Seunghoon Yu",
+        "Heecheol Yoo",
+        "Jeongseok Moon",
+        "Geonho Bang",
+        "Sungoh Jeong",
+        "Soonmin Hwang",
+        "Jun Won Choi"
+      ],
+      "published": "2026-12-04T08:02:27Z",
+      "updated": "2026-12-04T08:02:27Z",
+      "url": "https://arxiv.org/abs/2612.07032v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-08T03:17:26.713735+00:00"
+    },
+    "2612.07001": {
+      "id": "2612.07001v1",
+      "title": "Annealed Particle Consensus for Multimodal Motion Planning",
+      "abstract": "Sampling-based model predictive control (MPC) requires efficient exploration of high-dimensional control-sequence spaces under a limited sampling budget. A key challenge is to refine multiple promising solution candidates while preserving sufficient diversity among them. We propose Annealed Particle Consensus (APC), a unified framework that promotes consensus within promising solution regions while preserving diversity across them. By varying its parameters, APC continuously interpolates between single-mode exploitation and multimodal exploration. We evaluate APC on navigation tasks with unicycle and omnidirectional vehicle models, as well as on quadruped locomotion. Despite substantial differences in the degree of multimodality required across these tasks, APC can be adapted to each task through black-box parameter tuning within the same framework. APC outperforms existing methods across most benchmark settings and performs consistently well across all evaluated tasks. Finally, real-world experiments with dynamic obstacles demonstrate the practical applicability of APC. Project page: https://smrg-aist.github.io/proj_mz_apc/",
+      "authors": [
+        "Mizuho Aoki",
+        "Taku Okawara",
+        "Aoki Takanose",
+        "Kenji Koide",
+        "Shuji Oishi",
+        "Masashi Yokozuka"
+      ],
+      "published": "2026-12-04T07:32:53Z",
+      "updated": "2026-12-04T07:32:53Z",
+      "url": "https://arxiv.org/abs/2612.07001v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-08T03:17:26.713780+00:00"
+    },
+    "2612.06771": {
+      "id": "2612.06771v1",
+      "title": "EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions",
+      "abstract": "Roadside highway vehicle perception requires continuous monitoring across daytime and nighttime conditions. When road lighting is absent, poorly visible vehicle bodies, severe headlight glare, and high-speed motion challenge conventional RGB-based vehicle detection. While event cameras offer high dynamic range and microsecond temporal resolution, existing traffic datasets primarily focus on vehicle-mounted perception or urban roadside monitoring. Real-world benchmarks combining paired RGB-Event sensing, fixed highway viewpoints, and coverage of both lit and unlit nighttime conditions remain limited. To bridge this gap, we present EVHW, a paired roadside RGB-Event dataset and benchmark, collected on two highways in urban and mountainous environments. EVHW covers five operating conditions, including daytime, dusk, and nighttime with and without road lighting. Extensive evaluations across RGB, Event, and multimodal baselines show that while conventional detectors degrade severely in unlit scenes, event-based models achieve remarkable accuracy and cross-site transferability by capturing clean, motion-focused dynamics. The evaluated RGB-Event fusion baselines exhibit wide performance variance across architectures and have yet to consistently surpass the strongest uni-modal models, indicating that further architectural advances are needed to fully unlock dual-modality complementarity. EVHW establishes a testbed for studying illumination robustness, cross-site generalization, and reliable multimodal fusion for roadside highway perception. Dataset is avaliable at: https://haidongwang96.github.io/evhw/",
+      "authors": [
+        "Haidong Wang",
+        "Weipeng Hu",
+        "Hengxing Cai",
+        "Junzhou Chen",
+        "Kaifeng Lin",
+        "Xiying Li",
+        "Xiaogang Xiong",
+        "Renxin Zhong"
+      ],
+      "published": "2026-12-04T03:14:12Z",
+      "updated": "2026-12-04T03:14:12Z",
+      "url": "https://arxiv.org/abs/2612.06771v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-08T03:17:26.713820+00:00"
+    },
+    "2612.06674": {
+      "id": "2612.06674v1",
+      "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+      "abstract": "Dense and reliable depth is essential for 3D scene understanding in intelligent vehicles and provides geometric conditioning for novel-view synthesis (NVS) from limited observations. However, recovering dense depth from a single image and sparse automotive range measurements remains challenging due to sparsity, noise, and multipath interference, particularly in radar. We propose PhyMulti3D, a training-free, physics-guided framework that reconstructs depth from a single image and sparse radar or LiDAR measurements through explicit geometric modeling rather than a trained network. PhyMulti3D filters sparse measurements, partitions the scene into semantic segments, and fits class-specific geometric priors using positivity-constrained planes or constant-depth models, which it then refines through a segmentation-gated local Gaussian process using only measurements from the same segment. We evaluate PhyMulti3D on 50 autonomous driving scenes from the View of Delft dataset, assessing both raw depth accuracy and downstream NVS quality. It achieves mean absolute errors (MAEs) of 5.42 m with radar and 3.08 m with only 1,000 LiDAR points per scene, reducing the MAE relative to RadarCamDepth and CompletionFormer by 7.7% and 44.4% with radar and by 54.2% and 17.3% with sparse LiDAR. For the downstream task of NVS, conditioning the GEN3C video diffusion model on its geometry improves PSNR and SSIM by 22.8% and 11.7% and reduces LPIPS, FID, and temporal LPIPS by 32.3%, 58.8%, and 61.5%, respectively, compared with monocular depth conditioning. Furthermore, we show that using only a single image and sparse radar measurements, PhyMulti3D outperforms NVS conditioning on ten multi-view RGB images collected across space and time.",
+      "authors": [
+        "Chi-Shiang Gau",
+        "Konstantinos D. Polyzos",
+        "Amirhosein Javadi",
+        "Tara Javidi"
+      ],
+      "published": "2026-12-04T00:57:25Z",
+      "updated": "2026-12-04T00:57:25Z",
+      "url": "https://arxiv.org/abs/2612.06674v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-08T03:17:26.713853+00:00"
+    },
+    "2612.06583": {
+      "id": "2612.06583v1",
+      "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+      "abstract": "Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly, a large-scale synthetic benchmark for multimodal anomaly detection in autonomous driving. Generated in CARLA, CarlAnomaly provides synchronized RGB, depth, segmentation, LiDAR, GNSS, IMU, weather, collision, and driver-control data for human-verified normal and anomalous scenarios. It enables controlled and reproducible evaluation of unknown objects, contextual anomalies, temporal anomalies, and covariate shifts at sample, sensor, timestep, and scenario levels. Experiments with representative baselines show that the evaluated methods struggle to generalize across anomaly types and evaluation tiers, motivating methods that integrate visual appearance, 3D geometry, temporal dynamics, and semantic scene understanding. The dataset and other resources are available at https://www.carlanomaly.de.",
+      "authors": [
+        "Konstantin Kirchheim",
+        "Theo Langer",
+        "Max Peter Ronecker",
+        "Benjamin Noack",
+        "Daniel Watzenig",
+        "Frank Ortmeier"
+      ],
+      "published": "2026-12-03T22:11:13Z",
+      "updated": "2026-12-03T22:11:13Z",
+      "url": "https://arxiv.org/abs/2612.06583v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-08T03:17:26.713880+00:00"
+    },
+    "2612.06581": {
+      "id": "2612.06581v1",
+      "title": "AGI-Coop: A Real-World Air-Ground-Infrastructure Cooperative Perception Dataset",
+      "abstract": "Existing cooperative perception (CP) systems primarily rely on ground vehicles and roadside sensors, whose coverage is constrained by occlusions and fixed deployment locations. Unmanned aerial vehicles (UAVs) are promising complements to ground agents by providing flexible bird's-eye viewpoints with broader coverage and reduced occlusions. However, multimodal, multi-agent CP involving both ground and aerial sensing units remains underexplored. To bridge this gap, we introduce AGI-Coop, the first real-world Air-Ground-Infrastructure CP dataset collected at a signalized urban intersection using two instrumented vehicles, one roadside infrastructure, and two UAVs operating in hovering and escort modes at different altitudes. The dataset comprises 54K synchronized multi-agent frames with over 3.6M annotated 3D bounding boxes, including 163K LiDAR sweeps from three ground agents and 84K UAV images. A photogrammetry-based alignment pipeline accurately registers UAV imagery with ground sensor observations in a shared metric frame. We provide benchmarks of representative ground-level and air-ground CP methods across diverse agent configurations and fusion strategies. Results highlight the strength of cooperative agents and the complementary benefits of UAV observations. A sample dataset of AGI-Coop is available at https://purr.purdue.edu/projects/cooperativepercep. The full dataset and codebase will be publicly released upon publication.",
+      "authors": [
+        "Tianheng Zhu",
+        "Yumeng Bai",
+        "Zhenhao Wang",
+        "Ismaila A. Olaniyi",
+        "Zichong Yang",
+        "Juntong Peng",
+        "Vamsi K. Bandaru",
+        "Mario A. Romero",
+        "Jiayu Zhu",
+        "Wangzhi Li",
+        "Gengyue Han",
+        "Yongkang Li",
+        "Yilin Wang",
+        "Jinha Jung",
+        "Andrew Tarko",
+        "Ziran Wang",
+        "Yiheng Feng"
+      ],
+      "published": "2026-12-03T22:08:12Z",
+      "updated": "2026-12-03T22:08:12Z",
+      "url": "https://arxiv.org/abs/2612.06581v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-08T03:17:26.713924+00:00"
     }
   },
   "history": {
@@ -7763,6 +7912,155 @@
         "prompt_tokens": 2756,
         "completion_tokens": 1606
       }
+    },
+    "actions-47977543177": {
+      "created_at": "2026-12-08T03:17:25.658300+00:00",
+      "papers": [
+        {
+          "id": "2612.07032v1",
+          "contribution": "Proposes NaviDrive, an end-to-end autonomous driving system that explicitly predicts navigation intent and executes it via intent-specific trajectory experts, improving navigation-related decisions like lane changes and turns.",
+          "limitation": "Focuses on navigation reasoning but may not address rare anomaly detection or multimodal sensor fusion in complex traffic interactions fully.",
+          "gap": "Integration with richer multimodal sensing and diverse behavioral anomaly detection remains unexplored."
+        },
+        {
+          "id": "2612.06581v1",
+          "contribution": "Introduces AGI-Coop, a large-scale real-world dataset for cooperative perception combining air (UAV), ground vehicles, and infrastructure with multimodal sensors, supporting benchmarking of cooperative perception methods.",
+          "limitation": "Currently provides benchmarks mainly for perception; explicit driving behavior understanding and explainable reasoning are not emphasized.",
+          "gap": "Research gap in leveraging cooperative multimodal data for autonomous driving behavior understanding and reasoning with explainability."
+        },
+        {
+          "id": "2612.06771v1",
+          "contribution": "Presents EVHW, an RGB-Event multimodal dataset for roadside highway vehicle perception under varied lighting, demonstrating event cameras' robustness to illumination changes and challenges in consistent multimodal fusion.",
+          "limitation": "Focuses on perception robustness under lighting variations, does not target autonomous driving decision-making or behavior explainability directly.",
+          "gap": "A need exists for architectures to fully exploit complementary multimodal data for driving behavior understanding and reasoning."
+        },
+        {
+          "id": "2612.06583v1",
+          "contribution": "CarlAnomaly introduces a large-scale synthetic multimodal anomaly detection benchmark for autonomous driving with diverse sensor data and varied anomaly types, facilitating comprehensive evaluation.",
+          "limitation": "Synthetic nature may limit real-world transfer; evaluated methods struggle to generalize across anomaly types.",
+          "gap": "Effective multimodal anomaly detection approaches integrating semantic, temporal, and geometric cues remain a challenge, especially for rare driving behaviors."
+        },
+        {
+          "id": "2612.06674v1",
+          "contribution": "Proposes PhyMulti3D, a physics-guided, training-free framework for dense 3D reconstruction via explicit geometric association of sparse radar and camera data, improving depth accuracy for autonomous driving scenes.",
+          "limitation": "Focused primarily on depth estimation and novel view synthesis, less on higher-level driving behavior understanding or explainable decision-making.",
+          "gap": "Bridging physical multimodal sensor fusion to behavior understanding and explainable autonomous driving decisions is unaddressed."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal sensor fusion (RGB, event cameras, radar, LiDAR) enhances robustness in perception but fusion architectures lack consistent performance and full complementarity exploitation.",
+            "uncertainty": "Optimal architectures to reliably exploit multimodal complementarities for downstream autonomous driving tasks remain uncertain.",
+            "evidence_ids": [
+              "2612.06771v1",
+              "2612.06674v1"
+            ]
+          },
+          {
+            "finding": "Datasets integrating multimodal sensing from diverse platforms (vehicle, infrastructure, UAV) enable expanded cooperative perception capabilities for autonomous driving.",
+            "uncertainty": "The impact of such datasets on improving downstream driving behavior understanding and explainable reasoning is still limited.",
+            "evidence_ids": [
+              "2612.06581v1",
+              "2612.06771v1"
+            ]
+          },
+          {
+            "finding": "Navigation reasoning explicit in E2E autonomous driving systems improves route-level decision making but is rarely combined with multimodal anomaly or behavior understanding modules.",
+            "uncertainty": "Whether integration of navigation-focused E2E models with multimodal anomaly detection and cooperative perception further advances safe driving is to be tested.",
+            "evidence_ids": [
+              "2612.07032v1",
+              "2612.06583v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "NaviDrive (2612.07032v1) explicitly separates navigation intent from trajectory planning, whereas others focus mainly on perception or anomaly detection without explicit high-level navigational reasoning.",
+            "limitation": "NaviDrive currently uses standard sensors and route info; integration with cooperative or multimodal datasets is not shown.",
+            "evidence_ids": [
+              "2612.07032v1",
+              "2612.06581v1",
+              "2612.06771v1"
+            ]
+          },
+          {
+            "comparison": "CarlAnomaly (2612.06583v1) offers rich multimodal anomaly detection scenarios synthetically, contrasting with real-world cooperative multimodal perception in AGI-Coop (2612.06581v1).",
+            "limitation": "Synthetic anomalies may reduce real-world applicability; AGI-Coop lacks behavior understanding benchmarks.",
+            "evidence_ids": [
+              "2612.06583v1",
+              "2612.06581v1"
+            ]
+          },
+          {
+            "comparison": "PhyMulti3D (2612.06674v1) uses physics-based models for multimodal depth reconstruction, differing from learning-based fusion in EVHW (2612.06771v1), highlighting training-free vs. learned approaches.",
+            "limitation": "Neither fully addresses behavior-level reasoning or explanation in driving contexts.",
+            "evidence_ids": [
+              "2612.06674v1",
+              "2612.06771v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can explicit navigation intent models like NaviDrive enhance anomaly detection when fused with multimodal cooperative perception data?",
+            "hypothesis": "Fusing NaviDrive's navigation reasoning with cooperative multimodal perception data improves detection and interpretation of navigation-related anomalies.",
+            "method": "Integrate NaviDrive with AGI-Coop sensors using multimodal fusion and anomaly detection pipelines.",
+            "datasets": "AGI-Coop, CarlAnomaly",
+            "baselines": "NaviDrive, state-of-art anomaly detectors",
+            "metrics": "RouteDS, anomaly detection accuracy, EPDMS",
+            "compute": "Multi-GPU training with repetition seeds, moderate memory/time",
+            "risk": "Complexity in fusion and data alignment may hinder gains.",
+            "novelty_check": "No prior work integrating explicit intent models with cooperative anomaly detection found.",
+            "priority_rationale": "Combines navigation reasoning with anomaly detection enhancing safety and explanation.",
+            "evidence_ids": [
+              "2612.07032v1",
+              "2612.06581v1",
+              "2612.06583v1"
+            ]
+          },
+          {
+            "question": "Can multimodal fusion architectures be designed to consistently outperform unimodal models in adverse illumination driving scenarios?",
+            "hypothesis": "Advanced multimodal fusion architectures surpass the best unimodal perception under difficult lighting and weather conditions.",
+            "method": "Develop and benchmark fusion models on EVHW multimodal RGB-Event and radar-camera datasets.",
+            "datasets": "EVHW, PhyMulti3D",
+            "baselines": "Uni-modal (RGB, event, radar) detectors",
+            "metrics": "Detection accuracy, cross-site generalization",
+            "compute": "High compute for multimodal training/testing, multiple seeds",
+            "risk": "Fusion complexity may increase variance and training instability.",
+            "novelty_check": "EVHW shows fusion variance; novel fusion designs needed.",
+            "priority_rationale": "Improves perception reliability under real-world dynamic illumination.",
+            "evidence_ids": [
+              "2612.06771v1",
+              "2612.06674v1"
+            ]
+          },
+          {
+            "question": "How can physics-guided multimodal reconstruction frameworks contribute to explainable reasoning in autonomous driving decisions?",
+            "hypothesis": "Physics-guided multimodal depth reconstruction provides interpretable geometric cues that enhance explainable reasoning in driving behavior prediction.",
+            "method": "Integrate PhyMulti3D with navigation and behavior prediction systems, analyze effects on explanation fidelity.",
+            "datasets": "View of Delft, AGI-Coop",
+            "baselines": "Learning-based depth and behavior models without physics guidance",
+            "metrics": "Explanation faithfulness, behavior prediction accuracy",
+            "compute": "Moderate compute; emphasis on modular architecture testing.",
+            "risk": "Physics models may not generalize across complex scenarios.",
+            "novelty_check": "Unexplored combination of physics-guided depth with explainable driving reasoning.",
+            "priority_rationale": "Bridges low-level geometry with high-level explainability enhancing trust.",
+            "evidence_ids": [
+              "2612.06674v1",
+              "2612.07032v1",
+              "2612.06581v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.018084,
+        "status": "completed",
+        "estimated_cost_usd": 0.0038891999999999998,
+        "prompt_tokens": 3483,
+        "completion_tokens": 1560
+      }
     }
   },
   "zotero": {
@@ -8365,9 +8663,29 @@
         "2612.02033": {
           "status": "created",
           "item_key": "8B4W3APT"
+        },
+        "2612.06581": {
+          "status": "created",
+          "item_key": "I2UQ955B"
+        },
+        "2612.06583": {
+          "status": "created",
+          "item_key": "3XTHTHGG"
+        },
+        "2612.06674": {
+          "status": "created",
+          "item_key": "NQWED5EW"
+        },
+        "2612.06771": {
+          "status": "created",
+          "item_key": "ADRBFMID"
+        },
+        "2612.07032": {
+          "status": "created",
+          "item_key": "8DESSHCZ"
         }
       },
-      "not_before": 1796592974.4356081
+      "not_before": 1796699884.4002929
     }
   }
 }
