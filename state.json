@@ -644,6 +644,34 @@
     "2612.06674": {
       "reported_at": "2026-12-08T03:17:25.658300+00:00",
       "version": "2612.06674v1"
+    },
+    "2612.11683": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.11683v1"
+    },
+    "2612.11530": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.11530v1"
+    },
+    "2612.11451": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.11451v1"
+    },
+    "2612.10842": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.10842v1"
+    },
+    "2612.10094": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.10094v1"
+    },
+    "2612.09691": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.09691v1"
+    },
+    "2612.09686": {
+      "reported_at": "2026-12-09T00:29:14.749076+00:00",
+      "version": "2612.09686v1"
     }
   },
   "requests": {
@@ -835,6 +863,13 @@
       "estimated_cost_usd": 0.0038891999999999998,
       "prompt_tokens": 3483,
       "completion_tokens": 1560
+    },
+    "actions-48196335924": {
+      "ceiling_usd": 0.024185599999999998,
+      "status": "completed",
+      "estimated_cost_usd": 0.0058124,
+      "prompt_tokens": 6855,
+      "completion_tokens": 1919
     }
   },
   "papers": {
@@ -4053,7 +4088,7 @@
       "updated": "2026-12-04T07:32:53Z",
       "url": "https://arxiv.org/abs/2612.07001v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-08T03:17:26.713780+00:00"
+      "retrieved_at": "2026-12-09T00:29:15.674671+00:00"
     },
     "2612.06771": {
       "id": "2612.06771v1",
@@ -4137,6 +4172,215 @@
       "url": "https://arxiv.org/abs/2612.06581v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-08T03:17:26.713924+00:00"
+    },
+    "2612.11683": {
+      "id": "2612.11683v1",
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "abstract": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse kilometer-scale outdoor environments. Existing UAV-VLN methods often fail to fully exploit contextual signals across modality, time, and prior experience. This limitation manifests in three aspects: predominant reliance on RGB-only inputs, discrete-frame inputs unable to capture temporal dynamics, and lack of episodic memory. To this end, we propose STEMFly, a unified framework grounded in Sensor signals, Temporal diversity, and Episodic Memory. Our framework remedies the above shortcomings with tailored designs. We first incorporate multimodal sensor cues and embed them into semantically grounded language representations to break the reliance on pure RGB inputs. We then select informative observations based on visual diversity to construct temporally enriched sequences and capture underlying temporal dynamics. Finally, we introduce episodic memory retrieval to verify navigation results and produce more reliable termination judgments. Beyond methodological advances, we address systematic annotation inconsistencies in the OpenUAV benchmark and release an updated evaluation protocol. Evaluated on the original OpenUAV benchmark, our approach surpasses the prior state-of-the-art TravelUAV, yielding absolute gains of 7.89% in Success Rate (SR) and 6.32% in Success Weighted by Path Length (SPL), alongside a navigation error reduction of 9.25 meters on the full Test Unseen Object split. Consistent performance improvements are further validated on our rectified benchmark. These results highlight that holistic contextual grounding integrating multimodal sensing, temporal modeling, and episodic memory is essential for advancing UAV-VLN performance.",
+      "authors": [
+        "Guangdao Zhu",
+        "Xu Chen",
+        "Shuhong Hou",
+        "Weili Guan",
+        "Bin Chen",
+        "Yaowei Wang",
+        "Xiang Deng"
+      ],
+      "published": "2026-12-07T18:52:54Z",
+      "updated": "2026-12-07T18:52:54Z",
+      "url": "https://arxiv.org/abs/2612.11683v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674129+00:00"
+    },
+    "2612.11530": {
+      "id": "2612.11530v1",
+      "title": "Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions",
+      "abstract": "Understanding and predicting human driving behavior during interactive maneuvers is important for autonomous and intelligent vehicles. This study evaluates the prediction of two outcomes in unprotected left-turn interactions: crossing order and pre-entry speed reduction. Using data from 14 human drivers, we compare SHAP-selected Explainable Boosting Machines (EBMs) with simpler reference models under leave-one-driver-out evaluation and examine the fitted relationships. Across 111 encounters included in crossing-order analysis, prediction achieved areas under the receiver operating characteristic curve (AUC) of 0.924 for the EBM and 0.943 for clearance-time logistic regression, indicating no demonstrated advantage from additional selected features. The speed-reduction prediction improved as later vehicle motion became available, with EBM R-squared increasing from 0.294 at 55 m to 0.619 at 30 m. Speed-reduction prediction errors were higher at MAE 23.70 when crossing order was incorrectly predicted, compared with 14.46 when correctly predicted. We also reconstruct human drivers' average speed reduction profile from crossing-order probabilities and order-conditioned speed reduction profiles. The reconstruction captures the broad inverted-U pattern. These findings characterize the predictive capabilities and limitations of interpretable driver-behavior models in controlled interactions.",
+      "authors": [
+        "Yu Chul Lee",
+        "Junmin Wang"
+      ],
+      "published": "2026-12-07T17:23:23Z",
+      "updated": "2026-12-07T17:23:23Z",
+      "url": "https://arxiv.org/abs/2612.11530v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674181+00:00"
+    },
+    "2612.11451": {
+      "id": "2612.11451v1",
+      "title": "Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving",
+      "abstract": "Mismatch between an automated vehicle's lateral reference and a driver's preferred path may lead to frequent interventions and reduced acceptance. This letter presents a human-centered automation framework for learning individual driver-preferred lateral references online through inverse optimal control and drivers' directional corrections. Drivers supervise automated motion and indicate a leftward or rightward change without taking over steering while a curve-phase-dependent reference is embedded in the optimal control objective. For a given road context sequence, the resulting control gradient is exactly affine in the parameters, allowing each correction to define a linear cut on the feasible reference set. A compact reference polytope is recursively refined, while exact continuous spline-envelope enforcement and offline tracking qualification constrain each deployed reference and its tracked trajectory against prescribed limits. The framework is implemented in a driving simulator and evaluated with 16 drivers across diverse road contexts. Participant-level statistical analysis from human-in-the-loop experiments supports decreasing correction demand over repetitions. The learned references exhibit distinct characteristics across drivers and shared structures across contexts within drivers, with consistently positive ratings of preferred-reference agreement as personalized learning progressed. Gaze entropy generally decreases over repetitions, providing complementary and objective observations of visual behavior during automated vehicle reference adaptation.",
+      "authors": [
+        "Jaeyoon Kim",
+        "Zehui Lu",
+        "Yuxuan Fang",
+        "Shaoshuai Mou",
+        "Junmin Wang"
+      ],
+      "published": "2026-12-07T16:44:37Z",
+      "updated": "2026-12-07T16:44:37Z",
+      "url": "https://arxiv.org/abs/2612.11451v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674224+00:00"
+    },
+    "2612.10842": {
+      "id": "2612.10842v1",
+      "title": "From Push to Pull: Rethinking Explanation Delivery in Automated Driving",
+      "abstract": "Explanations in automated driving can increase user trust and system understanding. However, to be effective, rather than interrupting, explanations must be delivered at the right time. Accordingly, most research asks when to push explanations to the user. However, this leaves a more fundamental question open: Should the vehicle decide when to explain, or should users pull explanations when needed? To answer this question, we conduct a within-subjects study (N = 29) in a fully automated driving scenario, comparing no explanations to multimodal push explanations and pull explanations requested via the center-stack touchscreen. Both strategies improve system understanding without increasing workload, but only pull explanations increase trust. These effects generalize across users, with moderation by openness and age. Participants further perceived pull explanations as less intrusive yet reassuring. As automated vehicles are already being deployed, pull explanations are both the more effective and the more readily implementable design choice for real-world in-vehicle interfaces.",
+      "authors": [
+        "Jan Hilbert",
+        "Celine Conzen",
+        "Philipp Wintersberger",
+        "Patrick Ebel"
+      ],
+      "published": "2026-12-07T11:06:23Z",
+      "updated": "2026-12-07T11:06:23Z",
+      "url": "https://arxiv.org/abs/2612.10842v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674259+00:00"
+    },
+    "2612.10795": {
+      "id": "2612.10795v1",
+      "title": "Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries",
+      "abstract": "Vision-language models enable open-world queries over video recorded by mobile platforms such as vehicles and robots, but the evidence a future query needs is unknown during recording. To avoid spending scarce uplink bandwidth on video that may never be queried, a zero-streaming architecture keeps recordings on the device and uploads evidence only when a query arrives. During recording, the device can build an index that later retrieves frames or captions to upload. Measurements on an edge-cloud testbed show that retrieved frames are costly to upload and can miss relevant evidence, while short, sparse captions from a compact on-device model remain useful for answering and localization despite omitting visual details. Motivated by these findings, we present Aperture, a zero-streaming edge-cloud system that builds linked visual and text indexes on the device at recording speed and coordinates evidence selection under a latency budget. Temporal links between the two indexes let visual retrieval select captions and let captions guide retrieval of the corresponding frames. At query time, the cloud model first answers from selected captions, and its calibrated confidence decides whether to escalate to pixel evidence. For escalated queries, the cloud model reuses its state from caption answering to localize the evidence without rereading the captions, while independent device retrieval extends the search beyond the uploaded text. Predicted device, transmission, and inference times determine how many frames to upload within the remaining budget. On a real-device prototype, Aperture improves accuracy on CG-Bench and Video-MME by 3.2 and 3.1 points and reduces mean uplink data per query by 44% and 64%, respectively, relative to a baseline that fetches frames for every query under the same latency budget. Both advantages persist across the tested latency budgets, uplink rates, and cloud models.",
+      "authors": [
+        "Miao Zhang",
+        "Ruixiao Zhang",
+        "Yifei Zhu",
+        "Guanzhen Wu",
+        "Linfeng Shen",
+        "Jiangchuan Liu"
+      ],
+      "published": "2026-12-07T10:32:43Z",
+      "updated": "2026-12-07T10:32:43Z",
+      "url": "https://arxiv.org/abs/2612.10795v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674306+00:00"
+    },
+    "2612.10532": {
+      "id": "2612.10532v1",
+      "title": "Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology",
+      "abstract": "Small uncrewed underwater vehicles increasingly challenge conventional underwater surveillance due to low acoustic and magnetic signatures. Infrared anti-submarine detection uses thermal-wake imaging as complementary sensing: hydrodynamic displacement disturbs the cool-skin layer and creates detectable surface thermal signatures even without cooling-water discharge. Progress is hindered by lacking pixel-wise annotated real-world datasets and dedicated segmentation methods. Weak thermal responses and spatially discontinuous wake structures impede local vortex perception, while wind-driven vortices and thermal fronts can look locally similar, requiring large-scale contextual reasoning. We establish AVP-IR-Wake-Seg, a large-scale real-world benchmark of 59,607 pixel-wise annotated infrared images collected over three years, covering diverse vehicle types, locations, and environmental conditions, with an environment-aware protocol: calm, windless training and wind-wave testing. We propose LRNet, a human-vision-inspired network progressively integrating fine-grained local vortex perception with global feature-correlation reasoning. Label-decoupled supervision and detail-body feature fusion aid faint vortex localization; LG-Adapter injects local representations into a pretrained Transformer for global wake recognition and background discrimination. LRNet outperforms 31 state-of-the-art methods across all 11 evaluation metrics. Camouflaged object detection and infrared small target detection benchmarks further validate the semantic interaction mechanism. Upon acceptance, the benchmark will be available at https://github.com/AVP-Group/AVP-IR-Wake-Seg.",
+      "authors": [
+        "Guoyi Zhang",
+        "Yanjin Du",
+        "Zhengyao Zhao",
+        "Tongsu Zhang",
+        "Guangsheng Xu",
+        "Siyang Chen",
+        "Han Wang",
+        "Xiangpeng Xu",
+        "Xiaohu Zhang"
+      ],
+      "published": "2026-12-07T07:44:23Z",
+      "updated": "2026-12-07T07:44:23Z",
+      "url": "https://arxiv.org/abs/2612.10532v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674351+00:00"
+    },
+    "2612.10094": {
+      "id": "2612.10094v1",
+      "title": "Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing",
+      "abstract": "Counterfactual traffic video editing requires more than changing appearances: adding a crossing pedestrian in front of the ego should make it yield and following vehicles brake, while unaffected traffic keeps its recorded motion. Existing editors replay unedited traffic or rely on prompted language agents and motion models trained on logs with limited coverage of such interactions. We introduce \\textbf{\\method}, which separates deciding how traffic should respond from rendering that response. A vision-language policy queries scene evidence, proposes structured interventions, and repairs them using execution feedback. An explicit trajectory solver propagates induced constraints to affected participants while preserving other recorded trajectories. We train the policy by imitating verified teacher decisions and then applying multi-turn reinforcement learning with rewards measured on executed trajectories, without video synthesis in the training loop. Accepted plans condition a geometry-grounded video diffusion model with instance-indexed multiview appearance references. In our trajectory editing evaluation, the learned policy achieves $\\textbf{1.16$\\times$}$ the instruction-alignment score and $\\textbf{1.27$\\times$}$ the human-evaluated success rate of its pretrained base, while using $\\textbf{0.83$\\times$}$ as many interaction rounds on average. Our system achieves $\\textbf{2.77$\\times$}$ the end-to-end editing success rate of the strongest evaluated open-source video editing model. These results demonstrate the value of execution-grounded intervention learning for coherent traffic-video editing.",
+      "authors": [
+        "Yu Jiang",
+        "Xiangyu Li",
+        "Yunpeng Bai",
+        "Zhaomiao Guo",
+        "Qixing Huang"
+      ],
+      "published": "2026-12-06T23:15:28Z",
+      "updated": "2026-12-06T23:15:28Z",
+      "url": "https://arxiv.org/abs/2612.10094v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674396+00:00"
+    },
+    "2612.09763": {
+      "id": "2612.09763v1",
+      "title": "Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises",
+      "abstract": "While multi-kernel correntropy, as a powerful local similarity measure, has demonstrated superior robustness against non-Gaussian noise and outliers, existing approaches are limited by their reliance on homogeneous kernels and suboptimal treatment of free coefficients. To address this gap, this paper introduces the concept of heterogeneous multi-kernel correntropy (HMKC), which employs a mixture of two Gaussian-Versoria functions with flexible, non-zero mean values as its kernel. Building on this criterion, we propose a unified unscented Kalman filter (UKF) framework, the robust heterogeneous multi-kernel maximum correntropy UKF (R-HMKMC-UKF), designed to enhance both estimation performance and numerical stability, thereby providing reliable state estimates for state-feedback control. The framework incorporates an enhanced particle swarm optimization algorithm to calculate and select free coefficients automatically. Simultaneously, to enhance numerical stability, a critical requirement for reliable implementation, we incorporate Moore-Penrose pseudoinversion and hyperbolic QR decomposition, which effectively address ill-conditioned matrix inversions and prevent loss of positive definiteness in covariance matrices. Finally, we validate the excellent accuracy and numerical stability of the proposed R-HMKMC-UKF in two challenging applications: IEEE 30-bus power system state estimation and land vehicle navigation, under multimodal noise and severe measurement outliers.",
+      "authors": [
+        "Duc Viet Nguyen",
+        "Haiquan Zhao",
+        "Jinhui Hu"
+      ],
+      "published": "2026-12-06T14:34:30Z",
+      "updated": "2026-12-06T14:34:30Z",
+      "url": "https://arxiv.org/abs/2612.09763v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674438+00:00"
+    },
+    "2612.09691": {
+      "id": "2612.09691v1",
+      "title": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
+      "abstract": "Vision-Language Models (VLMs) excel at open-world 2D perception but struggle with precise metric spatial reasoning, a key requirement for applications like autonomous driving, navigation, and embodied intelligence. We identify this as a structural limitation: images are 2D projections of the 3D world, inherently suffering from projective ambiguity, while VLM components favor semantic understanding and rely on 2D positional bias, leading to Spatial Collapse. To address this, we propose Despa, a Depth-grounded spatial VLMs that injects depth-based geometric information via Geometric Positional Embedding (GPE) and Depth-aware Rotational Positional Embedding (DoPE). To expose masked limitations in current benchmarks, we construct SpaDataset (1.7M QA pairs) and SpaBench (2,051 QAs), to our knowledge the largest fine-grained training corpus and benchmark suite for metric spatial reasoning. They cover three difficulty levels and ten sub-tasks across diverse settings. The fine-tuned Despa-4B model consistently outperforms general-purpose, closed-source, and specialized VLMs on SpaBench by 27.9% over Qwen3-VL-235B-A22B and 31.1% over GPT-5.2, generalizes to MSMU (66.3%), RefSpatial-U (42.4%), and the multi-frame VSI-Bench (66.0%), and consistently lifts LLaVA-1.5, Qwen2.5-VL, and Qwen3-VL backbones, achieving the performance with only a 4B model.",
+      "authors": [
+        "Yujing Lou",
+        "Pingyi Chen",
+        "Shen Cao",
+        "Lubin Fan",
+        "Yue Wu",
+        "Lizhuang Ma",
+        "Jieping Ye"
+      ],
+      "published": "2026-12-06T12:47:21Z",
+      "updated": "2026-12-06T12:47:21Z",
+      "url": "https://arxiv.org/abs/2612.09691v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674480+00:00"
+    },
+    "2612.09686": {
+      "id": "2612.09686v1",
+      "title": "An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty",
+      "abstract": "As autonomous driving technology matures and enters commercial deployment, expectations of autonomous vehicles are expanding beyond safe point-to-point transportation to include responsiveness to passengers' personalized needs. However, accommodating passenger preferences while maintaining appropriate interactions with other road users remains a challenge, highlighting the need to integrate intention-driven and interaction-driven decision-making. To address this challenge, this paper proposes an intent-conditioned fast--slow decision-making framework that integrates large language model (LLM) reasoning with Bayesian games to unify intention understanding and interactive decision-making. The slow system processes scene information, motion histories, and passenger instructions, mapping passenger preferences and surrounding-vehicle intentions to driving-style parameters and probability distributions over behavioral types. Conditioned on these outputs, the fast system jointly optimizes lateral maneuvers and longitudinal acceleration under safety and motion constraints. Intention-inference evaluations, multi-scenario comparative and ablation studies, and passenger-instruction response experiments demonstrate that the proposed framework improves task success and traffic efficiency while maintaining safety and ride comfort, and adapts driving strategies to changing passenger requests and surrounding-vehicle behavior. The effectiveness of the system is confirmed in field interactions in Tongji Smart Town. The code is publicly available at https://github.com/RedwhiskeredBulbul/llmgame",
+      "authors": [
+        "Hai Lin",
+        "Shiyu Fang",
+        "Jiarui Zhang",
+        "Zhoudong Yan",
+        "Yiming Cui",
+        "Peng Hang",
+        "Jian Sun"
+      ],
+      "published": "2026-12-06T12:37:53Z",
+      "updated": "2026-12-06T12:37:53Z",
+      "url": "https://arxiv.org/abs/2612.09686v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674520+00:00"
+    },
+    "2612.09613": {
+      "id": "2612.09613v1",
+      "title": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
+      "abstract": "Aerial Vision-Language Navigation (AVLN) requires unmanned aerial vehicles (UAVs) to understand natural-language instructions and interact with their environments to complete navigation tasks. Existing methods often rely on navigation models or execution workflows tailored to specific benchmarks, which can require additional training or redesign to support different AVLN tasks. To bridge this gap, we propose AeroPilot, a unified agent framework that supports diverse AVLN tasks through reusable skills and a shared execution mechanism. AeroPilot organizes knowledge, perception, physical operations, and progress control into a shared skill library. A multimodal large language model (MLLM) selects and combines tools according to the instruction and interaction context, while a common runtime executes tool calls and returns feedback. To support long-horizon navigation, AeroPilot links observations, measured motion, tool calls, and their results in chronological order, and constructs the decision context through history compression, recent-interaction retention, and visual evidence selection. Experiments on UAV-Flow, AerialVLN-S, and TravelUAV show that, using only front-facing observations, AeroPilot improves success rates by 12.09-13.19 and 3.41-5.72 percentage points on the first two benchmarks, respectively. On TravelUAV, AeroPilot achieves an overall success rate only 0.29 percentage points below the reported result of the trained baseline model. Ablation studies further demonstrate the contributions of interaction history organization and reusable skills. The code will be released at https://lz6years.github.io/AeroPilot-Docs/.",
+      "authors": [
+        "Shizhou Zhang",
+        "Zequan Wang",
+        "Yinghui Xing",
+        "Yang Jin",
+        "Le Liu",
+        "Di Xu",
+        "Peng Wang"
+      ],
+      "published": "2026-12-06T10:54:17Z",
+      "updated": "2026-12-06T10:54:17Z",
+      "url": "https://arxiv.org/abs/2612.09613v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674561+00:00"
+    },
+    "2612.09590": {
+      "id": "2612.09590v1",
+      "title": "UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning",
+      "abstract": "Unmanned Aerial Vehicles (UAVs) increasingly depend on advanced autonomy, which requires robust perception and reasoning about their environment. Vision-Language Models (VLMs) provide strong open-vocabulary visual reasoning, but their computational demands limit deployment on resource-constrained UAV systems. The proposed Ultra-light Adaptive Vision-Language Model (UAVLM) introduces a training-free, two-stage token-pruning architecture between the vision encoder and the projection layer, in which the second stage reallocates part of the token budget based on randomness or redundancy. UAVLM is evaluated quantitatively on six multimodal benchmarks (TextVQA, GQA, ScienceQA, MME, POPE, and MME-RealWorld) using three Large Language and Vision Assistant (LLaVA) variants (LLaVA-1.5, LLaVA-NeXT, and LLaVA-FastViTHD), and qualitatively on representative UAV video imagery through a custom retrospective demo program. Results indicate that up to 90% of visual tokens can be discarded while maintaining over 92% of baseline accuracy for LLaVA-1.5 and LLaVA-NeXT, with inference latency reduced by up to 67.2%. The benefits of pruning increase with the baseline token count. Qualitative evaluation demonstrates that meaningful scene descriptions are preserved under aggressive pruning, and that accuracy is determined primarily by the model and video content rather than the pruning configuration. These findings indicate that content-aware token pruning is viable for deploying VLMs in resource-constrained UAV environments.",
+      "authors": [
+        "Minne A. Schalekamp",
+        "Alexander van der Werff",
+        "Maruf A. Dhali"
+      ],
+      "published": "2026-12-06T10:19:54Z",
+      "updated": "2026-12-06T10:19:54Z",
+      "url": "https://arxiv.org/abs/2612.09590v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-09T00:29:15.674594+00:00"
     }
   },
   "history": {
@@ -8061,6 +8305,169 @@
         "prompt_tokens": 3483,
         "completion_tokens": 1560
       }
+    },
+    "actions-48196335924": {
+      "created_at": "2026-12-09T00:29:14.749076+00:00",
+      "papers": [
+        {
+          "id": "2612.11683v1",
+          "contribution": "Proposes STEMFly, a UAV vision-language navigation framework integrating multimodal sensor grounding, temporal modeling, and episodic memory; achieves substantial improvements on OpenUAV benchmark.",
+          "limitation": "Focuses on UAVs for large-scale outdoor navigation, potentially limiting application to ground driving scenarios or detailed driving behavior understanding.",
+          "gap": "Unclear how approach handles explainability or interactive driving behavior reasoning in multimodal driving contexts."
+        },
+        {
+          "id": "2612.11530v1",
+          "contribution": "Develops interpretable models (EBMs) for predicting human drivers' crossing order and pre-entry speed reduction in unprotected left-turn scenes, demonstrating high AUC and ability to reconstruct speed reduction profiles.",
+          "limitation": "Evaluated on limited dataset with 14 drivers and 111 encounters; limited generalizability and interactions considered.",
+          "gap": "Does not address multimodal sensor fusion or real-time decision explainability in autonomous vehicle systems."
+        },
+        {
+          "id": "2612.11451v1",
+          "contribution": "Presents an online learning framework for personalized lateral references in automated driving via inverse optimal control and driver directional corrections; validated with 16 drivers in simulator showing reduced interventions and positive subjective ratings.",
+          "limitation": "Simulator-based evaluation with limited sample size; does not incorporate multimodal sensing or explicit driving behavior explanation.",
+          "gap": "Lacks integration of traffic interaction modeling or explicit explainable reasoning about driving decisions."
+        },
+        {
+          "id": "2612.10842v1",
+          "contribution": "Compares push versus pull explanation delivery in automated driving via multimodal interfaces; finds that pull explanations improve trust and are perceived as less intrusive, supporting user-centered explanation designs.",
+          "limitation": "Study in simulated fully automated driving with limited user numbers; explanation content limited to timing modalities, not multimodal driving behavior reasoning.",
+          "gap": "Does not connect explanation modalities directly with multimodal perception inputs or autonomous driving decision processes."
+        },
+        {
+          "id": "2612.10094v1",
+          "contribution": "Introduces a system (method name redacted) that learns execution-grounded policies for counterfactual traffic video editing by separating response decisions from rendering; demonstrates improved instruction alignment and editing success over baselines.",
+          "limitation": "Focuses on simulation of interactive traffic video editing rather than online autonomous driving or real-world behavior prediction.",
+          "gap": "No direct evaluation on autonomous driving decision explainability or multimodal sensor inputs."
+        },
+        {
+          "id": "2612.09691v1",
+          "contribution": "Proposes Despa, a depth-grounded VLM architecture to overcome spatial reasoning limitations in vision-language models, with large-scale datasets and strong benchmark improvements relevant to driving and embodied tasks.",
+          "limitation": "Focuses on metric spatial reasoning rather than driving decision-making or behavior interpretation per se; evaluation on static and multi-frame datasets rather than driving scenes.",
+          "gap": "Integration into autonomous driving behavior understanding or decision explanation remains open."
+        },
+        {
+          "id": "2612.09686v1",
+          "contribution": "Presents an intention- and interaction-driven fast-slow decision-making framework for autonomous driving integrating LLM reasoning with Bayesian games; adapts to passenger preferences and surrounding vehicle behavior, validated in multi-scenario evaluations.",
+          "limitation": "Complex system tested mainly in smart town field interactions; trust and explanation are implicitly indicated but not explicitly studied.",
+          "gap": "Lacks explicit multimodal sensor fusion for perception and lacks direct evaluation of transparent/explainable driving reasoning outputs."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Integration of multimodal sensing (RGB, depth, IR) and temporal modeling improves navigation and perception performance in UAV and vehicle scenarios.",
+            "uncertainty": "Extent of transferability from UAV or simulated datasets to complex urban driving environments is not fully established.",
+            "evidence_ids": [
+              "2612.11683v1",
+              "2612.09691v1",
+              "2612.09590v1"
+            ]
+          },
+          {
+            "finding": "Human-centered autonomous driving increasingly utilizes interpretable or explainable models integrating driver state, preferences, and social interactions.",
+            "uncertainty": "Limited sample sizes and controlled environments temper broad applicability; explanatory modalities remain exploratory.",
+            "evidence_ids": [
+              "2612.11530v1",
+              "2612.11451v1",
+              "2612.10842v1",
+              "2612.09686v1"
+            ]
+          },
+          {
+            "finding": "Decision-making frameworks combining learned policies, execution feedback, and reasoning under uncertainty show promise for interactive traffic behavior and counterfactual editing.",
+            "uncertainty": "Whether these complex systems scale well to real-time autonomous driving and can produce actionable explanations is still open.",
+            "evidence_ids": [
+              "2612.10094v1",
+              "2612.09686v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "STEMFly and AeroPilot provide unified frameworks for aerial navigation tasks, leveraging multimodal sensing and reusable skills, though AeroPilot emphasizes modular skill composition.",
+            "limitation": "Both focus on UAV or aerial domains; how well frameworks adapt to ground autonomous driving with interaction reasoning is unaddressed.",
+            "evidence_ids": [
+              "2612.11683v1",
+              "2612.09613v1"
+            ]
+          },
+          {
+            "comparison": "Interpretable driver behavior models (2612.11530v1) and online learning of driver preferences (2612.11451v1) target human-centered driving customization but differ in modeling focus: decision prediction versus reference adaptation.",
+            "limitation": "Neither explicitly models multimodal sensory inputs or joint behavior and explanation reasoning.",
+            "evidence_ids": [
+              "2612.11530v1",
+              "2612.11451v1"
+            ]
+          },
+          {
+            "comparison": "LLM-based driving decision frameworks (2612.09686v1) and counterfactual traffic video editing policies (2612.10094v1) incorporate reasoning with environment state but differ in application domain and explainability focus.",
+            "limitation": "Neither fully addresses multimodal sensory fusion nor explicit explanation presentation for human users.",
+            "evidence_ids": [
+              "2612.09686v1",
+              "2612.10094v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can multimodal UAV navigation frameworks be adapted to ground autonomous driving to enhance explainable driving behavior reasoning?",
+            "hypothesis": "Incorporating multimodal sensor grounding and episodic memory from UAV VLN models improves ground AV navigation accuracy and explanation fidelity.",
+            "method": "Adapt frameworks like STEMFly with added modalities (e.g., lidar, radar), integrate episodic memory for driving behavior logs and explanation generation.",
+            "datasets": "WISEMoD, WOMD-Reasoning, plus benchmark driving datasets with multimodal inputs.",
+            "baselines": "Standard vision-based AV navigation and explanation models.",
+            "metrics": "Navigation success, path efficiency, explanation trust and user understanding scores.",
+            "compute": "High-end GPUs for model training; multimodal sensor data processing; real-time constraints considered.",
+            "risk": "Transferability from aerial to ground domains may be limited; explanation evaluation complexity.",
+            "novelty_check": "Leverages UAV VLN advances for AV explainability, a lesser-explored cross-domain application.",
+            "priority_rationale": "Bridges UAV and AV domains, addresses multimodal explainability challenge, supporting scalable autonomous driving safety.",
+            "evidence_ids": [
+              "2612.11683v1",
+              "2612.09691v1",
+              "2612.10842v1"
+            ]
+          },
+          {
+            "question": "Does integrating intention-driven decision models with explicit multimodal perception and human pull-explanation interfaces improve trust and safety in autonomous driving?",
+            "hypothesis": "Combining LLM-guided interaction modeling with multimodal sensor fusion and user-pulled explanations enhances real-world AV safety and passenger trust.",
+            "method": "Enhance intention-interaction frameworks with depth, radar, and RGB fusion; implement pull-explanation UI as in 2612.10842v1; evaluate in interactive driving simulators.",
+            "datasets": "Audi A2D2, Argoverse, simulated interactive driving scenarios with passenger instructions.",
+            "baselines": "Intention-driven models without explicit multimodal fusion or without user-controlled explanation timing.",
+            "metrics": "Task success, trust surveys, intervention rates, explanation usage frequency and satisfaction.",
+            "compute": "Moderate GPU resources for multimodal perception models and LLM inference latency.",
+            "risk": "Complexity may increase cognitive load; fusion and LLM integration may be technically challenging.",
+            "novelty_check": "Novel joint study combining user-centered explanation timing with multimodal intention-based AV planning.",
+            "priority_rationale": "Addresses human-centered explainability and interaction, critical for real-world AV acceptance.",
+            "evidence_ids": [
+              "2612.09686v1",
+              "2612.10842v1"
+            ]
+          },
+          {
+            "question": "Can execution-grounded intervention learning improve interactive multimodal traffic behavior prediction and explanation in autonomous driving?",
+            "hypothesis": "Training policies on execution feedback in multimodal perception contexts enables accurate, explainable traffic behavior interventions and counterfactual scenario generation.",
+            "method": "Extend counterfactual video editing with real AV sensor input and execution feedback loops; incorporate explainable outputs linking decisions to multimodal evidence.",
+            "datasets": "WOMD-Reasoning, INTERACTION dataset, with added video and sensor streams.",
+            "baselines": "Rule-based intervention models; motion models without execution feedback.",
+            "metrics": "Behavior prediction accuracy, instruction alignment, explanation faithfulness, runtime efficiency.",
+            "compute": "High GPU for reinforcement learning with video synthesis; real-time approximation for AV feasibility.",
+            "risk": "Computational demands and data collection complexity; evaluation of explanation faithfulness.",
+            "novelty_check": "Links execution-grounded learning with multimodal sensory input and explananble traffic behavior prediction, a novel combination.",
+            "priority_rationale": "Advances interactive driving reasoning and explanation, key for real AV-human interaction scenarios.",
+            "evidence_ids": [
+              "2612.10094v1",
+              "2612.09686v1",
+              "2612.11683v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.024185599999999998,
+        "status": "completed",
+        "estimated_cost_usd": 0.0058124,
+        "prompt_tokens": 6855,
+        "completion_tokens": 1919
+      }
     }
   },
   "zotero": {
@@ -8683,9 +9090,37 @@
         "2612.07032": {
           "status": "created",
           "item_key": "8DESSHCZ"
+        },
+        "2612.09686": {
+          "status": "created",
+          "item_key": "3BCT3F3P"
+        },
+        "2612.09691": {
+          "status": "created",
+          "item_key": "4U6XGQH9"
+        },
+        "2612.10094": {
+          "status": "created",
+          "item_key": "8UVZFJ9P"
+        },
+        "2612.10842": {
+          "status": "created",
+          "item_key": "C44TG6FG"
+        },
+        "2612.11451": {
+          "status": "created",
+          "item_key": "MQASEMP8"
+        },
+        "2612.11530": {
+          "status": "created",
+          "item_key": "QDPTHWQA"
+        },
+        "2612.11683": {
+          "status": "created",
+          "item_key": "PJT3H876"
         }
       },
-      "not_before": 1796699884.4002929
+      "not_before": 1796776202.7302034
     }
   }
 }

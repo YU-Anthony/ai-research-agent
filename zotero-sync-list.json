@@ -1129,6 +1129,55 @@
         "url": "https://arxiv.org/abs/2612.07032",
         "zotero_item_key": "8DESSHCZ",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.09686",
+        "title": "An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty",
+        "url": "https://arxiv.org/abs/2612.09686",
+        "zotero_item_key": "3BCT3F3P",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.09691",
+        "title": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
+        "url": "https://arxiv.org/abs/2612.09691",
+        "zotero_item_key": "4U6XGQH9",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.10094",
+        "title": "Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing",
+        "url": "https://arxiv.org/abs/2612.10094",
+        "zotero_item_key": "8UVZFJ9P",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.10842",
+        "title": "From Push to Pull: Rethinking Explanation Delivery in Automated Driving",
+        "url": "https://arxiv.org/abs/2612.10842",
+        "zotero_item_key": "C44TG6FG",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.11451",
+        "title": "Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving",
+        "url": "https://arxiv.org/abs/2612.11451",
+        "zotero_item_key": "MQASEMP8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.11530",
+        "title": "Interpretable Prediction of Human Drivers' Crossing Order and Pre-Entry Speed Reduction in Unprotected Left-Turn Interactions",
+        "url": "https://arxiv.org/abs/2612.11530",
+        "zotero_item_key": "QDPTHWQA",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.11683",
+        "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+        "url": "https://arxiv.org/abs/2612.11683",
+        "zotero_item_key": "PJT3H876",
+        "status": "created"
       }
     ]
   }
