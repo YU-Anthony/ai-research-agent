@@ -1178,6 +1178,69 @@
         "url": "https://arxiv.org/abs/2612.11683",
         "zotero_item_key": "PJT3H876",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.12009",
+        "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.12009",
+        "zotero_item_key": "SR3ZR6RW",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.12849",
+        "title": "Find, Fix, Reason: A Motion-Guided Agentic Framework with Reflective Verification for Traffic Accident Detection and Understanding in Low-Quality Videos",
+        "url": "https://arxiv.org/abs/2612.12849",
+        "zotero_item_key": "IBV4NRB6",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.13021",
+        "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+        "url": "https://arxiv.org/abs/2612.13021",
+        "zotero_item_key": "9KXZTWF3",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.13257",
+        "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.13257",
+        "zotero_item_key": "G3VX544J",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.13599",
+        "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+        "url": "https://arxiv.org/abs/2612.13599",
+        "zotero_item_key": "RRSQK5U2",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.13865",
+        "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+        "url": "https://arxiv.org/abs/2612.13865",
+        "zotero_item_key": "8AC4W6G7",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.14504",
+        "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+        "url": "https://arxiv.org/abs/2612.14504",
+        "zotero_item_key": "B8V9EZPE",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.14725",
+        "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.14725",
+        "zotero_item_key": "NHN4X6M2",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.15210",
+        "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+        "url": "https://arxiv.org/abs/2612.15210",
+        "zotero_item_key": "Q38S6VN9",
+        "status": "created"
       }
     ]
   }

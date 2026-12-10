@@ -672,6 +672,42 @@
     "2612.09686": {
       "reported_at": "2026-12-09T00:29:14.749076+00:00",
       "version": "2612.09686v1"
+    },
+    "2612.15210": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.15210v1"
+    },
+    "2612.14725": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.14725v1"
+    },
+    "2612.14504": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.14504v1"
+    },
+    "2612.13599": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.13599v1"
+    },
+    "2612.13865": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.13865v1"
+    },
+    "2612.13257": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.13257v1"
+    },
+    "2612.13021": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.13021v1"
+    },
+    "2612.12849": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.12849v1"
+    },
+    "2612.12009": {
+      "reported_at": "2026-12-10T04:50:32.309839+00:00",
+      "version": "2612.12009v1"
     }
   },
   "requests": {
@@ -870,6 +906,13 @@
       "estimated_cost_usd": 0.0058124,
       "prompt_tokens": 6855,
       "completion_tokens": 1919
+    },
+    "actions-48474892580": {
+      "ceiling_usd": 0.029764,
+      "status": "completed",
+      "estimated_cost_usd": 0.0073408,
+      "prompt_tokens": 10268,
+      "completion_tokens": 2021
     }
   },
   "papers": {
@@ -4088,7 +4131,7 @@
       "updated": "2026-12-04T07:32:53Z",
       "url": "https://arxiv.org/abs/2612.07001v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-09T00:29:15.674671+00:00"
+      "retrieved_at": "2026-12-10T04:50:34.944025+00:00"
     },
     "2612.06771": {
       "id": "2612.06771v1",
@@ -4255,7 +4298,7 @@
       "updated": "2026-12-07T10:32:43Z",
       "url": "https://arxiv.org/abs/2612.10795v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-09T00:29:15.674306+00:00"
+      "retrieved_at": "2026-12-10T04:50:34.943560+00:00"
     },
     "2612.10532": {
       "id": "2612.10532v1",
@@ -4276,7 +4319,7 @@
       "updated": "2026-12-07T07:44:23Z",
       "url": "https://arxiv.org/abs/2612.10532v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-09T00:29:15.674351+00:00"
+      "retrieved_at": "2026-12-10T04:50:34.943672+00:00"
     },
     "2612.10094": {
       "id": "2612.10094v1",
@@ -4308,7 +4351,7 @@
       "updated": "2026-12-06T14:34:30Z",
       "url": "https://arxiv.org/abs/2612.09763v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-09T00:29:15.674438+00:00"
+      "retrieved_at": "2026-12-10T04:50:34.943759+00:00"
     },
     "2612.09691": {
       "id": "2612.09691v1",
@@ -4365,7 +4408,7 @@
       "updated": "2026-12-06T10:54:17Z",
       "url": "https://arxiv.org/abs/2612.09613v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-09T00:29:15.674561+00:00"
+      "retrieved_at": "2026-12-10T04:50:34.943897+00:00"
     },
     "2612.09590": {
       "id": "2612.09590v1",
@@ -4380,7 +4423,280 @@
       "updated": "2026-12-06T10:19:54Z",
       "url": "https://arxiv.org/abs/2612.09590v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-09T00:29:15.674594+00:00"
+      "retrieved_at": "2026-12-10T04:50:34.943936+00:00"
+    },
+    "2612.15210": {
+      "id": "2612.15210v1",
+      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+      "abstract": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
+      "authors": [
+        "Feng Qiao",
+        "Wei Liu",
+        "Mingdian Liu",
+        "Chongruo Wu",
+        "Chenxi Lin",
+        "Qirui Wu",
+        "Jinyun Zhou",
+        "Yikai Wang",
+        "Yifeng Xiong",
+        "Nathan Jacobs",
+        "Jian Huang",
+        "Xianming Liu",
+        "Hang Zhang"
+      ],
+      "published": "2026-12-09T16:01:04Z",
+      "updated": "2026-12-09T16:01:04Z",
+      "url": "https://arxiv.org/abs/2612.15210v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.942667+00:00"
+    },
+    "2612.15067": {
+      "id": "2612.15067v1",
+      "title": "The Road to Physical AI in Wireless Networks",
+      "abstract": "Artificial intelligence (AI) has become integral to cellular networks as they evolve toward AI-native designs. Conventional AI learns one task from network data, and Generative AI adds broad network knowledge that adapts to new goals without retraining. Agentic AI builds on these models to reason about service goals, act on the network through tools, and adapt based on outcomes. All three, however, see only network measurements and react to a physical change after it affects service. This article traces the evolution toward Physical AI, which grounds network decisions in the real-world environment. We propose a framework that adds Physical AI as a closed-loop layer alongside Conventional and Agentic AI. In a dense urban case study with connected vehicles, it is shown that Agentic AI lowers service outage by fixing problems visible in network data, while Physical AI lowers it further by anticipating physical changes, using existing network procedures.",
+      "authors": [
+        "Afan Ali",
+        "Daniel Benevides da Costa",
+        "Ali Arshad Nasir"
+      ],
+      "published": "2026-12-09T14:30:45Z",
+      "updated": "2026-12-09T14:30:45Z",
+      "url": "https://arxiv.org/abs/2612.15067v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.942740+00:00"
+    },
+    "2612.14725": {
+      "id": "2612.14725v1",
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "abstract": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving. Specifically, a human-in-the-loop pipeline is developed for heterogeneous-view alignment, enrichment, annotation and verification, resulting in CoVL-QA dataset with more than 10K viewpoint-specific scene description and 164K Q&A pairs. On the top of it, we propose CoVL-Drive, an open-ended scene comprehension and end-to-end motion planning framework that incorporates cross-view grounding (CVG) for spatially-valid correspondence with adaptive interaction modeling (AIM) for jointly spatial-temporal association across multimodal tokens. Empirical studies demonstrate that CoVL-Drive achieves the state-of-the-art reasoning and planning performance against all counterparts, with particularly substantial relative reductions in average L2 error and collision rate by 35.8% and 95.0%, respectively.",
+      "authors": [
+        "Ying Yuan",
+        "Wenze Zhang",
+        "Chunmian Lin",
+        "Lei Yang",
+        "Chuang Zhang",
+        "Kan Guo",
+        "Zhanwen Liu"
+      ],
+      "published": "2026-12-09T10:19:49Z",
+      "updated": "2026-12-09T10:19:49Z",
+      "url": "https://arxiv.org/abs/2612.14725v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.942792+00:00"
+    },
+    "2612.14504": {
+      "id": "2612.14504v1",
+      "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+      "abstract": "Vision-Language-Action (VLA) models have shown strong potential for autonomous driving, yet their learning remains largely confined to fixed offline demonstrations. Such offline training provides little supervision from the states and consequences induced by the policy's own decisions, limiting continual self-improvement. We present InteractVLA, a framework for self-improving autonomous driving through imagined interaction. Rather than using predicted futures only for reasoning or action evaluation, InteractVLA converts action-conditioned future transitions into multi-step policy-induced experience for policy optimization. To enable efficient imagined interaction, we introduce an Asymmetric Action-Transition Dual Transformer that jointly performs action generation and transition modeling within a single forward pass, while compact transition tokens capture action-induced changes without reconstructing complete future observations. We further propose interaction-aware feedback to maintain reliable supervision as imagined states deviate from logged traffic, together with an interaction-specific return-to-go objective for temporal credit assignment under GRPO. On NAVSIM v1, NAVHARD, and Bench2Drive, InteractVLA achieves 93.2 PDMS, 41.2 EPDMS, and a Driving Score of 91.13, respectively. Under 5-second continued planning on NAVSIM, it achieves 88.3 PDMS, outperforming DynVLA by 8.4 points. These results demonstrate the effectiveness of learning from imagined interactions for self-improving autonomous driving.",
+      "authors": [
+        "Pin Tang",
+        "Guoqing Wang",
+        "Xiangxuan Ren",
+        "Haoyu Zhao",
+        "Guodongfang Zhao",
+        "Liping Hou",
+        "Chao Ma"
+      ],
+      "published": "2026-12-09T07:46:07Z",
+      "updated": "2026-12-09T07:46:07Z",
+      "url": "https://arxiv.org/abs/2612.14504v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.942846+00:00"
+    },
+    "2612.14077": {
+      "id": "2612.14077v1",
+      "title": "Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data",
+      "abstract": "Foundation models trained at scale on large datasets have revolutionized computer vision and perception. While this progress has centered on widely studied sensors such as cameras and lidar, underexplored modalities such as mmWave radar, thermal cameras, and event cameras stand to benefit just as much from data scaling. However, these sensors lack datasets of the size and diversity needed to train or develop such models. To address this gap, we present Tartan*: a 109-hour multimodal dataset which includes conventional lidar and stereo RGB cameras with raw time-domain mmWave radar, stereo thermal cameras, and stereo event cameras. Tartan* is collected using a compact and lightweight handheld system, enabling coverage across a diverse set of environments (indoor, outdoor, and off-road) in both day and night conditions, including spaces difficult for vehicles and robots to access. In addition to being the first dataset to combine these modalities, Tartan* provides stereo pairs in all three camera modalities, diverse coverage across environments and conditions, hardware time synchronization between sensors, accurate cross-modal calibrations, and high-fidelity large-scale SLAM reconstructions.",
+      "authors": [
+        "Jui-Te Huang",
+        "Parv Maheshwari",
+        "Tianshu Huang",
+        "Jihwan Kim",
+        "Eungchang Mason Lee",
+        "Ayaan Shaikh",
+        "Gunhee Shin",
+        "Kritan Bhandari",
+        "Mayuri Murugan",
+        "Trevor Chartier",
+        "Geethika Hemkumar",
+        "Bill Chang",
+        "Jiting Cai",
+        "Brian Ebiyau",
+        "Xiang Fei",
+        "Sejun Ahn",
+        "Hyeokjoon Kwon",
+        "Nicholas Leone",
+        "Junbin Yuan",
+        "Michael Kaess",
+        "Shehryar Khattak",
+        "Sebastian Scherer",
+        "Wenshan Wang",
+        "Anthony Rowe"
+      ],
+      "published": "2026-12-08T23:11:47Z",
+      "updated": "2026-12-08T23:11:47Z",
+      "url": "https://arxiv.org/abs/2612.14077v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.942925+00:00"
+    },
+    "2612.13865": {
+      "id": "2612.13865v1",
+      "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+      "abstract": "Real-world robot policies must operate in unseen settings and perform tasks beyond the support of their training data. While scaling up pretraining has enabled broadly capable robot policies, learning autonomously from experience allows policies to continually improve as they encounter new scenarios. A central challenge to achieving this is incorporating prior knowledge into the learning process, allowing robots to interpret their mistakes and determine how to improve their behavior with the benefit of hindsight. To address this, we introduce HARP, a general framework for autonomous improvement of language-conditioned robot policies through hindsight reflection. HARP uses the prior knowledge and semantic reasoning capabilities of a vision-language model to reflect on robot experience, determining which decisions led to successful outcomes, caused failures, or introduced risks even when no failure occurred. This feedback is converted into subtask-level corrections, aligned with an overall task strategy. These corrections supervise ongoing updates to a high-level policy, improving its ability to guide the language-conditioned low-level policy through subsequent interactions. To incorporate prior-knowledge guidance at inference time, we apply best-of-N using a VLM-based foresight critic, which we term FLUTE, that judges the policy's outputs and selects the most promising candidate. We instantiate HARP and FLUTE for autonomous driving. Combined, they yield an 8.5% improvement over the base policy in driving performance on a challenging subset of the Bench2Drive benchmark and a 17.5% improvement on a subset of the Fail2Drive benchmark. For code, checkpoints, and more examples, please visit our website: harp-flute.github.io",
+      "authors": [
+        "Catherine Glossop",
+        "Celine Tan",
+        "Surya Krishnapillai",
+        "Kyle Stachowicz",
+        "Sergey Levine"
+      ],
+      "published": "2026-12-08T19:03:52Z",
+      "updated": "2026-12-08T19:03:52Z",
+      "url": "https://arxiv.org/abs/2612.13865v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.942975+00:00"
+    },
+    "2612.13599": {
+      "id": "2612.13599v1",
+      "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+      "abstract": "Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and under glare, where frames degrade. Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physical and geometric truth. Across eight real and simulated driving datasets, its 1.76M question-answer pairs over 21 types query metric motion, closing speed, time-to-collision, and future trajectories under matched clean, degraded, and real adverse frames. Built on this benchmark, EventPilot-VLM integrates events into a pretrained VLM through gated local event injection, binding fine-grained motion to its corresponding image region while preserving pretrained visual semantics and token layout, alongside compact global temporal tokens for scene-level dynamics, enabling single-stage training with no separate alignment. Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs. Compared against an identical RGB-only model, events yield substantial gains on degraded frames, real adverse scenes, and barely visible targets, while lowering open-loop planning error without ego status, showing that event streams recover both agent and ego dynamics where frames fail.",
+      "authors": [
+        "Dongyue Lu",
+        "Guian Fang",
+        "Ao Liang",
+        "Wei Chow",
+        "Lingdong Kong",
+        "Camille Simon Chane",
+        "Wei Tsang Ooi"
+      ],
+      "published": "2026-12-08T17:58:04Z",
+      "updated": "2026-12-08T17:58:04Z",
+      "url": "https://arxiv.org/abs/2612.13599v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943026+00:00"
+    },
+    "2612.13586": {
+      "id": "2612.13586v1",
+      "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
+      "abstract": "Complex models, including deep neural networks, reinforcement learning policies, learned surrogates, large language models and other foundation models are increasingly deployed where their outputs have significant consequences: interpreting medical images, controlling vehicles, screening inspection data, or acting as agents that write and execute code. AI policy states what assurance of such models should achieve, but generally not how to demonstrate it. Adversarial methods, which deliberately search for conditions that cause failure, can provide part of this missing technical detail. This paper makes two contributions. Firstly, it provides a review of methods within a single formulation, grouped into four families by the information they provide: finding, characterising, estimating and bounding failures. Secondly, it relates this information to the requirements of an assurance case: that risk (combining reliability and resilience analyses) is tolerable. Robustness, widely reported in scientific literature, is an insufficient measure for risk-based assurance, and evidence from an adversarial method is limited by its capability, analogously to how the value of inspection of a physical asset is limited by the performance of its sensing technology. Explainability complements adversarial testing, by revealing structure that testing can then quantify. In a worked example of two competing models, it was demonstrated that a rank-ordering of competing models by robustness will not necessarily match their reliability ordering.",
+      "authors": [
+        "Domenic Di Francesco",
+        "Adam Sobey",
+        "Christopher Nathan"
+      ],
+      "published": "2026-12-08T17:45:40Z",
+      "updated": "2026-12-08T17:45:40Z",
+      "url": "https://arxiv.org/abs/2612.13586v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943071+00:00"
+    },
+    "2612.13518": {
+      "id": "2612.13518v1",
+      "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
+      "abstract": "Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a continuous stream of camera frames, each potentially affecting the vehicle's immediate actions. This adds strict latency requirements and makes frame dropping or batching strategies inadequate. Though there is already work on optimizing specific VLM models, the heterogeneity of different driving programs means hand-written optimizations for one program are not applicable across all. Moreover, optimizing the inference latency of VLM involves many interacting techniques and configurations, making it challenging to find good optimizations without careful analysis and search. Thus we present the OverDrive system. It describes each driving program in a common language and derives from it which work every frame must do. Offline, OverDrive uses this structure to search for a faster implementation that stays faithful to the original. Online, it produces a schedule that keeps the vehicle's trajectory fresh. OverDrive achieves single-frame speedups of 1.5-1.9x on four driving programs, and 1.20x over expert optimization on another. Compared to a standard autotuner, OverDrive finds an optimized program that runs 1.41x faster. It also raises the fraction of time the vehicle holds a fresh enough trajectory from at most 3% to 49-63%.",
+      "authors": [
+        "Jianxin Zhao",
+        "Mohammad Khoshkdahan",
+        "Jiawen Meng",
+        "Lei Wan",
+        "Jon Crowcroft",
+        "Alexey Vinel"
+      ],
+      "published": "2026-12-08T17:07:31Z",
+      "updated": "2026-12-08T17:07:31Z",
+      "url": "https://arxiv.org/abs/2612.13518v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943119+00:00"
+    },
+    "2612.13257": {
+      "id": "2612.13257v1",
+      "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
+      "abstract": "A single driving scene may support multiple feasible maneuvers, yet existing driving datasets typically provide only one expert trajectory per scene. Learning a behavior-agnostic policy from such supervision is therefore ill-posed: deterministic regression averages over plausible modes, while winner-takes-all training requires reliable mode assignment and can suffer from sparse or biased supervision. Precomputed anchors restore explicit multimodality, but fixed path-speed patterns trade scene-specific coverage against online selection cost. To address these challenges, we propose Learning Behavior-Aware Trajectory Priors (BATPriors), an end-to-end planning framework that generates scene-conditioned trajectory priors for distinct driving behaviors. Specifically, each learnable behavior query represents a combination of lateral and longitudinal maneuvers and attends to hidden representations from multiple layers of a vision-language model (VLM). The trajectory decoder transforms the behavior features into trajectory priors corresponding to different driving behaviors. Building on behavior-conditioned trajectory priors, BATPriors generates multiple candidate trajectories for each driving behavior and refines them using local BEV features sampled within vehicle-geometry-aware regions. These features enhance the representation of the vehicle's spatial relationships with the road and surrounding traffic participants at future poses, providing local geometric information to guide trajectory refinement. BATPriors achieves a PDMS of 92.7 on NAVSIM v1 and an EPDMS of 89.3 on NAVSIM v2.",
+      "authors": [
+        "Haojie Gui",
+        "Kai Yang",
+        "Yuansheng Lian",
+        "Anyou Wang",
+        "Ning Deng",
+        "Mengchi Cai",
+        "Junjie Zhang",
+        "Xiaolin Tang",
+        "Meng Li",
+        "Shen Li"
+      ],
+      "published": "2026-12-08T14:19:37Z",
+      "updated": "2026-12-08T14:19:37Z",
+      "url": "https://arxiv.org/abs/2612.13257v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943173+00:00"
+    },
+    "2612.13218": {
+      "id": "2612.13218v1",
+      "title": "Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services",
+      "abstract": "Vehicular safety services increasingly rely on timely dissemination of safety messages among vehicles and roadside infrastructures to prevent accidents and enhance road safety. However, existing security solutions mainly emphasize on authentication and integrity, while offering limited support for fine-grained access control over who is authorized to transmit as well as access to the safety-critical information. This particular limitation exposes vehicular networks to risks, such as unauthorized or malicious false message injection and unauthorized access to sensitive vehicular data. At the same time, traditional public-key security mechanisms are unable to flexibly enforce vehicle role, trust level, or proximity like contextual access policies. Hence, with the evolution of the Internet of Vehicles (IoV), ensuring the security of vehicular safety services has become important. In this paper, we present a security mechanism primarily based on access control encryption that can enforce both read (decrypt) and write (encrypt) access control over the disseminations of safety messages. Performance evaluation results show that the proposed work introduces reasonable computational overhead that makes it practical for vehicular safety applications.",
+      "authors": [
+        "Muhammad Baqer Mollah",
+        "George Zouridakis",
+        "Kyu In Lee"
+      ],
+      "published": "2026-12-08T14:03:32Z",
+      "updated": "2026-12-08T14:03:32Z",
+      "url": "https://arxiv.org/abs/2612.13218v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943210+00:00"
+    },
+    "2612.13021": {
+      "id": "2612.13021v1",
+      "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+      "abstract": "Large vision-language models (VLMs) have shown promising capabilities in scene understanding, enhancing the explainability of driving behaviors and interactivity with users. Existing methods primarily fine-tune general-purpose VLMs on multi-view images and driving-related text, or integrate them with end-to-end (E2E) driving systems. However, these approaches often lack effective cross-view interaction, task-specific adaptation, and structured spatial and motion priors required for complex driving scenarios. To address these limitations, we propose a novel vision-language framework tailored for autonomous driving, called TriPNav. Our framework emulates modern E2E driving paradigms by incorporating holistic scene understanding and a task-specialized structure into VLMs. Specifically, we introduce a Preliminary Interaction (PI) encoder to capture cross-view scene relationships through alternating attention, and Parallel LoRA (P-LoRA) to enable specialized reasoning across perception, prediction, and planning tasks. Furthermore, we integrate intermediate features from a pretrained E2E driving model, enriched with numerical and textual prompts, to enhance spatial awareness and motion understanding. Extensive experiments on DriveLM demonstrate that TriPNav consistently improves three representative VLM backbones, achieving absolute Final Score gains of 1.57, 1.58, and 1.72 points, respectively. On nuScenes-QA, TriPNav achieves 51.8% overall accuracy, outperforming the strongest compared baseline by 1.3 percentage points.",
+      "authors": [
+        "Nan Song",
+        "Bozhou Zhang",
+        "Xiatian Zhu",
+        "Jiankang Deng",
+        "Li Zhang"
+      ],
+      "published": "2026-12-08T11:56:38Z",
+      "updated": "2026-12-08T11:56:38Z",
+      "url": "https://arxiv.org/abs/2612.13021v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943253+00:00"
+    },
+    "2612.12849": {
+      "id": "2612.12849v1",
+      "title": "Find, Fix, Reason: A Motion-Guided Agentic Framework with Reflective Verification for Traffic Accident Detection and Understanding in Low-Quality Videos",
+      "abstract": "Traffic accident detection and understanding in low-quality surveillance videos face two challenges: subtle events involving distant vehicles are easily overlooked, and errors in vehicle segmentation and tracking can mislead vision-language models (VLMs). We present a motion-guided agentic framework that finds potentially involved vehicles, reconstructs their motion evidence, and determines what happened, when, and where. Graph-based tracking first links vehicle observations across frames, while motion and interaction cues identify candidates for closer inspection. The framework then verifies vehicle masks and reconstructs incomplete or incorrectly associated tracks. A VLM combines the original video, vehicle annotations, and reconstructed trajectories to identify accident participants and types, before examining the relevant time interval in detail to determine the accident frame and location. Through reflective verification, the VLM also checks vehicle masks during reasoning and flags errors that require further track reconstruction and candidate selection. This allows the framework to revise the motion evidence supporting its accident interpretation. Experiments on videos from the public ACCIDENT benchmark demonstrate improved accident understanding and more accurate temporal and spatial localization compared with the evaluated baselines.",
+      "authors": [
+        "Tianze Yu",
+        "Xiaowei Mao",
+        "Shengnan Guo",
+        "Yuting Wu",
+        "Huaiyu Wan"
+      ],
+      "published": "2026-12-08T10:00:09Z",
+      "updated": "2026-12-08T10:00:09Z",
+      "url": "https://arxiv.org/abs/2612.12849v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943297+00:00"
+    },
+    "2612.12009": {
+      "id": "2612.12009v1",
+      "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+      "abstract": "Vision-language-action (VLA) models are emerging as a promising paradigm for autonomous driving, but their latency poses substantial challenges for real-time deployment. Two operations account for much of this cost: processing multi-camera visual histories and generating reasoning token by token. To overcome these limitations, we propose GlanceDrive, an acceleration framework for driving VLAs with three parts. First, Glance uses a small encoder to summarize changes since the last Look as compact delta tokens, which the VLA reads through gated attention alongside the Look's cached context. Second, a Gaze Policy dynamically selects Look (read all camera frames), Glance (read compact visual updates), or Hold (follow the current plan). Third, One-Pass Decide scores candidate decision phrases in a single forward pass and plans from the selected phrase's cached representation. We also introduce a real-time AlpaSim protocol that advances the vehicle on its previous plan during measured inference delays, revealing consequences hidden by standard evaluation that pauses for predictions. Across PhysicalAI-AV and nuReasoning, open-loop speedups in average computation per timestep reach 9.3-10.1$\\times$ for Alpamayo 1.5, 2.0-2.2$\\times$ for FlashDrive and 6.1-8.6$\\times$ for Qwen-Drive-1.0, respectively, with comparable or lower minADE and improved nuReasoning planning scores. On standard (offline) closed-loop AlpaSim, GlanceDrive maintains comparable driving quality at 4.5$\\times$ lower simulation-step latency; real-time evaluation preserves its standard-evaluation driving quality as slower baselines deteriorate.",
+      "authors": [
+        "Arash Akbari",
+        "Nirav Savaliya",
+        "Vikrant Nagpure",
+        "Haruya Ishikawa",
+        "Yuki Kizumi",
+        "Yanzhi Wang",
+        "Nakul Agarwal"
+      ],
+      "published": "2026-12-07T20:02:34Z",
+      "updated": "2026-12-07T20:02:34Z",
+      "url": "https://arxiv.org/abs/2612.12009v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-10T04:50:34.943344+00:00"
     }
   },
   "history": {
@@ -8468,6 +8784,175 @@
         "prompt_tokens": 6855,
         "completion_tokens": 1919
       }
+    },
+    "actions-48474892580": {
+      "created_at": "2026-12-10T04:50:32.309839+00:00",
+      "papers": [
+        {
+          "id": "2612.15210v1",
+          "contribution": "Introduces GeoAuto, supervising geometry at output-level for Vision-Language-Action models, improving 3D perception and planning without inference cost or extra sensors.",
+          "limitation": "Effectiveness depends on class-agnostic targets and full gradient flow; applicability to diverse driving environments is unclear.",
+          "gap": "Limited exploration of output-level geometry supervision across diverse scenarios and its integration with other modalities for robust driving behavior understanding."
+        },
+        {
+          "id": "2612.14725v1",
+          "contribution": "Presents CoVL-Bench, a vision-language reasoning/planning benchmark for cooperative driving, and CoVL-Drive framework enhancing cross-view grounding and adaptive interaction modeling for multimodal driving tasks.",
+          "limitation": "Focuses on vision-language input alignment; scalability to more sensors or dynamic scenarios not discussed explicitly.",
+          "gap": "Need for extending cross-view multimodal reasoning to real-time, multi-agent driving behavior understanding and explanation."
+        },
+        {
+          "id": "2612.14504v1",
+          "contribution": "Proposes InteractVLA, a framework for self-improving autonomous driving by imagined interactions using a transformer to generate and optimize multi-step future transitions for policy improvement.",
+          "limitation": "Imagined state deviations limit supervision, and application is tested on simulation; real-world robustness remains uncertain.",
+          "gap": "Bridging imagined interaction learning with real-time multimodal sensor fusion and explainable driving behavior analysis is unexplored."
+        },
+        {
+          "id": "2612.13599v1",
+          "contribution": "Introduces EventPilot, a large-scale event-based benchmark and integrates events into vision-language models, showing enhanced dynamic driving reasoning and planning, especially under adverse/low-visibility conditions.",
+          "limitation": "Event data integration is tested mostly with pretrained VLMs; robustness under diverse sensor noise and cross-modal fusion strategies needs study.",
+          "gap": "Understanding how event-based cues contribute to multimodal driving reasoning and explainability in complex traffic scenes is limited."
+        },
+        {
+          "id": "2612.13865v1",
+          "contribution": "Presents HARP, a framework using vision-language models for hindsight reflection to autonomously improve robot (including driver) policies by interpreting mistakes and generating subtask-level corrections, with FLUTE foresight critic for inference.",
+          "limitation": "Performance demonstrated on benchmarks but real-time integration and multimodal sensor influence are not detailed.",
+          "gap": "Combining language-guided autonomous driving self-improvement with multimodal perception and interpretable explanations remains to be developed."
+        },
+        {
+          "id": "2612.13257v1",
+          "contribution": "Proposes BATPriors, a behavior-aware trajectory prior learning framework using behavior queries attending VLM features and BEV local features for end-to-end multimodal driving behavior forecasting and planning.",
+          "limitation": "Reliance on available behavior annotations and VLM features might limit adaptation to unseen traffic participant behaviors or rare scenarios.",
+          "gap": "Gap exists in integrating multimodal behavioral priors into explainable reasoning frameworks for interaction-aware autonomous planning."
+        },
+        {
+          "id": "2612.13021v1",
+          "contribution": "Introduces TriPNav, a vision-language framework incorporating cross-view interactions, LoRA-based task adaptations, and pretrained driving features for improved spatial and motion-aware autonomous driving navigation and explanation.",
+          "limitation": "Method mainly evaluated on two benchmarks; how to handle real-time constraints and complex multimodal fusion is unspecified.",
+          "gap": "Exploring holistic temporal and spatial modeling with explainability in multimodal autonomous driving remains underdeveloped."
+        },
+        {
+          "id": "2612.12849v1",
+          "contribution": "Develops a motion-guided agentic framework leveraging vision-language models with tracking and verification to detect, understand, and localize traffic accidents in low-quality surveillance videos with reflective verification.",
+          "limitation": "Focus on surveillance videos with limited modalities; real-time deployment and incorporation of additional sensor data are not covered.",
+          "gap": "Extending agentic VLM frameworks to multimodal autonomous driving with reasoning and explainability on driving behavior is open."
+        },
+        {
+          "id": "2612.12009v1",
+          "contribution": "Presents GlanceDrive, an acceleration framework for real-time vision-language-action driving models using dynamic encoder selection and one-pass decision to reduce latency and maintain planning quality.",
+          "limitation": "Optimizations target latency with specific architectures; generalization to other VLMs or multimodal inputs is unclear.",
+          "gap": "Real-time deployment of multimodal autonomous driving VLAs balancing latency and complex reasoning is underexplored."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Vision-Language-Action models increasingly incorporate 3D geometry and multimodal inputs (e.g., events, behavior priors) to enhance planning and driving behavior understanding (2612.15210v1, 2612.13599v1, 2612.13257v1).",
+            "uncertainty": "Integration methods and real-time efficiency across diverse sensors are still evolving.",
+            "evidence_ids": [
+              "2612.15210v1",
+              "2612.13599v1",
+              "2612.13257v1"
+            ]
+          },
+          {
+            "finding": "Agentic and self-improving autonomous driving frameworks leverage vision-language reasoning and imagined interactions to autonomously refine policies (2612.14504v1, 2612.13865v1, 2612.12849v1).",
+            "uncertainty": "Robustness in real-world multimodal settings and explainability in complex scenarios need further study.",
+            "evidence_ids": [
+              "2612.14504v1",
+              "2612.13865v1",
+              "2612.12849v1"
+            ]
+          },
+          {
+            "finding": "Latency reduction and real-time constraints motivate dynamic processing and acceleration techniques in vision-language driving models without sacrificing reasoning or planning accuracy (2612.12009v1).",
+            "uncertainty": "How these optimizations generalize to multimodal and cooperative driving contexts remains to be fully explored.",
+            "evidence_ids": [
+              "2612.12009v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "GeoAuto's output-level geometry supervision improves planning latency and accuracy more effectively than input- and feature-level geometry injection (2612.15210v1).",
+            "limitation": "Applicability to diverse multimodal autonomous driving and reasoning tasks remains open.",
+            "evidence_ids": [
+              "2612.15210v1"
+            ]
+          },
+          {
+            "comparison": "EventPilot shows event-camera data boosts reasoning in adverse conditions compared to RGB-only models, indicating multimodal advantage (2612.13599v1).",
+            "limitation": "Integration complexity and robustness to sensor noise require investigation.",
+            "evidence_ids": [
+              "2612.13599v1"
+            ]
+          },
+          {
+            "comparison": "InteractVLA and HARP advance autonomous driving self-improvement via imagined interaction and hindsight reflection using vision-language models, highlighting complementary approaches (2612.14504v1, 2612.13865v1).",
+            "limitation": "Real-world validation and integration with multimodal sensor inputs are needed to confirm efficacy.",
+            "evidence_ids": [
+              "2612.14504v1",
+              "2612.13865v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can output-level geometry supervision be integrated with event-camera data to improve multimodal driving planning and behavior understanding?",
+            "hypothesis": "Combining output-level geometry supervision with event-based inputs enhances 3D dynamic scene understanding and planning accuracy in adverse conditions.",
+            "method": "Extend GeoAuto to ingest event data for output-level supervision, train end-to-end on multimodal data.",
+            "datasets": "nuScenes, NAVSIM, EventPilot benchmark",
+            "baselines": "GeoAuto base, EventPilot VLMs",
+            "metrics": "Driving Score, PDMS, planning error",
+            "compute": "High-end GPU cluster, multi-modal training (~weeks), multiple seeds",
+            "risk": "Data fusion complexity could hamper training; cross-modality calibration needed.",
+            "novelty_check": "Combines two recent advances (output geometry supervision, event integration) not yet unified.",
+            "priority_rationale": "High impact for improved robustness and explainability in multimodal autonomous driving.",
+            "evidence_ids": [
+              "2612.15210v1",
+              "2612.13599v1"
+            ]
+          },
+          {
+            "question": "How does imagined interaction learning affect explainability of driving behavior and policy adaptation under real-world multimodal sensor noise?",
+            "hypothesis": "Policies improved through imagined interactions and hindsight reflection show systematically interpretable behavior changes under real multimodal input disturbances.",
+            "method": "Combine InteractVLA and HARP with multimodal sensing data; evaluate policy adaptation and explanation changes in simulated and real scenarios.",
+            "datasets": "NAVSIM, Bench2Drive, real-world multimodal logs",
+            "baselines": "Static offline trained policies, without self-improvement",
+            "metrics": "Driving scores, success rate, explanation fidelity, user trust",
+            "compute": "Moderate GPU; requires repeated policy adaptation runs",
+            "risk": "Sim-to-real gap may reduce observed gains; explanation metrics are subjective.",
+            "novelty_check": "Novel integration of self-improving VLA policies with unified explanation evaluation.",
+            "priority_rationale": "Clarifies human-centered benefits of autonomous self-improvement and explainability for driving.",
+            "evidence_ids": [
+              "2612.14504v1",
+              "2612.13865v1"
+            ]
+          },
+          {
+            "question": "Can dynamic token pruning and accelerated VLM frameworks maintain explainability while enabling real-time multimodal autonomous driving?",
+            "hypothesis": "Content-aware token pruning combined with dynamic look-glance scheduling preserves decision interpretability and planning quality in real-time systems.",
+            "method": "Apply UAVLM token pruning (2612.09590v1) and GlanceDrive-like methods (2612.12009v1) on multimodal VLM pipelines; evaluate latency and explanation quality trade-offs.",
+            "datasets": "PhysicalAI-AV, nuReasoning, custom event data extensions",
+            "baselines": "Full-token, static scheduling models",
+            "metrics": "Inference latency, planning scores, explanation completeness",
+            "compute": "Edge hardware simulation, real-time constraints",
+            "risk": "Aggressive pruning might impair explanations; balance must be found.",
+            "novelty_check": "Integrates pruning and scheduling for interpretable real-time multimodal driving VLMs.",
+            "priority_rationale": "Enables scalable, human-centered VLM deployment on resource-limited autonomous vehicles.",
+            "evidence_ids": [
+              "2612.09590v1",
+              "2612.12009v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.029764,
+        "status": "completed",
+        "estimated_cost_usd": 0.0073408,
+        "prompt_tokens": 10268,
+        "completion_tokens": 2021
+      }
     }
   },
   "zotero": {
@@ -9118,9 +9603,45 @@
         "2612.11683": {
           "status": "created",
           "item_key": "PJT3H876"
+        },
+        "2612.12009": {
+          "status": "created",
+          "item_key": "SR3ZR6RW"
+        },
+        "2612.12849": {
+          "status": "created",
+          "item_key": "IBV4NRB6"
+        },
+        "2612.13021": {
+          "status": "created",
+          "item_key": "9KXZTWF3"
+        },
+        "2612.13257": {
+          "status": "created",
+          "item_key": "G3VX544J"
+        },
+        "2612.13599": {
+          "status": "created",
+          "item_key": "RRSQK5U2"
+        },
+        "2612.13865": {
+          "status": "created",
+          "item_key": "8AC4W6G7"
+        },
+        "2612.14504": {
+          "status": "created",
+          "item_key": "B8V9EZPE"
+        },
+        "2612.14725": {
+          "status": "created",
+          "item_key": "NHN4X6M2"
+        },
+        "2612.15210": {
+          "status": "created",
+          "item_key": "Q38S6VN9"
         }
       },
-      "not_before": 1796776202.7302034
+      "not_before": 1796878286.7746146
     }
   }
 }
