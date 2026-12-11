@@ -1124,10 +1124,31 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.07001",
+        "title": "Annealed Particle Consensus for Multimodal Motion Planning",
+        "url": "https://arxiv.org/abs/2612.07001",
+        "zotero_item_key": "BFPGHS2A",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.07032",
         "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.07032",
         "zotero_item_key": "8DESSHCZ",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.09590",
+        "title": "UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning",
+        "url": "https://arxiv.org/abs/2612.09590",
+        "zotero_item_key": "2V7T9P85",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.09613",
+        "title": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
+        "url": "https://arxiv.org/abs/2612.09613",
+        "zotero_item_key": "HEXPCX3A",
         "status": "created"
       },
       {
@@ -1201,10 +1222,31 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.13218",
+        "title": "Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services",
+        "url": "https://arxiv.org/abs/2612.13218",
+        "zotero_item_key": "N2NN5SEG",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.13257",
         "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.13257",
         "zotero_item_key": "G3VX544J",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.13518",
+        "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
+        "url": "https://arxiv.org/abs/2612.13518",
+        "zotero_item_key": "9H4G9X5G",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.13586",
+        "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
+        "url": "https://arxiv.org/abs/2612.13586",
+        "zotero_item_key": "5PTGFX5G",
         "status": "created"
       },
       {
@@ -1219,6 +1261,13 @@
         "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
         "url": "https://arxiv.org/abs/2612.13865",
         "zotero_item_key": "8AC4W6G7",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.14077",
+        "title": "Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data",
+        "url": "https://arxiv.org/abs/2612.14077",
+        "zotero_item_key": "J28S92KR",
         "status": "created"
       },
       {
@@ -1240,6 +1289,20 @@
         "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
         "url": "https://arxiv.org/abs/2612.15210",
         "zotero_item_key": "Q38S6VN9",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.16456",
+        "title": "Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness",
+        "url": "https://arxiv.org/abs/2612.16456",
+        "zotero_item_key": "6U4V8B8Z",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.16723",
+        "title": "SOPAN: Turning Scene Understanding into Aerial Object Navigation",
+        "url": "https://arxiv.org/abs/2612.16723",
+        "zotero_item_key": "RQ8BVVVX",
         "status": "created"
       }
     ]

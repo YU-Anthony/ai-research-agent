@@ -708,6 +708,42 @@
     "2612.12009": {
       "reported_at": "2026-12-10T04:50:32.309839+00:00",
       "version": "2612.12009v1"
+    },
+    "2612.13518": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.13518v1"
+    },
+    "2612.13586": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.13586v1"
+    },
+    "2612.14077": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.14077v1"
+    },
+    "2612.13218": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.13218v1"
+    },
+    "2612.09613": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.09613v1"
+    },
+    "2612.09590": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.09590v1"
+    },
+    "2612.16723": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.16723v1"
+    },
+    "2612.16456": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.16456v1"
+    },
+    "2612.07001": {
+      "reported_at": "2026-12-11T06:54:23.033466+00:00",
+      "version": "2612.07001v1"
     }
   },
   "requests": {
@@ -913,6 +949,13 @@
       "estimated_cost_usd": 0.0073408,
       "prompt_tokens": 10268,
       "completion_tokens": 2021
+    },
+    "actions-48731886463": {
+      "ceiling_usd": 0.024598800000000004,
+      "status": "completed",
+      "estimated_cost_usd": 0.006075200000000001,
+      "prompt_tokens": 7184,
+      "completion_tokens": 2001
     }
   },
   "papers": {
@@ -4131,7 +4174,7 @@
       "updated": "2026-12-04T07:32:53Z",
       "url": "https://arxiv.org/abs/2612.07001v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.944025+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974970+00:00"
     },
     "2612.06771": {
       "id": "2612.06771v1",
@@ -4298,7 +4341,7 @@
       "updated": "2026-12-07T10:32:43Z",
       "url": "https://arxiv.org/abs/2612.10795v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943560+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974740+00:00"
     },
     "2612.10532": {
       "id": "2612.10532v1",
@@ -4319,7 +4362,7 @@
       "updated": "2026-12-07T07:44:23Z",
       "url": "https://arxiv.org/abs/2612.10532v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943672+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974769+00:00"
     },
     "2612.10094": {
       "id": "2612.10094v1",
@@ -4351,7 +4394,7 @@
       "updated": "2026-12-06T14:34:30Z",
       "url": "https://arxiv.org/abs/2612.09763v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943759+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974816+00:00"
     },
     "2612.09691": {
       "id": "2612.09691v1",
@@ -4408,7 +4451,7 @@
       "updated": "2026-12-06T10:54:17Z",
       "url": "https://arxiv.org/abs/2612.09613v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943897+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974896+00:00"
     },
     "2612.09590": {
       "id": "2612.09590v1",
@@ -4423,7 +4466,7 @@
       "updated": "2026-12-06T10:19:54Z",
       "url": "https://arxiv.org/abs/2612.09590v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943936+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974918+00:00"
     },
     "2612.15210": {
       "id": "2612.15210v1",
@@ -4463,7 +4506,7 @@
       "updated": "2026-12-09T14:30:45Z",
       "url": "https://arxiv.org/abs/2612.15067v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.942740+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974274+00:00"
     },
     "2612.14725": {
       "id": "2612.14725v1",
@@ -4537,7 +4580,7 @@
       "updated": "2026-12-08T23:11:47Z",
       "url": "https://arxiv.org/abs/2612.14077v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.942925+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974375+00:00"
     },
     "2612.13865": {
       "id": "2612.13865v1",
@@ -4588,7 +4631,7 @@
       "updated": "2026-12-08T17:45:40Z",
       "url": "https://arxiv.org/abs/2612.13586v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943071+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974453+00:00"
     },
     "2612.13518": {
       "id": "2612.13518v1",
@@ -4606,7 +4649,7 @@
       "updated": "2026-12-08T17:07:31Z",
       "url": "https://arxiv.org/abs/2612.13518v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943119+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974479+00:00"
     },
     "2612.13257": {
       "id": "2612.13257v1",
@@ -4643,7 +4686,7 @@
       "updated": "2026-12-08T14:03:32Z",
       "url": "https://arxiv.org/abs/2612.13218v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-10T04:50:34.943210+00:00"
+      "retrieved_at": "2026-12-11T06:54:23.974540+00:00"
     },
     "2612.13021": {
       "id": "2612.13021v1",
@@ -4697,6 +4740,62 @@
       "url": "https://arxiv.org/abs/2612.12009v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-10T04:50:34.943344+00:00"
+    },
+    "2612.16809": {
+      "id": "2612.16809v1",
+      "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+      "abstract": "To understand the ocean on a global scale, its vastness and complexity call for coordinated robotic fleets capable of gathering and interpreting diverse data streams in real time. Such heterogeneous fleets combine not only different types of vehicles but also multimodal sources of data. However, human operators are still in the loop to meaningfully combine the information for situational awareness as a basis for decision-making at all levels, from path-planning to mission assessment. This work proposes a coordination framework integrating large language models to raise the abstraction level of human involvement. We present a dual-layer architecture: (a) a coordination layer that synthesizes vehicle states and sensor data into a unified fleet representation, and (b) a retrieval-augmented orchestration layer centered on large language model agents that integrate fleet and context data sources and apply signal temporal logic verification to proposed missions. Together, these layers are designed to achieve real-time situational awareness across heterogeneous fleets, enabling both agent and human reasoning over the complete fleet state. To lay the groundwork for a generalizable assessment, we further present an evaluation approach that integrates both human and system parameters. The framework is evaluated in a two-week field campaign in Frohavet, Norway, with a robotic fleet consisting of six vehicles of three different types.",
+      "authors": [
+        "Rabea Rogge",
+        "Ahmed Abdelgayed",
+        "Erik Liu",
+        "Markus Fossdal",
+        "Awa Tendeng",
+        "Karoline Barstein",
+        "Asgeir J. Sørensen",
+        "Martin Ludvigsen"
+      ],
+      "published": "2026-12-10T14:09:56Z",
+      "updated": "2026-12-10T14:09:56Z",
+      "url": "https://arxiv.org/abs/2612.16809v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-11T06:54:23.974143+00:00"
+    },
+    "2612.16723": {
+      "id": "2612.16723v1",
+      "title": "SOPAN: Turning Scene Understanding into Aerial Object Navigation",
+      "abstract": "Aerial object-goal navigation requires an unmanned aerial vehicle (UAV) to find and reach a language-described target in an unfamiliar environment. Existing approaches use semantic maps, spatial memory, or visual reasoning to guide search. However, promising scene cues alone do not specify what further visual evidence to seek or where to acquire it. We introduce Semantic Observation Planning for Aerial Navigation (SOPAN), a framework that connects scene understanding to navigation through purposeful investigations. Evidence-grounded search hypotheses turn contextual and local cues into investigations with explicit spatial support and observation purposes, enabling local inspection without a reliable target detection. Intent-conditioned spatial construction turns these investigations into feasible flight and viewing goals for exploration, inspection, and approach. By constructing search goals before selection, it enables a vision-language model (VLM) to compare concrete observation options using predicted viewing conditions and travel costs. Using frozen VLMs without navigation-policy training, SOPAN achieves a success rate (SR) of 45.84% and success weighted by path length (SPL) of 32.89% on UAV-ON, substantially exceeding previously reported results.",
+      "authors": [
+        "Yanjin Wu",
+        "Jianqiang Xiao",
+        "Xiang Deng",
+        "Guangyang Li",
+        "Wenbiao Yan",
+        "Liqiang Nie"
+      ],
+      "published": "2026-12-10T13:10:34Z",
+      "updated": "2026-12-10T13:10:34Z",
+      "url": "https://arxiv.org/abs/2612.16723v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-11T06:54:23.974188+00:00"
+    },
+    "2612.16456": {
+      "id": "2612.16456v1",
+      "title": "Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness",
+      "abstract": "Recent Unmanned Aerial Vehicle (UAV) Vision-Language Navigation (VLN) methods increasingly rely on complex Vision-Language Model (VLM) reasoning pipelines to improve navigation reliability. However, not every navigation decision requires such extensive reasoning. Applying these pipelines uniformly across all decision steps introduces unnecessary latency and computational overhead. Balancing UAV flight speed and VLM reasoning quality therefore remains a critical yet underexplored challenge in UAV-VLN. To address this, we propose a fast-slow navigation framework that separates high-level waypoint decision-making from low-level flight execution. Specifically, at each navigation decision step, the slow system generates an intermediate waypoint and dynamically adjusts its VLM reasoning budget according to the difficulty of the current navigation state. The fast system then performs waypoint-to-waypoint motion planning, converting the selected waypoint into a safe and executable trajectory. To further coordinate the fast and slow systems, we introduce a scene complexity score that estimates the difficulty of the current navigation decision. Experimental results show that, compared with a conventional slow-system baseline that performs full reasoning at every navigation decision step, our method reduces the average VLM reasoning time by 49.4\\% and the flight time by 65.2\\%. Furthermore, compared with representative state-of-the-art methods, our approach achieves 2.57$\\times$ the flight speed without compromising the navigation success rate.",
+      "authors": [
+        "Feinan Cheng",
+        "Dongliang Xu",
+        "Tang Xuehan",
+        "Ang Liu",
+        "Tianyu Wang",
+        "Yue Yao"
+      ],
+      "published": "2026-12-10T09:51:13Z",
+      "updated": "2026-12-10T09:51:13Z",
+      "url": "https://arxiv.org/abs/2612.16456v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-11T06:54:23.974217+00:00"
     }
   },
   "history": {
@@ -8953,6 +9052,176 @@
         "prompt_tokens": 10268,
         "completion_tokens": 2021
       }
+    },
+    "actions-48731886463": {
+      "created_at": "2026-12-11T06:54:23.033466+00:00",
+      "papers": [
+        {
+          "id": "2612.13518v1",
+          "contribution": "OverDrive optimizes vision-language driving program execution on continuous camera streams, improving real-time inference speed and increasing frequency of fresh vehicle trajectory updates.",
+          "limitation": "Optimization focuses on inference latency and freshness but may not address model accuracy or generalizability across diverse driving scenarios.",
+          "gap": "Unclear how OverDrive handles diverse multimodal sensor inputs beyond camera streams or integrates explanations for driving decisions."
+        },
+        {
+          "id": "2612.13586v1",
+          "contribution": "Proposes a taxonomy of adversarial evidence methods for risk-based assurance of complex models, emphasizing that robustness alone is insufficient for reliable risk assessment and advocating complementary explainability.",
+          "limitation": "Mainly conceptual and methodological; lacks empirical evaluation in autonomous driving contexts combining multimodal perceptions and explanations.",
+          "gap": "Does not provide concrete frameworks to integrate adversarial evidence and explainability specifically for driving behavior understanding or reasoning."
+        },
+        {
+          "id": "2612.14077v1",
+          "contribution": "Introduces Tartan*, a large-scale multimodal dataset (radar, thermal, event, lidar, RGB) collected in diverse environments and conditions for training and evaluating perception models relevant to autonomous vehicles and robots.",
+          "limitation": "Dataset is large but collected with handheld systems, which might differ from vehicle-mounted sensor setups affecting data representativeness.",
+          "gap": "No explicit driving behavior, interaction annotations, or reasoning benchmarks; focuses on perception rather than explainable reasoning or driver behavior understanding."
+        },
+        {
+          "id": "2612.13218v1",
+          "contribution": "Presents access control encryption mechanisms to enforce fine-grained read/write security over vehicular safety messages, protecting against unauthorized or malicious message injection and sensitive data access.",
+          "limitation": "Focuses primarily on security and encryption rather than perception, reasoning, or behavior modeling techniques in autonomous driving.",
+          "gap": "Does not address explainable driving reasoning or multimodal sensing; limited connection to autonomous driving behavior understanding."
+        },
+        {
+          "id": "2612.09613v1",
+          "contribution": "Proposes AeroPilot, a unified aerial vision-language navigation agent using reusable skills and multimodal large language models to improve UAV navigation success across benchmarks without task-specific retraining.",
+          "limitation": "Designed for aerial UAV tasks; may not directly transfer to ground vehicle autonomous driving or human-centered driver state modeling.",
+          "gap": "Does not target driver behavior understanding or explainable reasoning specific to traffic interactions in road environments."
+        },
+        {
+          "id": "2612.09590v1",
+          "contribution": "Presents UAVLM, a content-aware token pruning method enabling efficient real-time vision-language model inference on resource-constrained UAVs, achieving major speedups with limited accuracy loss.",
+          "limitation": "Focuses on computational efficiency under resource constraints rather than on explainability or multimodal driving behavior understanding.",
+          "gap": "No direct addressing of behavioral prediction or explainable reasoning in autonomous driving scenarios."
+        },
+        {
+          "id": "2612.16723v1",
+          "contribution": "Introduces SOPAN, which turns scene understanding into effective aerial UAV navigation by generating evidence-grounded hypotheses and intent-conditioned spatial goals, enabling improved visual-language navigation without extensive retraining.",
+          "limitation": "Focused on aerial navigation and semantic observations; applicability to ground autonomous driving and multimodal traffic interaction reasoning is not established.",
+          "gap": "Lacks exploration of grounded explanations or human-centered factors in driving behavior understanding."
+        },
+        {
+          "id": "2612.16456v1",
+          "contribution": "Proposes an adaptive fast-slow UAV navigation approach that allocates large vision-language reasoning resources dynamically based on scene complexity to balance inference latency and reliability.",
+          "limitation": "Tailored to UAV navigation; results and approach may not directly apply to autonomous driving or explainability of driving behavior.",
+          "gap": "No explicit focus on multimodal data integration or faithful explanation generation for driving decisions."
+        },
+        {
+          "id": "2612.07001v1",
+          "contribution": "Develops Annealed Particle Consensus (APC), a multimodal motion planning framework balancing multimodal exploration and single-mode exploitation, demonstrated on vehicle navigation and quadruped locomotion including real dynamic obstacle scenarios.",
+          "limitation": "Primarily a sampling-based motion planning method; does not explicitly address vision-language understanding or explainable driving reasoning.",
+          "gap": "Lacks integration of multimodal sensory inputs for reasoning or human-centered driving behavior models."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal datasets and models combining diverse sensor modalities (radar, thermal, RGB, event) are emerging to support perception in autonomous systems.",
+            "uncertainty": "The direct applicability and integration of these datasets/models to driving behavior understanding and explainable reasoning remains underexplored.",
+            "evidence_ids": [
+              "2612.14077v1"
+            ]
+          },
+          {
+            "finding": "Vision-language models and frameworks (e.g., OverDrive, AeroPilot, SOPAN) are being adapted for navigation tasks using reusable skills and dynamic computation strategies to improve efficiency and success rates.",
+            "uncertainty": "Most focus on UAV or aerial navigation; transfer to ground autonomous driving and human-centered explainable reasoning is unclear.",
+            "evidence_ids": [
+              "2612.13518v1",
+              "2612.09613v1",
+              "2612.16723v1",
+              "2612.16456v1"
+            ]
+          },
+          {
+            "finding": "Risk-based assurance of complex AI models requires adversarial testing combined with complementary explainability to properly assess reliability beyond robustness considerations.",
+            "uncertainty": "Practical implementation of these concepts in multimodal autonomous driving remains an open area.",
+            "evidence_ids": [
+              "2612.13586v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "OverDrive focuses on optimizing real-time vision-language driving program execution, while UAVLM prioritizes token pruning to reduce VLM inference latency under resource constraints.",
+            "limitation": "Neither explicitly address explainable driving reasoning or multimodal behavior modeling for traffic interaction understanding.",
+            "evidence_ids": [
+              "2612.13518v1",
+              "2612.09590v1"
+            ]
+          },
+          {
+            "comparison": "AeroPilot and SOPAN both employ large multimodal language models and reusable skills for aerial navigation tasks, improving success rates without extensive retraining.",
+            "limitation": "They target UAV navigation; their methods may not generalize to ground vehicle multimodal driving behavior understanding or explanation.",
+            "evidence_ids": [
+              "2612.09613v1",
+              "2612.16723v1"
+            ]
+          },
+          {
+            "comparison": "Tartan* provides a rich multimodal dataset combining varied sensors for perception, while Annealed Particle Consensus emphasizes motion planning under multimodal constraints.",
+            "limitation": "Tartan* lacks behavior or explanation annotations, and APC doesn't focus on multimodal perception or reasoning, limiting synergy.",
+            "evidence_ids": [
+              "2612.14077v1",
+              "2612.07001v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can dynamic adaptive reasoning budgets improve real-time, explainable multimodal autonomous driving decisions?",
+            "hypothesis": "Allocating reasoning resources based on scene complexity enables faster decisions without degrading explanation fidelity.",
+            "method": "Integrate scene complexity scoring with vision-language model decision and explanation modules in a fast-slow navigation framework.",
+            "datasets": "Tartan* multimodal dataset augmented with driving behavior and explanation labels (unverified).",
+            "baselines": "Uniform reasoning budget models and static VLM pipelines.",
+            "metrics": "Navigation success, latency, explanation faithfulness metrics.",
+            "compute": "Mid-tier GPUs with real-time constraints, multiple seeds for robustness.",
+            "risk": "Scene complexity estimation errors could reduce reliability.",
+            "novelty_check": "Extends UAV adaptive reasoning (2612.16456v1) to driving with explainability, unaddressed in current works.",
+            "priority_rationale": "Balances efficiency and explainability, critical for deployment in autonomous vehicles.",
+            "evidence_ids": [
+              "2612.16456v1",
+              "2612.13518v1",
+              "2612.13586v1"
+            ]
+          },
+          {
+            "question": "Does incorporating adversarially generated multimodal scenarios improve explainable driving behavior models' reliability?",
+            "hypothesis": "Adversarial evidence enhances risk-based assurance and explanation quality beyond robustness alone.",
+            "method": "Use adversarial testing methods with explainability modules on multimodal driving datasets to compare explanation fidelity and reliability.",
+            "datasets": "Extended Tartan* with adversarial perturbations (unverified).",
+            "baselines": "Standard robustness evaluation without adversarial inputs.",
+            "metrics": "Explanation completeness, risk assessment accuracy, robustness measures.",
+            "compute": "High compute for adversarial scenario generation, multiple evaluation seeds.",
+            "risk": "Adversarial scenarios might be unrealistic or non-generalizable.",
+            "novelty_check": "Bridges adversarial assurance theory (2612.13586v1) with multimodal explainable driving models.",
+            "priority_rationale": "Addresses assurance gaps critical for safety-critical driving systems.",
+            "evidence_ids": [
+              "2612.13586v1",
+              "2612.14077v1"
+            ]
+          },
+          {
+            "question": "Can multimodal linked indexing (visual and textual) reduce data transmission while preserving explainable driving decision quality?",
+            "hypothesis": "Combining linked visual-text indices limits data usage without harming explanation or decision accuracy.",
+            "method": "Implement zero-streaming architecture with linked multimodal indexing inspired by Aperture for driving data streams.",
+            "datasets": "Simulated driving sequences with multimodal streaming data (unverified).",
+            "baselines": "Full frame transmission and caption-only approaches.",
+            "metrics": "Data transmission volume, explanation accuracy, decision latency.",
+            "compute": "Edge device prototype and cloud backend with latency budgets.",
+            "risk": "Loss of crucial visual details impacting explainability.",
+            "novelty_check": "Adapts video query zero-streaming and linked indexing concept (2612.10795v1) to autonomous driving with multimodal explanation.",
+            "priority_rationale": "Enables practical deployment on limited bandwidth autonomous vehicles, supporting explainability.",
+            "evidence_ids": [
+              "2612.10795v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.024598800000000004,
+        "status": "completed",
+        "estimated_cost_usd": 0.006075200000000001,
+        "prompt_tokens": 7184,
+        "completion_tokens": 2001
+      }
     }
   },
   "zotero": {
@@ -9639,9 +9908,45 @@
         "2612.15210": {
           "status": "created",
           "item_key": "Q38S6VN9"
+        },
+        "2612.07001": {
+          "status": "created",
+          "item_key": "BFPGHS2A"
+        },
+        "2612.09590": {
+          "status": "created",
+          "item_key": "2V7T9P85"
+        },
+        "2612.09613": {
+          "status": "created",
+          "item_key": "HEXPCX3A"
+        },
+        "2612.13218": {
+          "status": "created",
+          "item_key": "N2NN5SEG"
+        },
+        "2612.13518": {
+          "status": "created",
+          "item_key": "9H4G9X5G"
+        },
+        "2612.13586": {
+          "status": "created",
+          "item_key": "5PTGFX5G"
+        },
+        "2612.14077": {
+          "status": "created",
+          "item_key": "J28S92KR"
+        },
+        "2612.16456": {
+          "status": "created",
+          "item_key": "6U4V8B8Z"
+        },
+        "2612.16723": {
+          "status": "created",
+          "item_key": "RQ8BVVVX"
         }
       },
-      "not_before": 1796878286.7746146
+      "not_before": 1796972116.8597133
     }
   }
 }
