@@ -744,6 +744,26 @@
     "2612.07001": {
       "reported_at": "2026-12-11T06:54:23.033466+00:00",
       "version": "2612.07001v1"
+    },
+    "2612.16809": {
+      "reported_at": "2026-12-12T06:52:36.883321+00:00",
+      "version": "2612.16809v1"
+    },
+    "2612.10532": {
+      "reported_at": "2026-12-12T06:52:36.883321+00:00",
+      "version": "2612.10532v1"
+    },
+    "2612.09763": {
+      "reported_at": "2026-12-12T06:52:36.883321+00:00",
+      "version": "2612.09763v1"
+    },
+    "2612.10795": {
+      "reported_at": "2026-12-12T06:52:36.883321+00:00",
+      "version": "2612.10795v1"
+    },
+    "2612.15067": {
+      "reported_at": "2026-12-12T06:52:36.883321+00:00",
+      "version": "2612.15067v1"
     }
   },
   "requests": {
@@ -956,6 +976,13 @@
       "estimated_cost_usd": 0.006075200000000001,
       "prompt_tokens": 7184,
       "completion_tokens": 2001
+    },
+    "actions-48943853520": {
+      "ceiling_usd": 0.0175752,
+      "status": "completed",
+      "estimated_cost_usd": 0.003864,
+      "prompt_tokens": 3004,
+      "completion_tokens": 1664
     }
   },
   "papers": {
@@ -4341,7 +4368,7 @@
       "updated": "2026-12-07T10:32:43Z",
       "url": "https://arxiv.org/abs/2612.10795v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-11T06:54:23.974740+00:00"
+      "retrieved_at": "2026-12-12T06:52:37.821125+00:00"
     },
     "2612.10532": {
       "id": "2612.10532v1",
@@ -4362,7 +4389,7 @@
       "updated": "2026-12-07T07:44:23Z",
       "url": "https://arxiv.org/abs/2612.10532v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-11T06:54:23.974769+00:00"
+      "retrieved_at": "2026-12-12T06:52:37.821155+00:00"
     },
     "2612.10094": {
       "id": "2612.10094v1",
@@ -4394,7 +4421,7 @@
       "updated": "2026-12-06T14:34:30Z",
       "url": "https://arxiv.org/abs/2612.09763v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-11T06:54:23.974816+00:00"
+      "retrieved_at": "2026-12-12T06:52:37.821205+00:00"
     },
     "2612.09691": {
       "id": "2612.09691v1",
@@ -4506,7 +4533,7 @@
       "updated": "2026-12-09T14:30:45Z",
       "url": "https://arxiv.org/abs/2612.15067v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-11T06:54:23.974274+00:00"
+      "retrieved_at": "2026-12-12T06:52:37.820648+00:00"
     },
     "2612.14725": {
       "id": "2612.14725v1",
@@ -4759,7 +4786,7 @@
       "updated": "2026-12-10T14:09:56Z",
       "url": "https://arxiv.org/abs/2612.16809v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-11T06:54:23.974143+00:00"
+      "retrieved_at": "2026-12-12T06:52:37.820512+00:00"
     },
     "2612.16723": {
       "id": "2612.16723v1",
@@ -9222,6 +9249,148 @@
         "prompt_tokens": 7184,
         "completion_tokens": 2001
       }
+    },
+    "actions-48943853520": {
+      "created_at": "2026-12-12T06:52:36.883321+00:00",
+      "papers": [
+        {
+          "id": "2612.16809v1",
+          "contribution": "Proposes a coordination framework integrating large language models for real-time situational awareness of heterogeneous robotic fleets using multimodal data, enabling human and agent reasoning over complete fleet state; validated on a multi-vehicle oceanographic mission.",
+          "limitation": "Focused on oceanic robotic fleets, may not directly generalize to autonomous driving or traffic behavior domains; evaluation limited to specific maritime environment.",
+          "gap": "Application of LLM-based coordination and situational reasoning to autonomous driving behavior understanding and explanation remains unexplored."
+        },
+        {
+          "id": "2612.10532v1",
+          "contribution": "Introduces AVP-IR-Wake-Seg, a large-scale real-world infrared dataset with pixel-wise annotations for underwater vehicle thermal wake detection; proposes LRNet for integration of local vortex perception and global reasoning to detect faint wakes under complex conditions.",
+          "limitation": "Domain centered on underwater vehicle detection using thermal imaging, not directly addressing multimodal autonomous driving or behavioral explanation.",
+          "gap": "Techniques for integrating local and global multimodal features and reasoning could be adapted for explainable driving perception but are not yet applied to autonomous driving scenarios."
+        },
+        {
+          "id": "2612.09763v1",
+          "contribution": "Proposes a robust heterogeneous multi-kernel maximum correntropy unscented Kalman filter (R-HMKMC-UKF) framework improving estimation performance and numerical stability under non-Gaussian noises; validated on land vehicle navigation and power systems state estimation.",
+          "limitation": "Land vehicle navigation validation lacks explicit focus on behavior understanding or multimodal perception fusion for driving; applicability to interactive driving behavior modeling is not demonstrated.",
+          "gap": "Extension of robust filtering approaches to enable explainable, multimodal driving state estimation with behavioral interaction awareness is an open direction."
+        },
+        {
+          "id": "2612.10795v1",
+          "contribution": "Presents Aperture, a zero-streaming edge-cloud system that indexes visual and textual evidence on device for efficient open-world video queries, reducing uplink bandwidth while preserving query accuracy through coordinated evidence selection and caption-assisted retrieval.",
+          "limitation": "Focus on video query efficiency with vision-language indexing rather than real-time driving behavior interpretation or explanation.",
+          "gap": "The multimodal indexing and retrieval techniques could inspire systems for efficient explainable reasoning on driving data but need adaptation for temporal driving behavior understanding."
+        },
+        {
+          "id": "2612.15067v1",
+          "contribution": "Proposes Physical AI framework integrating real-world environment grounding into AI-driven wireless network management, enabling anticipation and adaptation beyond reactive network measurements; demonstrated in connected vehicles urban case reducing service outage.",
+          "limitation": "Focused on network management and wireless system AI rather than direct autonomous driving behavior interpretation or multimodal perception fusion.",
+          "gap": "Concepts of physically grounded, anticipatory AI could inform human-centered driver state or assistant system designs that integrate external environment cues for explainable driving reasoning."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal data integration and coordination via language models or advanced indexing improves situational awareness and evidence retrieval efficiency.",
+            "uncertainty": "Direct application to autonomous driving behavior understanding and explanation remains to be validated.",
+            "evidence_ids": [
+              "2612.16809v1",
+              "2612.10795v1"
+            ]
+          },
+          {
+            "finding": "Robust state estimation and perception benefit from integrating local fine-grained cues and global contextual reasoning under challenging noise and environmental conditions.",
+            "uncertainty": "Translation of these methods from underwater or power system domains to autonomous driving behavior modeling is speculative.",
+            "evidence_ids": [
+              "2612.10532v1",
+              "2612.09763v1"
+            ]
+          },
+          {
+            "finding": "Physical grounding and anticipatory reasoning in AI agents improve system performance by moving beyond reactive approaches, especially in connected vehicle environments.",
+            "uncertainty": "How to concretely implement grounded anticipatory models for driving behavior understanding and human-centered assistants is unclear.",
+            "evidence_ids": [
+              "2612.15067v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "2612.16809v1 uses LLMs to synthesize multimodal heterogeneous robotic fleet data for coordination, whereas 2612.10795v1 focuses on efficient edge-cloud visual-text retrieval to enable open-world video queries.",
+            "limitation": "Neither specifically addresses explainable driving behavior or multimodal traffic interaction reasoning.",
+            "evidence_ids": [
+              "2612.16809v1",
+              "2612.10795v1"
+            ]
+          },
+          {
+            "comparison": "2612.09763v1 provides robust filtering under non-Gaussian noise for vehicle navigation states, complementing 2612.10532v1's integration of local-global perception for thermal wake segmentation in underwater vehicles.",
+            "limitation": "The latter focuses on detection in a distinct sensory modality and domain, limiting direct applicability to driving behavior reasoning.",
+            "evidence_ids": [
+              "2612.09763v1",
+              "2612.10532v1"
+            ]
+          },
+          {
+            "comparison": "2612.15067v1 introduces Physical AI concepts for anticipatory reasoning in wireless-connected vehicles, differing from fleet-level multimodal data coordination (2612.16809v1).",
+            "limitation": "Bridging network-level Physical AI to explainable autonomous driving behavior reasoning remains unaddressed.",
+            "evidence_ids": [
+              "2612.15067v1",
+              "2612.16809v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can LLM-based coordination frameworks for heterogeneous robotic fleets be adapted to multimodal autonomous driving data to enhance behavior understanding and explanation?",
+            "hypothesis": "LLM-integrated coordination layers will improve situational awareness and reasoning over multimodal driving inputs compared to conventional sensor fusion.",
+            "method": "Develop a dual-layer LLM coordination architecture processing multimodal driving data streams for behavior understanding; evaluate against baseline sensor fusion models.",
+            "datasets": "Existing multimodal driving datasets (e.g., WOMD-Reasoning) extended with fleet-like coordination scenarios.",
+            "baselines": "Standard sensor fusion and behavior prediction methods without LLM coordination.",
+            "metrics": "Behavior prediction accuracy, human explanation fidelity, computational latency.",
+            "compute": "High-memory GPU cluster for LLM inference; inference latency measured (unverified).",
+            "risk": "LLMs may struggle with real-time constraints and noisy driving data fusion.",
+            "novelty_check": "Novel integration of LLM-based coordination for driving multimodal behavior reasoning is unreported.",
+            "priority_rationale": "High impact on explainable autonomous driving and multimodal coordination.",
+            "evidence_ids": [
+              "2612.16809v1"
+            ]
+          },
+          {
+            "question": "Does integrating local fine-grained perception with global contextual reasoning improve explainable driving behavior recognition under complex environmental noise?",
+            "hypothesis": "A network combining local perception modules with global feature correlation reasoning will outperform traditional perception models for behavior segmentation and explanation.",
+            "method": "Adapt LRNet-inspired architecture to on-road driving multimodal data; supervised training for driving behavior segmentation and explanation.",
+            "datasets": "Driving datasets with annotated behavior and context; possibly IR and RGB multispectral streams.",
+            "baselines": "State-of-the-art driving behavior segmentation and explanation models.",
+            "metrics": "Segmentation accuracy, explanation quality, robustness to environmental noise.",
+            "compute": "Moderate GPU for training local-global networks; inference time evaluation (unverified).",
+            "risk": "Transferring underwater imaging methods to driving perception may face domain adaptation challenges.",
+            "novelty_check": "Applying integrated local-global reasoning inspired by IR wake detection to driving is novel.",
+            "priority_rationale": "Potential step towards faithful, explainable scene understanding in driving scenarios.",
+            "evidence_ids": [
+              "2612.10532v1"
+            ]
+          },
+          {
+            "question": "Can anticipatory Physical AI principles be implemented for proactive, explainable driver-state monitoring integrating multimodal environmental and network data?",
+            "hypothesis": "Physically grounded anticipatory AI models will improve driver-state assistance accuracy and explanation over reactive-only systems.",
+            "method": "Develop closed-loop driver-state estimation system integrating environment-grounded physical cues and network data with anticipatory reasoning.",
+            "datasets": "Multimodal driving and connected vehicle environment datasets with driver-state annotations.",
+            "baselines": "Reactive driver-state monitoring systems ignoring physical anticipatory information.",
+            "metrics": "Prediction accuracy, explanation transparency, response latency.",
+            "compute": "Computational resources for real-time sensor fusion and anticipatory modeling (unverified).",
+            "risk": "Complex integration may reduce system responsiveness or increase false predictions.",
+            "novelty_check": "Physical AI applied to explainable driver-state monitoring is a new direction.",
+            "priority_rationale": "Enhances human-centered assistant reliability and trustworthiness for driving.",
+            "evidence_ids": [
+              "2612.15067v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0175752,
+        "status": "completed",
+        "estimated_cost_usd": 0.003864,
+        "prompt_tokens": 3004,
+        "completion_tokens": 1664
+      }
     }
   },
   "zotero": {
@@ -9944,9 +10113,29 @@
         "2612.16723": {
           "status": "created",
           "item_key": "RQ8BVVVX"
+        },
+        "2612.09763": {
+          "status": "created",
+          "item_key": "BPCAXCQ2"
+        },
+        "2612.10532": {
+          "status": "created",
+          "item_key": "CG3FH2XR"
+        },
+        "2612.10795": {
+          "status": "created",
+          "item_key": "W4RGDBIK"
+        },
+        "2612.15067": {
+          "status": "created",
+          "item_key": "C9THRWSU"
+        },
+        "2612.16809": {
+          "status": "created",
+          "item_key": "QT4CMAEG"
         }
       },
-      "not_before": 1796972116.8597133
+      "not_before": 1797058393.9126194
     }
   }
 }

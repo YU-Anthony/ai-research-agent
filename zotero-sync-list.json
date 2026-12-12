@@ -1166,10 +1166,31 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.09763",
+        "title": "Robust Heterogeneous Multi-Kernel Maximum Correntropy Unscented Kalman Filter for Nonlinear Control Systems under Non-Gaussian Noises",
+        "url": "https://arxiv.org/abs/2612.09763",
+        "zotero_item_key": "BPCAXCQ2",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.10094",
         "title": "Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing",
         "url": "https://arxiv.org/abs/2612.10094",
         "zotero_item_key": "8UVZFJ9P",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.10532",
+        "title": "Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology",
+        "url": "https://arxiv.org/abs/2612.10532",
+        "zotero_item_key": "CG3FH2XR",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.10795",
+        "title": "Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries",
+        "url": "https://arxiv.org/abs/2612.10795",
+        "zotero_item_key": "W4RGDBIK",
         "status": "created"
       },
       {
@@ -1285,6 +1306,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.15067",
+        "title": "The Road to Physical AI in Wireless Networks",
+        "url": "https://arxiv.org/abs/2612.15067",
+        "zotero_item_key": "C9THRWSU",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.15210",
         "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
         "url": "https://arxiv.org/abs/2612.15210",
@@ -1303,6 +1331,13 @@
         "title": "SOPAN: Turning Scene Understanding into Aerial Object Navigation",
         "url": "https://arxiv.org/abs/2612.16723",
         "zotero_item_key": "RQ8BVVVX",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.16809",
+        "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+        "url": "https://arxiv.org/abs/2612.16809",
+        "zotero_item_key": "QT4CMAEG",
         "status": "created"
       }
     ]
