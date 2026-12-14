@@ -764,6 +764,14 @@
     "2612.15067": {
       "reported_at": "2026-12-12T06:52:36.883321+00:00",
       "version": "2612.15067v1"
+    },
+    "2612.17715": {
+      "reported_at": "2026-12-14T04:45:33.150066+00:00",
+      "version": "2612.17715v1"
+    },
+    "2612.18029": {
+      "reported_at": "2026-12-14T04:45:33.150066+00:00",
+      "version": "2612.18029v1"
     }
   },
   "requests": {
@@ -983,6 +991,13 @@
       "estimated_cost_usd": 0.003864,
       "prompt_tokens": 3004,
       "completion_tokens": 1664
+    },
+    "actions-49214430310": {
+      "ceiling_usd": 0.015274,
+      "status": "completed",
+      "estimated_cost_usd": 0.0022072000000000003,
+      "prompt_tokens": 1746,
+      "completion_tokens": 943
     }
   },
   "papers": {
@@ -4823,6 +4838,44 @@
       "url": "https://arxiv.org/abs/2612.16456v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-11T06:54:23.974217+00:00"
+    },
+    "2612.18029": {
+      "id": "2612.18029v1",
+      "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+      "abstract": "Few-shot learning (FSL) offers a way to recognize new categories and adapt to new imaging conditions with only a few labeled examples. However, its development for synthetic aperture radar (SAR) image classification has been significantly limited by the absence of unified, publicly available, and large-scale datasets and benchmarks. According to the previous studies, existing datasets were developed for different target types and tasks, with inconsistent category definitions and evaluation protocols. To fill this gap, we introduce OmniSAR, a dataset comprising 287,190 images from 13 SAR sources, covering 103 fine-grained categories of aircraft, ships, vehicles, and ground objects. These categories are organized into a three-level taxonomy. We assess the value of OmniSAR by evaluating 22 representative methods based on convolutional neural networks (CNNs), pretrained vision transformers (ViTs), and vision-language models under six experimental settings. These settings cover novel-category recognition and transfer across semantic groups, sensors, and radar bands. The experiments indicate that SAR-trained CNNs provide strong baselines, while learned feature separation varies markedly across band settings. Pretrained ViTs are sensitive to support-set size. Class-name text offers no consistent accuracy gains in the evaluated CLIP adaptation methods. We hope that the diversity of OmniSAR and its benchmarks will support further research on few-shot SAR image classification. Code will be released at https://github.com/Kingel123/OmniSAR.",
+      "authors": [
+        "Jiyao Qin",
+        "Qiwei Ma",
+        "Junjie Zhu",
+        "Xichuan Zhang",
+        "Ke Yang",
+        "Puhong Duan",
+        "Xudong Kang"
+      ],
+      "published": "2026-12-11T06:18:04Z",
+      "updated": "2026-12-11T06:18:04Z",
+      "url": "https://arxiv.org/abs/2612.18029v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-14T04:45:34.234105+00:00"
+    },
+    "2612.17715": {
+      "id": "2612.17715v1",
+      "title": "AnnoAnything3D: Automatically Annotate Anything, Anywhere in 3D",
+      "abstract": "3D object detectors depend on human-annotated 3D boxes, which are costly to extend to new categories and domains. A natural alternative is to generate these annotations with 2D foundation models, which recognize objects beyond fixed vocabularies. However, their predictions are not reliable labels. Semantic errors, such as background false positives and fine-grained confusions, pass into the 3D boxes and into any model trained on them. Lifting into 3D adds geometric noise: background points fall inside object masks, and per-frame boxes jitter over time. Moreover, the sparse points of a partially visible object do not determine its orientation. We present AnnoAnything3D, a framework that addresses each failure at its source. A selective vision-language model (VLM) verifier retains, relabels, or rejects the low-confidence candidates before they are lifted to 3D and keeps the high-confidence ones. Geometry-aware 3D recovery removes background points by density clustering and adds static points from neighboring frames, and trajectory refinement fuses and smooths the boxes of each object over time. Because appearance reveals heading even when the points cover only one surface, a visually predicted yaw serves as a prior for fitting the box orientation to the denoised points. With the same frozen models and settings, we evaluate AnnoAnything3D on Waymo, nuScenes, ScanNet20, and a synthetic UAV dataset collected in CARLA-Air, which cover driving, indoor, and aerial scenes. Without any 3D annotation, it reaches 51.0 mAP@0.25 on ScanNet, 14.7 points higher than the zero-shot Zoo3D. With each method at its best score threshold, it roughly doubles the vehicle 3D AP of the strongest baseline on Waymo and the UAV dataset (32.0 vs. 15.0 and 59.2 vs. 30.6) and exceeds AutoExpert by 3.7 3D mAP on nuScenes. Code and models will be released.",
+      "authors": [
+        "Lei Wan",
+        "Yijie Zhang",
+        "Zeyun Zhong",
+        "Cris Cyrus",
+        "Jürgen Beyerer",
+        "Hannan Ejaz Keen",
+        "Alexey Vinel"
+      ],
+      "published": "2026-12-10T21:57:23Z",
+      "updated": "2026-12-10T21:57:23Z",
+      "url": "https://arxiv.org/abs/2612.17715v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-14T04:45:34.234158+00:00"
     }
   },
   "history": {
@@ -9397,6 +9450,91 @@
       "papers": [],
       "synthesis": {},
       "usage": {}
+    },
+    "actions-49214430310": {
+      "created_at": "2026-12-14T04:45:33.150066+00:00",
+      "papers": [
+        {
+          "id": "2612.17715v1",
+          "contribution": "AnnoAnything3D framework improves automatic 3D annotation from 2D foundation models by verifying predictions, removing background noise, refining trajectories, and predicting orientation, boosting 3D detection across driving and indoor datasets without any 3D annotation.",
+          "limitation": "Potential dependency on the quality and domain coverage of frozen vision-language models; geometric noise and sparse data might still impact accuracy; performance in highly cluttered or adverse conditions is unverified.",
+          "gap": "Does not explicitly address explainable driving reasoning or multimodal fusion beyond 2D-to-3D label lifting; lacks discussion on human-centered driver-state modeling or interactive assistant systems."
+        },
+        {
+          "id": "2612.18029v1",
+          "contribution": "OmniSAR introduces a large unified SAR dataset with 287k images and 103 fine-grained classes, enabling consistent few-shot learning evaluation across sensors and radar bands and benchmarking CNNs, ViTs, and vision-language models for SAR image classification.",
+          "limitation": "Evaluations highlight sensitivity to support set size and inconsistent gains from text-class names; transferability across different SAR bands varies considerably; less focus on real-time multimodal fusion or driving behavior interpretation.",
+          "gap": "No explicit connection to autonomous driving scenarios or driving-behavior understanding; limited exploration of explainable reasoning or human factors in SAR-based driving systems."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Leveraging foundation models for automatic annotation enhances 3D detection performance without human 3D labels, especially through verification and noise reduction steps.",
+            "uncertainty": "Effectiveness depends on quality and domain relevance of underlying 2D vision-language models; geometric noise remains challenging.",
+            "evidence_ids": [
+              "2612.17715v1"
+            ]
+          },
+          {
+            "finding": "Few-shot learning on diverse, large-scale SAR datasets enables recognition across novel categories, sensors, and radar bands with varying transferability.",
+            "uncertainty": "Performance varies with sensor type and support set size; pretrained vision transformers sensitive to data scarcity in SAR domain.",
+            "evidence_ids": [
+              "2612.18029v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "Both papers address boosting recognition with minimal supervision—AnnoAnything3D for 3D object detection via automatic label refinement, OmniSAR for SAR image classification via few-shot benchmarks.",
+            "limitation": "Neither explicitly integrates multimodal driving behavior or interpretability of driving reasoning; approaches focus more on dataset/method capability than on driving explainability or human assistance.",
+            "evidence_ids": [
+              "2612.17715v1",
+              "2612.18029v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can automatic 3D annotation methods be integrated with few-shot learning on SAR data to improve multimodal autonomous driving perception?",
+            "hypothesis": "Combining AnnoAnything3D 3D label refinement with OmniSAR's few-shot SAR classification will enhance recognition robustness across sensors and scenes.",
+            "method": "Fuse 3D bounding box verification with SAR few-shot classifiers; evaluate on driving datasets with SAR and lidar.",
+            "datasets": "OmniSAR, Waymo, nuScenes (with SAR extensions if available).",
+            "baselines": "Standalone AnnoAnything3D; OmniSAR few-shot models.",
+            "metrics": "3D mAP, few-shot classification accuracy.",
+            "compute": "GPU-enabled deep learning training (~1-2 weeks, standard seeds).",
+            "risk": "Mismatch between SAR and 3D lidar data quality; multimodal integration complexity.",
+            "novelty_check": "Novel integration of automatic 3D annotation with few-shot SAR classification across modalities.",
+            "priority_rationale": "High significance for multimodal perception; feasible with existing datasets and codebases.",
+            "evidence_ids": [
+              "2612.17715v1",
+              "2612.18029v1"
+            ]
+          },
+          {
+            "question": "How effective is applying vision-language model verification to improve explainability and reliability of automatic 3D labels in driving scenes?",
+            "hypothesis": "Selective VLM-based verification reduces semantic errors and provides interpretable label confidence, increasing trustworthiness of autonomous driving decisions.",
+            "method": "Analyze VLM verification outputs alongside geometric refinement; embed interpretability modules for explanation extraction.",
+            "datasets": "Waymo, nuScenes, CARLA-Air.",
+            "baselines": "Automatic annotation without verification; heuristic filtering methods.",
+            "metrics": "3D AP, error rates, explanation quality (user study or proxy metrics).",
+            "compute": "Moderate GPU and CPU time; includes interactive evaluation.",
+            "risk": "User evaluation resource needs; reliance on frozen VLM capability.",
+            "novelty_check": "First to link VLM verification to interpretable 3D annotation in driving context.",
+            "priority_rationale": "Medium novelty; critical for safe, explainable driver-assistant systems.",
+            "evidence_ids": [
+              "2612.17715v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.015274,
+        "status": "completed",
+        "estimated_cost_usd": 0.0022072000000000003,
+        "prompt_tokens": 1746,
+        "completion_tokens": 943
+      }
     }
   },
   "zotero": {
@@ -10139,9 +10277,17 @@
         "2612.16809": {
           "status": "created",
           "item_key": "QT4CMAEG"
+        },
+        "2612.17715": {
+          "status": "created",
+          "item_key": "4PEG8W4M"
+        },
+        "2612.18029": {
+          "status": "created",
+          "item_key": "EXPBB9ZK"
         }
       },
-      "not_before": 1797058393.9126194
+      "not_before": 1797223558.543457
     }
   }
 }

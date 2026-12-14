@@ -1339,6 +1339,20 @@
         "url": "https://arxiv.org/abs/2612.16809",
         "zotero_item_key": "QT4CMAEG",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.17715",
+        "title": "AnnoAnything3D: Automatically Annotate Anything, Anywhere in 3D",
+        "url": "https://arxiv.org/abs/2612.17715",
+        "zotero_item_key": "4PEG8W4M",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.18029",
+        "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+        "url": "https://arxiv.org/abs/2612.18029",
+        "zotero_item_key": "EXPBB9ZK",
+        "status": "created"
       }
     ]
   }
