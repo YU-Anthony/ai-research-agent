@@ -1355,6 +1355,27 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.19363",
+        "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+        "url": "https://arxiv.org/abs/2612.19363",
+        "zotero_item_key": "G9H4DRG8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.19520",
+        "title": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
+        "url": "https://arxiv.org/abs/2612.19520",
+        "zotero_item_key": "2MNCBEF9",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.20349",
+        "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+        "url": "https://arxiv.org/abs/2612.20349",
+        "zotero_item_key": "PR5K4S92",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.21380",
         "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
         "url": "https://arxiv.org/abs/2612.21380",
@@ -1366,6 +1387,13 @@
         "title": "LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.21471",
         "zotero_item_key": "T6JSHRU8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.21626",
+        "title": "RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction",
+        "url": "https://arxiv.org/abs/2612.21626",
+        "zotero_item_key": "6RQMWDQ6",
         "status": "created"
       },
       {
@@ -1394,6 +1422,13 @@
         "title": "Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.23374",
         "zotero_item_key": "DHRPM35W",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.23458",
+        "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
+        "url": "https://arxiv.org/abs/2612.23458",
+        "zotero_item_key": "36HGF8KH",
         "status": "created"
       },
       {

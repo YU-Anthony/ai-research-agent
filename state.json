@@ -800,6 +800,26 @@
     "2612.22840": {
       "reported_at": "2026-12-16T06:52:44.590444+00:00",
       "version": "2612.22840v1"
+    },
+    "2612.21626": {
+      "reported_at": "2026-12-16T21:59:35.766308+00:00",
+      "version": "2612.21626v1"
+    },
+    "2612.20349": {
+      "reported_at": "2026-12-16T21:59:35.766308+00:00",
+      "version": "2612.20349v1"
+    },
+    "2612.19520": {
+      "reported_at": "2026-12-16T21:59:35.766308+00:00",
+      "version": "2612.19520v1"
+    },
+    "2612.19363": {
+      "reported_at": "2026-12-16T21:59:35.766308+00:00",
+      "version": "2612.19363v1"
+    },
+    "2612.23458": {
+      "reported_at": "2026-12-16T21:59:35.766308+00:00",
+      "version": "2612.23458v1"
     }
   },
   "requests": {
@@ -1033,6 +1053,13 @@
       "estimated_cost_usd": 0.006655200000000001,
       "prompt_tokens": 8806,
       "completion_tokens": 1958
+    },
+    "actions-49915238146": {
+      "ceiling_usd": 0.021772,
+      "status": "completed",
+      "estimated_cost_usd": 0.004600399999999999,
+      "prompt_tokens": 5505,
+      "completion_tokens": 1499
     }
   },
   "papers": {
@@ -4947,7 +4974,7 @@
       "updated": "2026-12-15T06:55:06Z",
       "url": "https://arxiv.org/abs/2612.23870v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.527921+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.644921+00:00"
     },
     "2612.23458": {
       "id": "2612.23458v1",
@@ -4963,7 +4990,7 @@
       "updated": "2026-12-14T23:42:54Z",
       "url": "https://arxiv.org/abs/2612.23458v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.527959+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.644951+00:00"
     },
     "2612.23374": {
       "id": "2612.23374v1",
@@ -5050,7 +5077,7 @@
       "updated": "2026-12-14T07:03:47Z",
       "url": "https://arxiv.org/abs/2612.21626v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528137+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645086+00:00"
     },
     "2612.21471": {
       "id": "2612.21471v1",
@@ -5107,7 +5134,7 @@
       "updated": "2026-12-14T01:21:13Z",
       "url": "https://arxiv.org/abs/2612.21293v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528243+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645167+00:00"
     },
     "2612.20349": {
       "id": "2612.20349v1",
@@ -5134,7 +5161,7 @@
       "updated": "2026-12-13T01:51:05Z",
       "url": "https://arxiv.org/abs/2612.20349v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528287+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645201+00:00"
     },
     "2612.20021": {
       "id": "2612.20021v1",
@@ -5147,7 +5174,7 @@
       "updated": "2026-12-12T15:04:00Z",
       "url": "https://arxiv.org/abs/2612.20021v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528310+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645219+00:00"
     },
     "2612.20007": {
       "id": "2612.20007v1",
@@ -5162,7 +5189,7 @@
       "updated": "2026-12-12T14:38:27Z",
       "url": "https://arxiv.org/abs/2612.20007v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528338+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645241+00:00"
     },
     "2612.19839": {
       "id": "2612.19839v1",
@@ -5175,7 +5202,7 @@
       "updated": "2026-12-12T10:30:38Z",
       "url": "https://arxiv.org/abs/2612.19839v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528376+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645261+00:00"
     },
     "2612.19520": {
       "id": "2612.19520v1",
@@ -5191,7 +5218,7 @@
       "updated": "2026-12-12T00:48:31Z",
       "url": "https://arxiv.org/abs/2612.19520v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528409+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645284+00:00"
     },
     "2612.19363": {
       "id": "2612.19363v1",
@@ -5207,7 +5234,7 @@
       "updated": "2026-12-11T20:36:09Z",
       "url": "https://arxiv.org/abs/2612.19363v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T06:52:45.528444+00:00"
+      "retrieved_at": "2026-12-16T21:59:36.645314+00:00"
     }
   },
   "history": {
@@ -10023,6 +10050,151 @@
         "prompt_tokens": 8806,
         "completion_tokens": 1958
       }
+    },
+    "actions-49915238146": {
+      "created_at": "2026-12-16T21:59:35.766308+00:00",
+      "papers": [
+        {
+          "id": "2612.21626v1",
+          "contribution": "Proposes RCGOcc, a Gaussian-based radar-camera framework with scale-adaptive Gaussian splitting and multi-scale splatting for improved 3D semantic occupancy prediction aiding autonomous driving.",
+          "limitation": "Temporal fusion depends on predicted velocities; may be sensitive to errors in velocity estimation and radar-camera calibration.",
+          "gap": "Explicit model for interpretability or explainability in driving behavior understanding is not discussed."
+        },
+        {
+          "id": "2612.20349v1",
+          "contribution": "Introduces UniDriveDreamer2, a geometry-guided dual-stream diffusion framework generating consistent multi-view RGB videos and LiDAR sequences, enhancing downstream autonomous driving perception performance.",
+          "limitation": "Maintaining cross-modal geometric agreement is complex; effectiveness on diverse scenarios and real-world robustness awaits further validation.",
+          "gap": "No explicit focus on explainable driving reasoning or human-centered driver state modeling."
+        },
+        {
+          "id": "2612.19520v1",
+          "contribution": "Presents ChassisHarness, a physics-aware control-theoretic framework coordinating autonomous driving with intelligent chassis systems to ensure safety and stability despite visual hallucinations or sensor delays.",
+          "limitation": "Framework relies on accurate capability estimation; responsiveness under extreme or unseen conditions remains to be verified extensively.",
+          "gap": "Does not address multimodal perception fusion or semantic reasoning; focuses on physical control coordination."
+        },
+        {
+          "id": "2612.19363v1",
+          "contribution": "Applies Weight-Space Programming (WSP) with LLM agents to directly edit neural network weights for autonomous driving, showing improvements in both open-loop and closed-loop driving scenarios, including real car tests.",
+          "limitation": "Improvements in open-loop planning do not always transfer to closed-loop driving; generalization to dissimilar traffic conditions is limited.",
+          "gap": "Lacks integration with multimodal sensor fusion and interpretability of driving behavior reasoning."
+        },
+        {
+          "id": "2612.23458v1",
+          "contribution": "Proposes SPARTAN, leveraging LLMs for shared planning and reasoning among UAV teams under limited communication, enabling coordination via task-level messages and reasoning during outages.",
+          "limitation": "Focused on multi-agent UAV coordination rather than ground autonomous driving; real-world deployment challenges like sensor noise not discussed.",
+          "gap": "Does not address multimodal sensor fusion for driving behavior or explainable driving reasoning in single-vehicle contexts."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Emerging use of Gaussian splatting representations facilitates geometric and semantic scene understanding in autonomous driving perception.",
+            "uncertainty": "Advantages on large-scale real-world multimodal driving datasets and interpretability need further validation.",
+            "evidence_ids": [
+              "2612.21626v1",
+              "2612.20349v1"
+            ]
+          },
+          {
+            "finding": "Integration of large language models (LLMs) enables reasoning about incomplete information or neural network weight-space programming for model tuning in autonomous driving contexts.",
+            "uncertainty": "Robustness under real driving variability and transferability of edits remain limited.",
+            "evidence_ids": [
+              "2612.23458v1",
+              "2612.19363v1"
+            ]
+          },
+          {
+            "finding": "Physics-aware control frameworks ensure stable and safe coordination of driving and chassis subsystems, addressing reliability under sensor failures or inference delays.",
+            "uncertainty": "Applicability beyond simulated or ideal conditions requires more exploration.",
+            "evidence_ids": [
+              "2612.19520v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "RCGOcc and UniDriveDreamer2 both leverage Gaussian-based representations for multimodal perception but focus on occupancy prediction vs. generative data synthesis respectively.",
+            "limitation": "Neither explicitly incorporates explainability or human-centered driver state modeling.",
+            "evidence_ids": [
+              "2612.21626v1",
+              "2612.20349v1"
+            ]
+          },
+          {
+            "comparison": "SPARTAN uses LLM reasoning to handle missing information for multi-agent autonomy, whereas Weight-Space Programming uses LLMs to directly edit model weights for improved driving models.",
+            "limitation": "SPARTAN targets UAV teams under limited communication, WSP addresses single-vehicle neural model tuning; neither provides comprehensive driving behavior interpretation.",
+            "evidence_ids": [
+              "2612.23458v1",
+              "2612.19363v1"
+            ]
+          },
+          {
+            "comparison": "ChassisHarness focuses on physical safety envelopes and control coordination, contrasting with Gaussian and LLM methods that focus on perception or cognition.",
+            "limitation": "ChassisHarness does not integrate multimodal data inputs or semantic reasoning.",
+            "evidence_ids": [
+              "2612.19520v1",
+              "2612.21626v1",
+              "2612.23458v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can Gaussian-based radar-camera occupancy representation be combined with diffusion-driven RGB-LiDAR generation for multimodal driving scene synthesis?",
+            "hypothesis": "Fusing RCGOcc spatially adaptive Gaussians with UniDriveDreamer's dual diffusion improves realism and geometric consistency.",
+            "method": "Integrate scale-adaptive Gaussian splatting with dual-stream diffusion, jointly training on radar, LiDAR, and RGB data.",
+            "datasets": "OmniHD-Scenes, nuScenes, Waymo (unverified).",
+            "baselines": "RCGOcc, UniDriveDreamer2 separately.",
+            "metrics": "SC IoU, FID, FVD, mIoU, NDS, mAP.",
+            "compute": "High GPU memory and multi-GPU for large multimodal fusion; ~1 day training.",
+            "risk": "Increased model complexity risks unstable training and inference timing.",
+            "novelty_check": "Combines state-of-the-art occupancy and generative models; prior work separate.",
+            "priority_rationale": "Boosts multimodal perception and synthetic data quality, supporting behavior understanding.",
+            "evidence_ids": [
+              "2612.21626v1",
+              "2612.20349v1"
+            ]
+          },
+          {
+            "question": "Does LLM-guided weight-space programming improve neural policy robustness and interpretability in closed-loop autonomous driving?",
+            "hypothesis": "LLM-informed weight edits yield measurable closed-loop gains and human-interpretable policy modifications compared to retraining.",
+            "method": "Apply WSP to modify weights of end-to-end driving networks; analyze closed-loop performance and explanation artifacts.",
+            "datasets": "nuScenes, HUGSIM simulator (unverified).",
+            "baselines": "Original networks, retrained versions.",
+            "metrics": "Success rates, error reduction, interpretability score (qualitative).",
+            "compute": "Moderate GPU for inference and editing; multiple seeds for reproducibility.",
+            "risk": "Edits may not transfer across traffic conditions, risking unreliable driving.",
+            "novelty_check": "Extends WSP to closed-loop real car scenarios with interpretability focus.",
+            "priority_rationale": "Addresses human-centered reasoning and model adaptability gaps.",
+            "evidence_ids": [
+              "2612.19363v1"
+            ]
+          },
+          {
+            "question": "Can physics-aware control frameworks integrate semantic driving behavior predictions to improve safe autonomous driving in dynamic scenes?",
+            "hypothesis": "Incorporating semantic predictions into ChassisHarness control kernels enhances decision safety and comfort under uncertainties.",
+            "method": "Fuse semantic occupancy or behavior prediction inputs with control barrier functions and fallback strategies.",
+            "datasets": "CarSim co-simulation, real-world driving datasets (unverified).",
+            "baselines": "ChassisHarness alone, reactive safety filters.",
+            "metrics": "Collision rate, lane-keeping, passenger comfort metrics.",
+            "compute": "Real-time capable, moderate CPU/GPU; latency-aware.",
+            "risk": "Additional processing delays may reduce responsiveness.",
+            "novelty_check": "Combines control theory with semantic reasoning for driving safety.",
+            "priority_rationale": "Bridges perception and control for robust, explainable driving assistance.",
+            "evidence_ids": [
+              "2612.19520v1",
+              "2612.21626v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.021772,
+        "status": "completed",
+        "estimated_cost_usd": 0.004600399999999999,
+        "prompt_tokens": 5505,
+        "completion_tokens": 1499
+      }
     }
   },
   "zotero": {
@@ -10801,9 +10973,29 @@
         "2612.24279": {
           "status": "created",
           "item_key": "U6KAXIKZ"
+        },
+        "2612.19363": {
+          "status": "created",
+          "item_key": "G9H4DRG8"
+        },
+        "2612.19520": {
+          "status": "created",
+          "item_key": "2MNCBEF9"
+        },
+        "2612.20349": {
+          "status": "created",
+          "item_key": "PR5K4S92"
+        },
+        "2612.21626": {
+          "status": "created",
+          "item_key": "6RQMWDQ6"
+        },
+        "2612.23458": {
+          "status": "created",
+          "item_key": "36HGF8KH"
         }
       },
-      "not_before": 1797404032.6027133
+      "not_before": 1797458420.759665
     }
   }
 }
