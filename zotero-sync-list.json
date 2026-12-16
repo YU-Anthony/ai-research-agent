@@ -1353,6 +1353,55 @@
         "url": "https://arxiv.org/abs/2612.18029",
         "zotero_item_key": "EXPBB9ZK",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.21380",
+        "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.21380",
+        "zotero_item_key": "9PHUGMEM",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.21471",
+        "title": "LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.21471",
+        "zotero_item_key": "T6JSHRU8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.22230",
+        "title": "FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action",
+        "url": "https://arxiv.org/abs/2612.22230",
+        "zotero_item_key": "M54RFR6B",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.22690",
+        "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+        "url": "https://arxiv.org/abs/2612.22690",
+        "zotero_item_key": "FEE69CZI",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.22840",
+        "title": "Reins: Agentic Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.22840",
+        "zotero_item_key": "A57D9CU9",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.23374",
+        "title": "Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.23374",
+        "zotero_item_key": "DHRPM35W",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.24279",
+        "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+        "url": "https://arxiv.org/abs/2612.24279",
+        "zotero_item_key": "U6KAXIKZ",
+        "status": "created"
       }
     ]
   }

@@ -772,6 +772,34 @@
     "2612.18029": {
       "reported_at": "2026-12-14T04:45:33.150066+00:00",
       "version": "2612.18029v1"
+    },
+    "2612.24279": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.24279v1"
+    },
+    "2612.23374": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.23374v1"
+    },
+    "2612.22690": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.22690v1"
+    },
+    "2612.22230": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.22230v1"
+    },
+    "2612.21471": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.21471v1"
+    },
+    "2612.21380": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.21380v1"
+    },
+    "2612.22840": {
+      "reported_at": "2026-12-16T06:52:44.590444+00:00",
+      "version": "2612.22840v1"
     }
   },
   "requests": {
@@ -998,6 +1026,13 @@
       "estimated_cost_usd": 0.0022072000000000003,
       "prompt_tokens": 1746,
       "completion_tokens": 943
+    },
+    "actions-49738579016": {
+      "ceiling_usd": 0.0272556,
+      "status": "completed",
+      "estimated_cost_usd": 0.006655200000000001,
+      "prompt_tokens": 8806,
+      "completion_tokens": 1958
     }
   },
   "papers": {
@@ -4876,6 +4911,303 @@
       "url": "https://arxiv.org/abs/2612.17715v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-14T04:45:34.234158+00:00"
+    },
+    "2612.24279": {
+      "id": "2612.24279v1",
+      "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+      "abstract": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well but writes slower, less human-like plans than the VLAs, so we average VLA samples within a mode and let the agent choose across modes: we pool 64 samples from each of five diverse VLA models, and where the mean is far from every sample, the agent investigates the scene via tool calls to pick one maneuver. This lifts test planning from 0.7845 (greedy) to 0.8292; with expanded VQA training (0.8373), our entry ranks 1st at 0.8312.",
+      "authors": [
+        "Weicheng Zheng",
+        "Qiao Sun",
+        "Bin Zhang",
+        "Baoyun Wang",
+        "Wenbo Wang",
+        "Fei Su",
+        "Yin Zhou",
+        "Hang Zhao"
+      ],
+      "published": "2026-12-15T11:34:58Z",
+      "updated": "2026-12-15T11:34:58Z",
+      "url": "https://arxiv.org/abs/2612.24279v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.527856+00:00"
+    },
+    "2612.23870": {
+      "id": "2612.23870v1",
+      "title": "LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction",
+      "abstract": "Aerial surveys acquired by unmanned aerial vehicles (UAVs) can contain thousands of overlapping photographs. Reconstructing a large scene from these images with 3D Gaussian splatting enables interactive inspection from new viewpoints, but training can exceed the memory of a single graphics processing unit (GPU). Keeping appearance parameters and optimizer states in host memory alleviates this constraint at the cost of frequent data transfers and repeated copying. We propose LargeGS, a view-adaptive training pipeline that uses the Gaussians selected for each camera to organize appearance transfers and size temporary rendering buffers. Within this pipeline, a factored spherical harmonic gradient representation allows the host optimizer to update 48 color coefficients per Gaussian from six values per view. During density control, a lineage-based refinement algorithm tracks how Gaussians inherit appearance and rebuilds the higher-order appearance tables only once per refinement event. We evaluated LargeGS on two real UAV surveys from Mill19 and four synthetic configurations from MatrixCity. LargeGS trained 1.53 to 2.11 times as fast as a baseline using the same host offloading policy. Both systems produced similar image quality on held-out views. On Mill19 Building, training time fell from 59.7 to 28.3 minutes while mean peak GPU memory remained below 4.3 GiB. The number of Gaussians selected for individual cameras varied ninefold within this survey, even at a fixed resolution. This variation helps explain why the total population alone cannot predict the communication required for a view. On the larger synthetic aerial scene, LargeGS trained a model with 29.9 million Gaussians on a workstation where GPU-only training ran out of memory, at the cost of higher host memory use than the offloaded baseline.",
+      "authors": [
+        "Lin Chen",
+        "Yuhang Guo",
+        "Zhenyu Xia",
+        "Pengcheng Han",
+        "Shuhui Bu"
+      ],
+      "published": "2026-12-15T06:55:06Z",
+      "updated": "2026-12-15T06:55:06Z",
+      "url": "https://arxiv.org/abs/2612.23870v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.527921+00:00"
+    },
+    "2612.23458": {
+      "id": "2612.23458v1",
+      "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
+      "abstract": "Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. Such teams traditionally follow plans built within expert-defined constraints and rely on communication to stay coordinated. In remote or disaster-stricken areas, however, link outages are common, and because the mission cannot wait, each agent must act without knowledge of the current tasks and findings of its teammates. Large language models (LLMs) can reason about much of this missing information, yet physical actions (e.g., a UAV entering restricted airspace) are irreversible and must satisfy the constraints before execution. This paper examines collaborative autonomy under limited communication through three capabilities: (i) planning within the constraints, (ii) reasoning about missing information, and (iii) coordination across link outages. We propose SPARTAN (Shared Planning And Reasoning for Teams Across Networks), in which an LLM reasons about teammates' tasks and the environment to fill in the missing information, while a hierarchical task planner keeps every action within the constraints. Agents coordinate through task-level messages of only a few tens of bits, and LLM reasoning takes their place during link outages, making communication and reasoning interchangeable sources of knowledge for each agent. In a multi-UAV search-and-rescue case study, SPARTAN is 2.7$\\times$ faster than a task planner without links and sends 30.1$\\times$ less data than an LLM agent. Finally, we outline future research directions in adapting beyond expert knowledge and scaling collaborative autonomy across space and time.",
+      "authors": [
+        "Liangqi Yuan",
+        "Jonah McFadden",
+        "Stanislav Ponomarev",
+        "Christopher G. Brinton"
+      ],
+      "published": "2026-12-14T23:42:54Z",
+      "updated": "2026-12-14T23:42:54Z",
+      "url": "https://arxiv.org/abs/2612.23458v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.527959+00:00"
+    },
+    "2612.23374": {
+      "id": "2612.23374v1",
+      "title": "Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving",
+      "abstract": "Scenario mining retrieves events of interest from large collections of multimodal autonomous vehicle (AV) driving logs. Existing methods struggle to identify and evaluate the evidence required by open-ended natural-language queries with sufficient accuracy and efficiency. To address this limitation, we present Argonaut, an evidence-aware framework for natural-language scenario mining. In Argonaut, a large language model planner identifies the evidence required by each query and selects the appropriate retrieval pathway. For queries defined by structured evidence such as actor motion and map geometry, the symbolic matching pathway translates open-ended descriptions into logical combinations of predefined atomic functions and evaluates them deterministically. For queries requiring visual evidence such as object appearance or scene context, the visual reasoning pathway uses a vision-language model to localize events directly in camera footage and link the observed actors to their 3D tracks. In the CVPR 2026 Argoverse 2 Scenario Mining Challenge, Argonaut ranks first in log-level retrieval (80.75 Log Balanced Accuracy) and actor-level tracking (55.11 HOTA-Track), and second in timestamp-level localization (75.50 Timestamp Balanced Accuracy) and temporal actor tracking (37.04 HOTA-Temporal), substantially outperforming existing code-generation baselines across all four metrics. Ablation studies show that evidence-aware routing improves all four retrieval metrics over relying on either pathway alone, enabling Argonaut to retrieve diverse driving scenarios with high accuracy and low inference cost. These results establish Argonaut as a practical framework for building targeted collections of real-world driving events for AV development and evaluation. Our code will be available at https://michigan-traffic-lab.github.io/Argonaut/.",
+      "authors": [
+        "Zhijie Qiao",
+        "Xiangzhong Ye",
+        "Kunda Yang",
+        "Jiawei Wang",
+        "Henry X. Liu"
+      ],
+      "published": "2026-12-14T22:09:02Z",
+      "updated": "2026-12-14T22:09:02Z",
+      "url": "https://arxiv.org/abs/2612.23374v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.527994+00:00"
+    },
+    "2612.22840": {
+      "id": "2612.22840v1",
+      "title": "Reins: Agentic Autonomous Driving",
+      "abstract": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, and commits to a driving trajectory. In the CARLA simulator, Gemini 4 Neon sets a new camera-only state-of-the-art result on Bench2Drive ahead of GPT-6.2 Sol and Claude Opus 5.5, and sets a new state-of-the-art on Fail2Drive's long-tail scenarios, ahead of every method that drives from sensors, LiDAR included. With privileged perception, every agent drives nearly perfectly. Explaining how the controller executes trajectories matters more than improving perception. Our code is publicly available at https://valeoai.github.io/Reins/",
+      "authors": [
+        "Ellington Kirby",
+        "Elias Ramzi",
+        "Éloi Zablocki",
+        "Monika Wysoczanska",
+        "Amaia Cardiel",
+        "Andrei Bursuc",
+        "Alexandre Boulch"
+      ],
+      "published": "2026-12-14T18:15:58Z",
+      "updated": "2026-12-14T18:15:58Z",
+      "url": "https://arxiv.org/abs/2612.22840v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528026+00:00"
+    },
+    "2612.22690": {
+      "id": "2612.22690v1",
+      "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+      "abstract": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the WOMD-Reasoning dataset that describes each scene in natural language as questions and answers. We design four LLM agents, built on GPT 6 Luna, that specify the key elements of the CARLA simulation: an environment agent, an ego vehicle agent, a surrounding vehicle agent and an interaction agent. Each agent works through a fixed YAML template, and our design ensures that the agents perform their required actions on the YAML step by step. A rule-based step then converts the completed YAML into a simulator-ready specification, and a fifth agent writes a Scenic program from this specification by calling a library of verified driving behaviors. We show the application of our pipeline in running successful CARLA simulations for several real driving scenarios in the WOMD-Reasoning dataset. We evaluate our pipeline on 46 four-way junction cases that include complex ego maneuvers such as turning left, turning right and yielding to surrounding vehicles. In 25 of the 26 cases that required a vehicle to yield, the simulation showed the correct yielding behavior. We compare the performance of MARCS with baseline one-shot and few-shot pipelines using frontier LLM models. We find that our pipeline outperforms the baseline Scenic code generation which fails to simulate several simple scenarios. This demonstrates the utility of our multi-agent pipeline in generating verified and reliable 3D simulations of real autonomous driving scenarios.",
+      "authors": [
+        "Nitya Narahari",
+        "Prerana Somarapu",
+        "Ayush Pandey"
+      ],
+      "published": "2026-12-14T17:00:15Z",
+      "updated": "2026-12-14T17:00:15Z",
+      "url": "https://arxiv.org/abs/2612.22690v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528065+00:00"
+    },
+    "2612.22230": {
+      "id": "2612.22230v1",
+      "title": "FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action",
+      "abstract": "Neuro-symbolic systems have largely focused on deriving symbolic answers from a predefined knowledge base or neural network, leaving open how explicit knowledge can be adaptively acquired from unstructured experience, grounded in multimodal observations, and realized as continuous actions. We present FORGE, an adaptive multimodal neuro-symbolic learning paradigm that uses an expandable production-rule system as a persistent interface between multimodal perception and action generation. A four-stage auto-formalization workflow first converts natural-language experience into a proposition catalog and typed production rules to form a knowledge base, allowing new propositions to be introduced when the existing vocabulary is insufficient. At inference, a vision-language model performs next-token prediction to instantiate rule antecedents. A knowledge base then retrieves compatible rules and arbitrates them using learned utilities, producing symbolic decisions that condition every denoising step of a diffusion-transformer action generator. We instantiate FORGE for autonomous-driving trajectory planning. From the DriveLMM-o1 dataset, the workflow extracts 5,678 template-specific rules to construct a driving knowledge base, while a Qwen3.5-4B model is trained for multimodal proposition grounding. On the nuScenes open-loop planning benchmark, FORGE achieves average collision rates of 0.23% under the UniAD metric and 0.09% under the ST-P3 metric, demonstrating competitive planning performance while retaining an explicit, inspectable, and extensible trace from natural-language knowledge to continuous trajectories.",
+      "authors": [
+        "Zihao Deng",
+        "Peijun Ye",
+        "Renrui Zhang",
+        "Jinyi Huang",
+        "Yisheng Lv",
+        "Shanguang Chen"
+      ],
+      "published": "2026-12-14T13:24:41Z",
+      "updated": "2026-12-14T13:24:41Z",
+      "url": "https://arxiv.org/abs/2612.22230v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528100+00:00"
+    },
+    "2612.21626": {
+      "id": "2612.21626v1",
+      "title": "RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction",
+      "abstract": "Reliable 3D semantic occupancy prediction is essential for autonomous driving. Despite recent advances in camera-based methods, depth ambiguity and adverse imaging conditions remain challenging, motivating radar-camera fusion to exploit radar's direct range measurements and environmental robustness. However, existing radar-camera occupancy methods primarily focus on multimodal fusion, leaving spatial representations and temporal fusion insufficiently tailored to occupancy prediction. Consequently, representational capacity is allocated according to occupied volume rather than the geometric detail required by scene elements, while temporal fusion either fails to align moving objects or retains only part of the scene. We propose RCGOcc, a Gaussian-based radar-camera framework with Scale-aware Gaussian Splitting (SGS), Multi-Scale Splatting (MSS), and Group-wise Temporal Merging (GTM). SGS and MSS construct a scale-adaptive representation: SGS allocates different numbers of primitives according to object scale, while MSS iteratively applies SGS at progressively finer voxel resolutions and fuses the resulting features across voxel scales. GTM aligns past Gaussians using ego motion and predicted velocities, then merges redundant Gaussians within each scale group into a compact set. RCGOcc achieves state-of-the-art performance on OmniHD-Scenes, outperforming the previous best radar-camera method by +4.4 SC IoU and +4.0 mIoU, and further demonstrates its applicability to conventional radar on Occ3D-nuScenes.",
+      "authors": [
+        "Geunju Baek",
+        "Geonho Bang",
+        "Dongyoung Lee",
+        "Eunho Lee",
+        "Wonjun Jeong",
+        "Jun Won Choi"
+      ],
+      "published": "2026-12-14T07:03:47Z",
+      "updated": "2026-12-14T07:03:47Z",
+      "url": "https://arxiv.org/abs/2612.21626v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528137+00:00"
+    },
+    "2612.21471": {
+      "id": "2612.21471v1",
+      "title": "LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving",
+      "abstract": "Explicit Chain-of-Thought (CoT) reasoning can improve trajectory planning in autonomous driving, but generating reasoning text before the trajectory adds decoding overhead. Latent CoT avoids this text generation, yet uniform reconstruction of full traces does not distinguish their content by planning relevance. We propose LaVLA, a method for learning latent reasoning through supervision construction, decoder capacity control, and evidence-oriented reconstruction. By sampling reasoning traces and trajectories for the same scenes, we find that a higher proportion of evidence-action links, which connect visual evidence to ego actions or driving constraints, is associated with better planning. We construct supervision traces centered on these links. A capacity-based analysis and controlled experiments motivate a lightweight decoder, as larger decoders in this comparison reduce reconstruction loss yet worsen planning. Token-level analysis further shows that uniform reconstruction can emphasize tokens receiving little benefit from the correct latent input. We therefore weight reconstruction toward tokens that are difficult to predict with mismatched latents but recoverable with the correct scene's latents. Experiments on NAVSIM, PAI-AV, and AlpaSim evaluate autoregressive and planner-based trajectory outputs, achieving competitive results. LaVLA requires neither future-frame visual supervision during training nor explicit reasoning-text generation at inference.",
+      "authors": [
+        "Dongqian Guo",
+        "Yucheng Zhou",
+        "Xingtai Gui",
+        "Jikai Wang",
+        "Wencheng Han",
+        "Zhongying Qiu",
+        "Jianfei Yang",
+        "Jianbing Shen"
+      ],
+      "published": "2026-12-14T04:32:47Z",
+      "updated": "2026-12-14T04:32:47Z",
+      "url": "https://arxiv.org/abs/2612.21471v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528175+00:00"
+    },
+    "2612.21380": {
+      "id": "2612.21380v1",
+      "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+      "abstract": "Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two structurally distinct VLAs, SimLingo and OmniDrive, DriveDistill achieves 4.5x and 8.1x faster vision-language inference, respectively, while accelerating vision-only driving by up to 60.4x and 12.3x relative to full teacher inference. On Bench2Drive benchmark, the distilled vision-only SimLingo retains a driving score of 87.08 versus 87.75 for the teacher, achieving real-time inference at 17.48 ms/frame while allowing post-hoc language explanation. Similarly, on nuScenes, the distilled OmniDrive maintains competitive planning performance while improving language commentary quality. These results establish DriveDistill as a generalizable framework for efficient autonomous driving across diverse VLA architectures while retaining comparable driving and language capabilities.",
+      "authors": [
+        "Xiangyu Huang",
+        "Zhenlin Hua",
+        "Qiaoan Shen",
+        "Han Zhou",
+        "Shounak Sural",
+        "Ragunathan Rajkumar"
+      ],
+      "published": "2026-12-14T02:52:38Z",
+      "updated": "2026-12-14T02:52:38Z",
+      "url": "https://arxiv.org/abs/2612.21380v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528206+00:00"
+    },
+    "2612.21293": {
+      "id": "2612.21293v1",
+      "title": "Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes",
+      "abstract": "Visual Grounding (VG) aims to localize objects referred to by natural-language expressions. In specialized domains such as autonomous driving and medical imaging, VG provides an efficient way to connect domain-specific descriptions to image regions, supporting expert interpretation and decision-making. However, limited domain knowledge in vision-language models (VLMs) and human annotators usually lead to inaccurate descriptions and bounding boxes (i.e., label noise) in VG training data. To systematically investigate this problem, we characterize label noise according to the visual and linguistic nature of grounding supervision, establishing a VG label noise benchmark across six specialized domains. Our analysis reveals that grounding models can still identify relevant object regions under noisy supervision, but misleading visual and linguistic information often leads to incorrect final predictions. Motivated by this observation, we propose Robust Grounding DINO (RG-DINO), which exploits reliable visual and localization priors to mitigate linguistic and localization noise. Specifically, we extract visual priors from regions with strong responses to rectify corrupted linguistic representations and introduce causal verification to encourage effective use of these priors. Furthermore, we leverage the model's localization predictions to guide multiple-instance learning for refining noisy bounding boxes. Extensive experiments demonstrate the effectiveness and robustness of RG-DINO across six domains and under different noise levels. Moreover, on the naturally noisy RefCOCO/+/g datasets, RG-DINO improves grounding accuracy by up to 2.10% and surpasses the baseline trained with manually reviewed annotations on four out of five test splits. Code and data will be released at https://zhuhaoraneis.github.io/RGDINO/.",
+      "authors": [
+        "Haoran Zhu",
+        "Wen Yang",
+        "Chang Xu",
+        "Ruixiang Zhang",
+        "Chengfeng Liu",
+        "Fang Xu",
+        "Gui-Song Xia"
+      ],
+      "published": "2026-12-14T01:21:13Z",
+      "updated": "2026-12-14T01:21:13Z",
+      "url": "https://arxiv.org/abs/2612.21293v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528243+00:00"
+    },
+    "2612.20349": {
+      "id": "2612.20349v1",
+      "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
+      "abstract": "Recent advances in multimodal driving generation enable controllable synthesis of RGB videos and LiDAR sequences. However, maintaining cross-modal geometric agreement while preserving fine LiDAR structure remains challenging. In this paper, we propose UniDriveDreamer2, a geometry-guided dual-stream diffusion framework that jointly generates multi-view RGB videos and LiDAR sequences from a first-frame RGB-LiDAR reference, layout conditions, and ego motion. The framework comprises separate RGB and LiDAR diffusion transformers linked by bidirectional bridges. The RGB branch combines history conditioning with cross-view attention for temporal and surround-view consistency. The LiDAR branch couples metric BEV voxels with a ray-aware temporal VAE and surface-ray decoding to recover sub-voxel geometry and scan structure, while semantic and height-aware layouts provide precise object control. Calibrated projection, depth-guided feature selection, and shared geometric supervision align the two streams during denoising. Furthermore, we conduct extensive experiments on nuScenes and Waymo. Specifically, on nuScenes, UniDriveDreamer2 reduces FID, FVD, JSD, and MMD by 6.41%, 9.88%, 28.21%, and 33.33%, respectively, relative to UniDriveDreamer, while maintaining strong RGB-LiDAR consistency. Our jointly generated data further improve downstream mAP and NDS by 0.31 and 0.16 percentage points, respectively.",
+      "authors": [
+        "Ziang Cui",
+        " ZhangZichuan",
+        "Jiagang Zhu",
+        "Li Ang",
+        "Tingdong Yu",
+        "Guosheng Zhao",
+        "Chaojun Ni",
+        "Xiaofeng Wang",
+        "Jiming Mao",
+        "Guan Huang",
+        "Weilong Hu",
+        "Fei Xiansong",
+        "Xiaoqi Jiang",
+        " Xiaxue",
+        "Zheng Zhu"
+      ],
+      "published": "2026-12-13T01:51:05Z",
+      "updated": "2026-12-13T01:51:05Z",
+      "url": "https://arxiv.org/abs/2612.20349v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528287+00:00"
+    },
+    "2612.20021": {
+      "id": "2612.20021v1",
+      "title": "Camera-Assisted Multimodal ISAC for UAV Tracking: Gains, Costs, and Calibration Tradeoffs",
+      "abstract": "Camera measurements can complement radio-frequency (RF) sensing in integrated sensing and communication for unmanned aerial vehicle tracking. Their value depends on more than geometric accuracy: ignoring recurring misalignment can overstate the information in repeated images, while processing delay and reporting rules determine which estimates reach an application. This paper addresses calibration-aware camera/RF tracking with delayed measurements. We develop a fusion framework and analyze its local error-covariance properties. A shared-scene Isaac Sim--Sionna pipeline connects image detections and finite-waveform RF reception to delivered tracks, accounting for RF acquisition and processing costs. Matched comparisons separate the effects of detection screening, per-image uncertainty and calibration-induced correlations across images. Camera assistance improves observed track coverage with fewer RF acquisitions, while adding processing cost. A simpler per-image uncertainty model retains most observed protection against misalignment.",
+      "authors": [
+        "Xingqin Lin"
+      ],
+      "published": "2026-12-12T15:04:00Z",
+      "updated": "2026-12-12T15:04:00Z",
+      "url": "https://arxiv.org/abs/2612.20021v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528310+00:00"
+    },
+    "2612.20007": {
+      "id": "2612.20007v1",
+      "title": "ROS-EVS: Reliable Off-Trajectory Supervision for Extrapolative View Synthesis for Autonomous Driving",
+      "abstract": "Extrapolative view synthesis (EVS) is essential for closed-loop autonomous driving training and evaluation, yet reliable off-trajectory rendering remains challenging due to geometric inaccuracies and viewpoint-dependent visibility changes beyond the recorded trajectory. Existing methods attempt to improve extrapolative rendering with LiDAR constraints, depth priors, or pseudo-view supervision. However, the problem remains fundamentally unresolved: sparse and inconsistent source geometry fails to provide the reliable geometric support required under viewpoint displacement, while visibility changes further induce supervision errors and occlusion artifacts. To tackle these limitations, we propose Reliable Off-Trajectory Supervision for Extrapolative View Synthesis (ROS-EVS), a framework that addresses both unreliable source geometry and visibility-inconsistent supervision. It establishes reliable geometry through complementary Gaussian seeding and selective depth calibration, then generates off-trajectory supervision with boundary-preserving surfaces and target-view visibility reasoning, enabling robust extrapolative rendering beyond the recorded trajectory. Our method achieves state-of-the-art (SOTA) extrapolation performance on Waymo and CARLA across both quantitative and qualitative evaluations, consistently outperforming the evaluated publicly reproducible baselines and achieving the best overall extrapolation performance, demonstrating the effectiveness of ROS-EVS for robust off-trajectory view synthesis.",
+      "authors": [
+        "Miaoxin Shen",
+        "Yunong Mao",
+        "Lei He"
+      ],
+      "published": "2026-12-12T14:38:27Z",
+      "updated": "2026-12-12T14:38:27Z",
+      "url": "https://arxiv.org/abs/2612.20007v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528338+00:00"
+    },
+    "2612.19839": {
+      "id": "2612.19839v1",
+      "title": "What Should a Column Remember? An Anatomy of the ng-Route Relaxation",
+      "abstract": "Since its introduction by Baldacci et al. in 2011, the ng-route relaxation has become central to branch-price-and-cut algorithms for vehicle routing. Fifteen years of computational studies show that simple distance-based ng-sets often yield near-elementary linear programming bounds despite allowing cycles, yet their effectiveness remains poorly understood. Why do these sets work, when do they fail, how can we improve them, and what problems beyond vehicle routing can benefit from this relaxation? To answer these questions, we introduce a hereditary model for sequencing elements and develop a theory characterizing when cycles weaken the bound. Guided by this theory, we construct ng-sets using resource feasibility and minimum spanning trees, prove bound guarantees, and optimize fixed-size hub selection for laminar groups when all 2-cycles are feasible. Our analysis explains why distance-based ng-sets work well on standard routing instances and identifies problem structures where our designs yield substantially stronger bounds. Finally, beyond ng-set selection, counting visits instead of tracking subsets for interchangeable elements can recover the elementary bound while reducing memory states from exponential to linear in group size. This insight motivates counting-based relaxations for combinatorial problems with symmetry or clustering. Experiments on vehicle routing and machine scheduling validate our theory and designs.",
+      "authors": [
+        "Zhengzhong Ricky You"
+      ],
+      "published": "2026-12-12T10:30:38Z",
+      "updated": "2026-12-12T10:30:38Z",
+      "url": "https://arxiv.org/abs/2612.19839v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528376+00:00"
+    },
+    "2612.19520": {
+      "id": "2612.19520v1",
+      "title": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
+      "abstract": "Autonomous driving (AD) stacks and over-actuated intelligent chassis systems remain structurally decoupled: upstream planners typically generate kinematic paths under nominal road-adhesion assumptions, whereas downstream chassis actuators (active front steering (AFS), direct yaw-moment control (DYC), anti-lock braking systems (ABS), and active suspension) must jointly contend for a coupled tire friction circle. Although foundation-model driving agents promise predictive semantic reasoning, generic software harnesses based on schema checks and fixed timeouts cannot bound nonlinear tire dynamics under visual hallucinations or heavy-tailed inference delays. To bridge this gap, this paper proposes ChassisHarness, a physics-aware control-theoretic harness framework instantiating Agent = Model + Harness + Skills across decoupled timescales for AD-chassis coordination. Its deterministic safety kernel unifies four orthogonal pillars---capability estimation, control barrier filtering, dwell-time switching stability, and latency-aware fallback---while publishing real-time physical capability envelopes upward to ground semantic replanning. Closed-loop stability and safety are validated in CarSim co-simulation, including live open-weight LLM trials. Under inference stalls, visual hallucinations, and brake degradation, ChassisHarness eliminates vehicle spin-outs (0/60 versus 40.0%-70.0% without a harness), achieves collision-free, in-lane passage across all paired benchmarks where reactive safety filters drift off-lane, and remains non-intrusive on nominal dry asphalt.",
+      "authors": [
+        "Yuan Ji",
+        "Ruihai Ma",
+        "Junzhi Zhang",
+        "Chen Lv"
+      ],
+      "published": "2026-12-12T00:48:31Z",
+      "updated": "2026-12-12T00:48:31Z",
+      "url": "https://arxiv.org/abs/2612.19520v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528409+00:00"
+    },
+    "2612.19363": {
+      "id": "2612.19363v1",
+      "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+      "abstract": "When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space programming (WSP) offers an alternative. A large language model (LLM) agent reads the weights of the trained network, works out what individual parts of the network do, and then edits a few weights directly, without gradient descent. In this paper, we apply WSP to neural networks in the context of autonomous driving, in open and closed loop. We study UniAD, because it is one of the most widely used end-to-end planners, and Qwen-Drive, because vision-language driving is a promising new direction in the autonomous driving community. On the nuScenes benchmark, WSP lowers UniAD's open-loop planning error by 9%, but this improvement does not carry over to closed-loop driving in the HUGSIM simulator. When the agent instead edits UniAD directly in closed loop in HUGSIM, driving also improves on held-out scenarios, which show other streets but the same types of traffic. We then ask a harder question: do edits also transfer to traffic conditions that the agent has never seen? To this end, an agent tunes UniAD in only one of HUGSIM's four traffic types (easy, medium, hard and extreme), and we test the result in the other three. We find that gains transfer to a similar traffic type, but not to dissimilar ones. Lastly, we apply WSP to Qwen-Drive on a real 1:6 model car. In a replay of recorded drives, the edits make the car start from standstill in 92% of the frames instead of 17%, and stay behind the stop line at a red light in 81% instead of 79%. We also test the edited network in closed loop on the car itself.",
+      "authors": [
+        "Bhanuteja Vadlamudi",
+        "Aron Distelzweig",
+        "Faris Janjoš",
+        "Andreas Look"
+      ],
+      "published": "2026-12-11T20:36:09Z",
+      "updated": "2026-12-11T20:36:09Z",
+      "url": "https://arxiv.org/abs/2612.19363v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-16T06:52:45.528444+00:00"
     }
   },
   "history": {
@@ -9535,6 +9867,162 @@
         "prompt_tokens": 1746,
         "completion_tokens": 943
       }
+    },
+    "actions-49738579016": {
+      "created_at": "2026-12-16T06:52:44.590444+00:00",
+      "papers": [
+        {
+          "id": "2612.24279v1",
+          "contribution": "Proposes agent-guided ensemble planning combining vision-language-action (VLA) models and agent-based scene investigation to select safe trajectories in multimodal autonomous driving scenarios; achieves top nuReasoning Challenge score.",
+          "limitation": "Agent-guided selection is slower and less human-like in plan writing than VLA models, possibly affecting inference latency in real-time driving.",
+          "gap": "Unclear how the approach generalizes beyond test scenes or integrates with real-time constraints in physical autonomous systems."
+        },
+        {
+          "id": "2612.23374v1",
+          "contribution": "Introduces Argonaut, an evidence-aware natural language scenario mining framework for multimodal AV driving logs, combining symbolic matching and visual reasoning pathways to accurately retrieve diverse driving scenarios.",
+          "limitation": "Depends on large language model planning and vision-language models, whose domain-specific robustness and efficiency are not fully detailed.",
+          "gap": "Evaluation is limited to Argoverse 2 data; applicability to broader datasets and impact on downstream tasks needs exploration."
+        },
+        {
+          "id": "2612.22690v1",
+          "contribution": "Presents MARCS, a multi-agent LLM-based pipeline converting annotated real driving scenes from WOMD into verified CARLA simulations, successfully reproducing complex driving maneuvers with multi-agent coordination.",
+          "limitation": "Relies on fixed-answer YAML templates and verified Scenic behavior libraries; scalability and handling of complex unannotated scenarios is uncertain.",
+          "gap": "The framework's ability to generalize beyond the evaluated 46 junction cases and integrate with end-to-end driving policies remains open."
+        },
+        {
+          "id": "2612.22230v1",
+          "contribution": "Proposes FORGE, a neuro-symbolic system that adaptively learns symbolic driving knowledge from multimodal data and aligns it with continuous action generation for interpretable autonomous driving trajectory planning.",
+          "limitation": "Extracted production-rule knowledge base and action generation rely on training data and Qwen3.5-4B grounding; generalizability across diverse driving contexts is not established.",
+          "gap": "Integration of FORGE with closed-loop closed-form simulators or real-time systems needs further validation."
+        },
+        {
+          "id": "2612.21471v1",
+          "contribution": "Develops LaVLA, a latent reasoning method for autonomous driving that supervises evidence-action link reconstruction to improve trajectory planning without explicit reasoning text generation at inference.",
+          "limitation": "Experiments show competitive results, but the lightweight decoder may underfit complex reasoning traces; effect on diverse driving scenarios is unexplored.",
+          "gap": "Impact of latent reasoning quality on explanation faithfulness and interpretability in human-centered contexts is unaddressed."
+        },
+        {
+          "id": "2612.21380v1",
+          "contribution": "Introduces DriveDistill, a general distillation framework compressing Vision-Language-Action models into lightweight vision-only agents for real-time autonomous driving while retaining post-hoc language explanation capability.",
+          "limitation": "Distillation retains performance on benchmarks but may degrade subtle nuances in language reasoning; hardware assumptions for real-time gains require further elaboration.",
+          "gap": "Application to heterogeneous VLA architectures and integration in closed-loop driving with explanation needs extended testing."
+        },
+        {
+          "id": "2612.22840v1",
+          "contribution": "Presents Reins, an agent framework driving competitively from camera sensors via perception tool calls and auto-generated code, achieving state-of-the-art camera-only driving in CARLA including challenging long-tail cases.",
+          "limitation": "Performance with privileged perception is near perfect, raising questions on robustness under degraded or novel sensor conditions.",
+          "gap": "Explainability of decision-making and reasoning trace integration in Reins is not detailed, limiting insight into human-centered interpretability."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Integration of large language models and neuro-symbolic reasoning for autonomous driving enables interpretable planning and scenario understanding, as shown in Argonaut (2612.23374v1), MARCS (2612.22690v1), and FORGE (2612.22230v1).",
+            "uncertainty": "The robustness and scalability of LLM-based reasoning across diverse driving environments and real-time settings remain tentative.",
+            "evidence_ids": [
+              "2612.23374v1",
+              "2612.22690v1",
+              "2612.22230v1"
+            ]
+          },
+          {
+            "finding": "Vision-language-action (VLA) models are effective for multimodal driving behavior modeling but require computationally efficient distillation and ensemble methods for real-time deployment, as demonstrated in DriveDistill (2612.21380v1) and agent-guided ensembles (2612.24279v1).",
+            "uncertainty": "Trade-offs between model interpretability, inference speed, and planning accuracy in real world are not fully resolved.",
+            "evidence_ids": [
+              "2612.21380v1",
+              "2612.24279v1"
+            ]
+          },
+          {
+            "finding": "Explicit and latent reasoning methods in driving trajectory planning show that supervising evidence-action links improves planning performance without incurring language generation overhead, supporting more efficient and explainable autonomous driving systems.",
+            "uncertainty": "The human-centered interpretability benefits and generalization of latent reasoning remain to be quantitatively assessed.",
+            "evidence_ids": [
+              "2612.21471v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "Multi-agent LLM coordination in MARCS (2612.22690v1) versus evidence-directed scenario retrieval in Argonaut (2612.23374v1) both leverage LLMs for driving scenario understanding but differ in outputs: simulation scene construction vs. multimodal retrieval retrieval.",
+            "limitation": "Both rely heavily on predefined templates or pathways, potentially limiting open-ended scenario diversity.",
+            "evidence_ids": [
+              "2612.22690v1",
+              "2612.23374v1"
+            ]
+          },
+          {
+            "comparison": "DriveDistill (2612.21380v1) focuses on compressing VLA models for real-time action and optional language, whereas Agent-Guided Ensemble Planning (2612.24279v1) combines multiple VLA outputs with agent reasoning for plan selection, trading speed for accuracy.",
+            "limitation": "DriveDistill's approach lacks agent-based multi-modal plan selection compared to the ensemble method's improved planning score but higher latency.",
+            "evidence_ids": [
+              "2612.21380v1",
+              "2612.24279v1"
+            ]
+          },
+          {
+            "comparison": "LaVLA (2612.21471v1) improves latent reasoning by weighting evidence-action token reconstruction, contrasting with FORGE's (2612.22230v1) explicit neuro-symbolic production-rule learning, highlighting a spectrum from latent to explicit interpretable reasoning.",
+            "limitation": "LaVLA avoids generating reasoning text while FORGE requires a structured knowledge base, impacting complexity and explainability differently.",
+            "evidence_ids": [
+              "2612.21471v1",
+              "2612.22230v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can adaptive LLM-based multi-agent pipelines generate verified, interpretable driving scenarios at scale for robust AV simulation?",
+            "hypothesis": "LLM agents coordinating via structured templates improve simulation fidelity and interpretability over one-shot prompting.",
+            "method": "Expand MARCS pipeline with hierarchical LLM coordination and integrate visual evidence-aware retrieval like Argonaut.",
+            "datasets": "WOMD-Reasoning, Argoverse 2, CARLA simulations.",
+            "baselines": "One-shot Scenic generation, standalone LLM scenario descriptions.",
+            "metrics": "Scenario validity, yielding behavior accuracy, interpretability scores, simulation success rate.",
+            "compute": "Multiple GPU servers running LLM inference and CARLA simulations; moderate memory/time.",
+            "risk": "LLM hallucination; template brittleness; interpretability quantification.",
+            "novelty_check": "Builds on MARCS multi-agent LLM work with expanded reasoning and retrieval modalities.",
+            "priority_rationale": "Addresses realistic simulation needs and interpretable scenario generation critical for AV validation.",
+            "evidence_ids": [
+              "2612.22690v1",
+              "2612.23374v1"
+            ]
+          },
+          {
+            "question": "Does evidence-weighted latent reasoning improve closed-loop autonomous driving planning and explanation multi-modally?",
+            "hypothesis": "Supervising latent representations through evidence-action link weighting yields better planning and explainability than uniform latent reconstruction.",
+            "method": "Extend LaVLA with multi-modal evidence integration and conduct closed-loop evaluation in simulators like CARLA or nuScenes.",
+            "datasets": "NAVSIM, PAI-AV, AlpaSim, nuScenes.",
+            "baselines": "Uniform latent reconstruction, explicit chain-of-thought methods, black-box planning models.",
+            "metrics": "Collision rate, planning accuracy, explanation fidelity, inference speed.",
+            "compute": "Single GPUs with LLM/transformer training; replay and closed-loop simulation time.",
+            "risk": "Latent reasoning may underfit complex scenarios; interpretability metrics may be subjective.",
+            "novelty_check": "Novel supervision construction focusing on evidence-action links for latent reasoning underexplored.",
+            "priority_rationale": "Balances efficiency and explanation, advancing human-centered interpretable driving reasoning.",
+            "evidence_ids": [
+              "2612.21471v1"
+            ]
+          },
+          {
+            "question": "Can distillation frameworks enable efficient vision-only autonomous driving with optional faithful language explanations in real-time?",
+            "hypothesis": "Decoupling time-critical driving prediction from post-hoc language generation in distillation preserves driving and reasoning capabilities.",
+            "method": "Implement DriveDistill on diverse VLA architectures, analyze trade-offs between inference speed and explanation quality.",
+            "datasets": "Bench2Drive, nuScenes.",
+            "baselines": "Full VLA models, vision-only non-distilled models.",
+            "metrics": "Driving score, inference latency, language commentary quality.",
+            "compute": "Inference on embedded GPUs or servers; scalable parameter tuning.",
+            "risk": "Language explanation may degrade with distillation; hardware constraints limit deployment.",
+            "novelty_check": "Extends DriveDistill general framework to heterogeneous VLA and hardware settings.",
+            "priority_rationale": "Crucial for deploying interactive, interpretable AV systems with resource constraints.",
+            "evidence_ids": [
+              "2612.21380v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0272556,
+        "status": "completed",
+        "estimated_cost_usd": 0.006655200000000001,
+        "prompt_tokens": 8806,
+        "completion_tokens": 1958
+      }
     }
   },
   "zotero": {
@@ -10285,9 +10773,37 @@
         "2612.18029": {
           "status": "created",
           "item_key": "EXPBB9ZK"
+        },
+        "2612.21380": {
+          "status": "created",
+          "item_key": "9PHUGMEM"
+        },
+        "2612.21471": {
+          "status": "created",
+          "item_key": "T6JSHRU8"
+        },
+        "2612.22230": {
+          "status": "created",
+          "item_key": "M54RFR6B"
+        },
+        "2612.22690": {
+          "status": "created",
+          "item_key": "FEE69CZI"
+        },
+        "2612.22840": {
+          "status": "created",
+          "item_key": "A57D9CU9"
+        },
+        "2612.23374": {
+          "status": "created",
+          "item_key": "DHRPM35W"
+        },
+        "2612.24279": {
+          "status": "created",
+          "item_key": "U6KAXIKZ"
         }
       },
-      "not_before": 1797223558.543457
+      "not_before": 1797404032.6027133
     }
   }
 }
