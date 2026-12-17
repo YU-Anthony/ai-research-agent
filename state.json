@@ -820,6 +820,26 @@
     "2612.23458": {
       "reported_at": "2026-12-16T21:59:35.766308+00:00",
       "version": "2612.23458v1"
+    },
+    "2612.25570": {
+      "reported_at": "2026-12-17T18:47:24.019130+00:00",
+      "version": "2612.25570v1"
+    },
+    "2612.20007": {
+      "reported_at": "2026-12-17T18:47:24.019130+00:00",
+      "version": "2612.20007v1"
+    },
+    "2612.21293": {
+      "reported_at": "2026-12-17T18:47:24.019130+00:00",
+      "version": "2612.21293v1"
+    },
+    "2612.20021": {
+      "reported_at": "2026-12-17T18:47:24.019130+00:00",
+      "version": "2612.20021v1"
+    },
+    "2612.25446": {
+      "reported_at": "2026-12-17T18:47:24.019130+00:00",
+      "version": "2612.25446v1"
     }
   },
   "requests": {
@@ -1060,6 +1080,13 @@
       "estimated_cost_usd": 0.004600399999999999,
       "prompt_tokens": 5505,
       "completion_tokens": 1499
+    },
+    "actions-50130093970": {
+      "ceiling_usd": 0.020249200000000002,
+      "status": "completed",
+      "estimated_cost_usd": 0.0041808,
+      "prompt_tokens": 4344,
+      "completion_tokens": 1527
     }
   },
   "papers": {
@@ -4974,7 +5001,7 @@
       "updated": "2026-12-15T06:55:06Z",
       "url": "https://arxiv.org/abs/2612.23870v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T21:59:36.644921+00:00"
+      "retrieved_at": "2026-12-17T18:47:24.963751+00:00"
     },
     "2612.23458": {
       "id": "2612.23458v1",
@@ -5134,7 +5161,7 @@
       "updated": "2026-12-14T01:21:13Z",
       "url": "https://arxiv.org/abs/2612.21293v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T21:59:36.645167+00:00"
+      "retrieved_at": "2026-12-17T18:47:24.964025+00:00"
     },
     "2612.20349": {
       "id": "2612.20349v1",
@@ -5174,7 +5201,7 @@
       "updated": "2026-12-12T15:04:00Z",
       "url": "https://arxiv.org/abs/2612.20021v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T21:59:36.645219+00:00"
+      "retrieved_at": "2026-12-17T18:47:24.964085+00:00"
     },
     "2612.20007": {
       "id": "2612.20007v1",
@@ -5189,7 +5216,7 @@
       "updated": "2026-12-12T14:38:27Z",
       "url": "https://arxiv.org/abs/2612.20007v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T21:59:36.645241+00:00"
+      "retrieved_at": "2026-12-17T18:47:24.964109+00:00"
     },
     "2612.19839": {
       "id": "2612.19839v1",
@@ -5202,7 +5229,7 @@
       "updated": "2026-12-12T10:30:38Z",
       "url": "https://arxiv.org/abs/2612.19839v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-16T21:59:36.645261+00:00"
+      "retrieved_at": "2026-12-17T18:47:24.964134+00:00"
     },
     "2612.19520": {
       "id": "2612.19520v1",
@@ -5235,6 +5262,53 @@
       "url": "https://arxiv.org/abs/2612.19363v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-16T21:59:36.645314+00:00"
+    },
+    "2612.26204": {
+      "id": "2612.26204v1",
+      "title": "Circular Communities in Weighted Directed Networks: Detection, Composition, and Orientation with Economic Dominance Theory",
+      "abstract": "Economic networks are shaped not only by the flows they exchange, but also by the circuits through which dependence returns to its starting point. Economic Dominance Theory (EDT), initiated by Lantner, measures this circular interdependence through the determinant of a normalized matrix of directed relations. This paper develops that foundation into a coherent method for detecting and interpreting circular communities. It first identifies the relations that sustain feedback and uses them to construct partitions. Arc removal, Schur-complement merging, and a hybrid procedure explore complementary arrangements of blocks; a common criterion selects the partitions that internalize the greatest excess circularity relative to a uniform reference over ordered pairs. The method then opens the resulting structures from within: closed walks are distinguished by length, circularity is allocated exactly among the arcs and nodes that carry it, and its antisymmetric component reveals the orientation of returns and the circulatory roles of nodes. The same four-node example accompanies the formal argument throughout. Applications to 42 economics journals, the cat cortex, international trade in vehicle parts and electricity, and a world input-output table illustrate how circular communities differ from groupings based on exchange volume alone. In the citation network, a small economic-history group carries a striking share of internalized feedback; the odd-length reading reveals different geographical and functional organizations; and the allocated current shows how strongly circulating networks can remain weakly oriented. Together, these developments make EDT a practical framework for locating communities and explaining the feedback structures that hold them together.",
+      "authors": [
+        "Didier Lebert"
+      ],
+      "published": "2026-12-16T09:21:52Z",
+      "updated": "2026-12-16T09:21:52Z",
+      "url": "https://arxiv.org/abs/2612.26204v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-17T18:47:24.963600+00:00"
+    },
+    "2612.25570": {
+      "id": "2612.25570v1",
+      "title": "A Benchmark of Knowing Unknown Things in Multi-Modal Sensor Streams",
+      "abstract": "Reliable autonomous driving requires perception systems to recognize and consistently reason about situations that fall outside their training distribution. Such out-of-distribution (OoD) events are rare by nature, yet can be safety-critical and particularly challenging when objects are partially occluded, dynamically interacting with the scene, or observed differently across sensing modalities. Evaluation therefore requires benchmarks that extend beyond independent, single-modality frames. We introduce Knowing Unknown Things (KnUT), a multi-modal, sequence-based benchmark for evaluating OoD perception and tracking in dynamic driving scenes recorded with a cargo-bike sensor setup. KnUT provides synchronized camera and LiDAR recordings with OoD instances that are consistently identifiable across modalities and over time. The benchmark covers three complementary tasks: pixel-wise OoD detection in camera images, point-wise OoD detection in LiDAR point clouds, and temporal tracking of OoD instances. The data are recorded in live traffic such that OoD objects are routinely occluded by other road users and observed in the far distance. We release an annotated validation set and the complete evaluation code, while keeping the test annotations private for benchmark evaluation. In addition, we benchmark existing OoD methods to provide reproducible reference results. Overall, KnUT provides a unified benchmark for evaluating OoD perception across different perception modalities in both, static frames and aligned sequences.",
+      "authors": [
+        "Natalie Grabowsky",
+        "Anja Delić",
+        "Robin Chan",
+        "Tobias Riedlinger",
+        "Kira Maag",
+        "Hanno Gottschalk"
+      ],
+      "published": "2026-12-15T22:25:44Z",
+      "updated": "2026-12-15T22:25:44Z",
+      "url": "https://arxiv.org/abs/2612.25570v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-17T18:47:24.963652+00:00"
+    },
+    "2612.25446": {
+      "id": "2612.25446v1",
+      "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "abstract": "Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and feature statistics. We propose ISACMoE, a multimodal architecture that integrates these heterogeneous pretrained models through a compact trainable interface while keeping their backbones frozen. The central contribution is to separate modality-specific adaptation from communication- directed fusion. Dedicated residual experts adapt each modality before interaction, while channel state information (CSI) serves as the reference for selectively retrieving and incorporating sensing evidence. This design preserves modality-specific processing and produces a common communication representation for channel estimation, direction-sector prediction, and angular inference. We evaluate ISACMoE on Multimodal-Wireless, which couples synchronized sensing observations with ray-traced wireless channels in simulated vehicular environments. Using CSI, temporal Radar observations, and LiDAR point clouds, the proposed interface improves in-distribution channel and direction-sector inference over shared adaptation, with the clearest benefits in LiDAR- containing configurations. Frozen-representation probes further demonstrate its utility for angular estimation. Our experimental results establish a practical foundation for reusing pretrained sensing and wireless models in communication-aware perception, opening a path toward environment-assisted beam management and channel inference for connected vehicles, autonomous robots, and industrial wireless networks.",
+      "authors": [
+        "Md Raihan Uddin",
+        "Alireza Mohammadhosseini",
+        "Alireza Ebrahimi Dorcheh",
+        "Fatemeh Afghah"
+      ],
+      "published": "2026-12-15T20:28:55Z",
+      "updated": "2026-12-15T20:28:55Z",
+      "url": "https://arxiv.org/abs/2612.25446v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-17T18:47:24.963685+00:00"
     }
   },
   "history": {
@@ -10195,6 +10269,149 @@
         "prompt_tokens": 5505,
         "completion_tokens": 1499
       }
+    },
+    "actions-50130093970": {
+      "created_at": "2026-12-17T18:47:24.019130+00:00",
+      "papers": [
+        {
+          "id": "2612.25570v1",
+          "contribution": "Introduces KnUT, a multimodal benchmark for out-of-distribution detection and tracking in autonomous driving using synchronized camera and LiDAR sequences, enabling evaluation beyond single modalities.",
+          "limitation": "Benchmarks existing OoD methods but specifics on their limitations or domain generalization not fully detailed; test annotations are private, limiting external verification.",
+          "gap": "Lacks detailed methods for real-time multimodal fusion and explainable driving behavior reasoning from OoD events in dynamic scenes."
+        },
+        {
+          "id": "2612.20007v1",
+          "contribution": "Proposes ROS-EVS, a framework for reliable off-trajectory extrapolative view synthesis in autonomous driving, addressing sparse geometry and visibility-induced supervision errors, achieving SOTA on Waymo and CARLA.",
+          "limitation": "Primarily focused on view synthesis quality; integration with behavior understanding or multimodal sensor fusion remains unexplored.",
+          "gap": "Does not directly address explainable driving reasoning or behavior prediction from synthesized views in dynamic traffic scenarios."
+        },
+        {
+          "id": "2612.21293v1",
+          "contribution": "Develops RG-DINO, a robust visual grounding model that mitigates noisy linguistic and localization supervision in specialized domains like autonomous driving, improving grounding accuracy under label noise.",
+          "limitation": "Focuses on robustness to label noise rather than multimodal fusion or temporal driving behavior interpretation; tested mostly on grounding datasets, not full driving scenes.",
+          "gap": "Does not cover multimodal data fusion or temporal modeling necessary for driving behavior understanding and explainable reasoning."
+        },
+        {
+          "id": "2612.20021v1",
+          "contribution": "Presents a camera-assisted fusion framework for multimodal UAV tracking combining RF and camera data, analyzing calibration-aware tracking tradeoffs and processing costs in delayed measurement scenarios.",
+          "limitation": "Evaluated on UAV tracking rather than ground vehicle autonomous driving; generalization to complex traffic behavior understanding is unclear.",
+          "gap": "Limited in addressing full multimodal autonomous driving behavior understanding and explainable driving reasoning in road traffic."
+        },
+        {
+          "id": "2612.25446v1",
+          "contribution": "Introduces ISACMoE, a modality-specific expert adaptation architecture integrating radar, LiDAR, and CSI wireless data for multimodal inference in vehicular environments, improving channel and angular estimation.",
+          "limitation": "Focuses on wireless communication inference aided by sensing; does not explicitly address driving behavior or interpretable multimodal driving decisions.",
+          "gap": "Lacks direct contributions to driving behavior understanding or explainable driving reasoning from multimodal sensor fusion."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal fusion for autonomous driving and UAV tracking shows promise for improving perception and tracking accuracy by combining camera, LiDAR, radar, and RF data.",
+            "uncertainty": "Effectiveness in dynamic traffic behavior modeling and explainability of fused multimodal data remains insufficiently explored.",
+            "evidence_ids": [
+              "2612.25570v1",
+              "2612.20021v1",
+              "2612.25446v1"
+            ]
+          },
+          {
+            "finding": "Robustness to noisy and out-of-distribution inputs is critical in visual grounding and perception tasks for autonomous driving scenarios.",
+            "uncertainty": "Current approaches address robustness largely in isolated modalities or static frames, lacking temporal and multimodal consistency.",
+            "evidence_ids": [
+              "2612.21293v1",
+              "2612.25570v1"
+            ]
+          },
+          {
+            "finding": "Extrapolative view synthesis frameworks can enhance environmental perception beyond recorded trajectories, aiding autonomous driving simulations and planning.",
+            "uncertainty": "Integration with higher-level driving behavior understanding or real-time safety-critical reasoning is not yet realized.",
+            "evidence_ids": [
+              "2612.20007v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "KnUT benchmark emphasizes multimodal OoD detection in dynamic driving scenes over time, while ROS-EVS focuses on view synthesis quality beyond trajectories; both address robustness but at different perception levels.",
+            "limitation": "KnUT is a benchmarking resource, lacking integrated generative synthesis, whereas ROS-EVS does not evaluate multimodal OoD behavior detection.",
+            "evidence_ids": [
+              "2612.25570v1",
+              "2612.20007v1"
+            ]
+          },
+          {
+            "comparison": "RG-DINO tackles noisy supervision in visual grounding for specialized domains, contrasting with ISACMoE’s sensor-specific fusion targeting wireless inference in vehicular contexts.",
+            "limitation": "RG-DINO does not fully exploit multimodal physical sensor data, while ISACMoE lacks supervision robustness focus and driving behavior interpretation.",
+            "evidence_ids": [
+              "2612.21293v1",
+              "2612.25446v1"
+            ]
+          },
+          {
+            "comparison": "Camera-assisted fusion for UAV tracking (2612.20021v1) analyzes costs and calibration tradeoffs analogous to 2612.25446v1’s modality adaptation, both optimizing sensor integration efficiency.",
+            "limitation": "UAV tracking differs from complex driving context; generalizable behavior reasoning and explainability not addressed in either work.",
+            "evidence_ids": [
+              "2612.20021v1",
+              "2612.25446v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can multimodal OoD detection frameworks improve explainable driving behavior understanding in dynamic traffic?",
+            "hypothesis": "Integrating synchronized camera-LiDAR sequences with temporal OoD detection enhances detection fidelity and enables interpretable reasoning about anomalous behaviors.",
+            "method": "Extend KnUT benchmark methods with causal explanation modules for detected OoD events over time.",
+            "datasets": "KnUT, Waymo",
+            "baselines": "Single modality OoD detection",
+            "metrics": "Precision/Recall of OoD detection, explanation fidelity metrics",
+            "compute": "Moderate GPU memory; sequence modeling; multiple random seeds.",
+            "risk": "Challenges in causal explanation fidelity under domain shifts.",
+            "novelty_check": "Few prior works jointly address multimodal OoD detection and explainable reasoning in driving.",
+            "priority_rationale": "High impact for autonomous driving safety and explainability.",
+            "evidence_ids": [
+              "2612.25570v1"
+            ]
+          },
+          {
+            "question": "Does robust visual grounding under noisy annotations improve multimodal driving scene interpretation?",
+            "hypothesis": "Using robust grounding models like RG-DINO improves localization of language-grounded objects in noisy driving datasets, aiding human-centered interpretability.",
+            "method": "Apply RG-DINO on autonomous driving multimodal datasets with noisy annotations and compare to non-robust models.",
+            "datasets": "RefCOCO+, autonomous driving visual grounding data with simulated noise",
+            "baselines": "Standard grounding models without noise robustness",
+            "metrics": "Grounding accuracy, robustness under noise levels",
+            "compute": "Standard GPU training with noise injection schemes.",
+            "risk": "Limited multimodal fusion might restrict real-world scenario applicability.",
+            "novelty_check": "Noise-robust grounding in autonomous driving multimodal context is novel.",
+            "priority_rationale": "Enhances label noise tolerance and explanation reliability in driving assistance.",
+            "evidence_ids": [
+              "2612.21293v1"
+            ]
+          },
+          {
+            "question": "Can modality-specific adaptation with CSI-anchored fusion improve environment-assisted communication and perception in autonomous vehicles?",
+            "hypothesis": "ISACMoE’s adaptive fusion improves wireless channel estimation and may facilitate environment-aware driving perception when combined with visual sensors.",
+            "method": "Integrate ISACMoE with perception modules for driving datasets, evaluate multimodal communication-perception synergy.",
+            "datasets": "Multimodal-Wireless dataset, driving datasets with sensor calibration info",
+            "baselines": "Shared adaptation fusion architectures",
+            "metrics": "Channel estimation MSE, perception task accuracy, fusion efficiency",
+            "compute": "High compute for multimodal training and inference, GPU clusters.",
+            "risk": "Cross-domain adaptation complexity and integration overhead.",
+            "novelty_check": "Merges communication and sensing for driving; underexplored fusion approach.",
+            "priority_rationale": "Supports connected vehicle communication and perception convergence.",
+            "evidence_ids": [
+              "2612.25446v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.020249200000000002,
+        "status": "completed",
+        "estimated_cost_usd": 0.0041808,
+        "prompt_tokens": 4344,
+        "completion_tokens": 1527
+      }
     }
   },
   "zotero": {
@@ -10993,9 +11210,29 @@
         "2612.23458": {
           "status": "created",
           "item_key": "36HGF8KH"
+        },
+        "2612.20007": {
+          "status": "created",
+          "item_key": "7CI4XUNF"
+        },
+        "2612.20021": {
+          "status": "created",
+          "item_key": "X8JACIGA"
+        },
+        "2612.21293": {
+          "status": "created",
+          "item_key": "NEP4C4JT"
+        },
+        "2612.25446": {
+          "status": "created",
+          "item_key": "F5FVDCGW"
+        },
+        "2612.25570": {
+          "status": "created",
+          "item_key": "HA2QK8JC"
         }
       },
-      "not_before": 1797458420.759665
+      "not_before": 1797533286.9030058
     }
   }
 }

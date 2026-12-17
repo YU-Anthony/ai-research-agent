@@ -1369,10 +1369,31 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.20007",
+        "title": "ROS-EVS: Reliable Off-Trajectory Supervision for Extrapolative View Synthesis for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.20007",
+        "zotero_item_key": "7CI4XUNF",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.20021",
+        "title": "Camera-Assisted Multimodal ISAC for UAV Tracking: Gains, Costs, and Calibration Tradeoffs",
+        "url": "https://arxiv.org/abs/2612.20021",
+        "zotero_item_key": "X8JACIGA",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.20349",
         "title": "UniDriveDreamer2: Geometry-Guided Dual-Stream Diffusion for Joint Driving Video and LiDAR Generation",
         "url": "https://arxiv.org/abs/2612.20349",
         "zotero_item_key": "PR5K4S92",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.21293",
+        "title": "Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes",
+        "url": "https://arxiv.org/abs/2612.21293",
+        "zotero_item_key": "NEP4C4JT",
         "status": "created"
       },
       {
@@ -1436,6 +1457,20 @@
         "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
         "url": "https://arxiv.org/abs/2612.24279",
         "zotero_item_key": "U6KAXIKZ",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.25446",
+        "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+        "url": "https://arxiv.org/abs/2612.25446",
+        "zotero_item_key": "F5FVDCGW",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.25570",
+        "title": "A Benchmark of Knowing Unknown Things in Multi-Modal Sensor Streams",
+        "url": "https://arxiv.org/abs/2612.25570",
+        "zotero_item_key": "HA2QK8JC",
         "status": "created"
       }
     ]
