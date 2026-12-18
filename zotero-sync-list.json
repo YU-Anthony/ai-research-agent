@@ -1472,6 +1472,41 @@
         "url": "https://arxiv.org/abs/2612.25570",
         "zotero_item_key": "HA2QK8JC",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.28003",
+        "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+        "url": "https://arxiv.org/abs/2612.28003",
+        "zotero_item_key": "BNCHAX86",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.28074",
+        "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.28074",
+        "zotero_item_key": "RSZZS4X4",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.28461",
+        "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.28461",
+        "zotero_item_key": "FBHFFF2E",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.29057",
+        "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+        "url": "https://arxiv.org/abs/2612.29057",
+        "zotero_item_key": "NR4FACRC",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.29249",
+        "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.29249",
+        "zotero_item_key": "ITNBTDMT",
+        "status": "created"
       }
     ]
   }

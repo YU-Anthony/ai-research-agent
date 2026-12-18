@@ -840,6 +840,26 @@
     "2612.25446": {
       "reported_at": "2026-12-17T18:47:24.019130+00:00",
       "version": "2612.25446v1"
+    },
+    "2612.29249": {
+      "reported_at": "2026-12-18T18:33:31.794229+00:00",
+      "version": "2612.29249v1"
+    },
+    "2612.28074": {
+      "reported_at": "2026-12-18T18:33:31.794229+00:00",
+      "version": "2612.28074v1"
+    },
+    "2612.28461": {
+      "reported_at": "2026-12-18T18:33:31.794229+00:00",
+      "version": "2612.28461v1"
+    },
+    "2612.28003": {
+      "reported_at": "2026-12-18T18:33:31.794229+00:00",
+      "version": "2612.28003v1"
+    },
+    "2612.29057": {
+      "reported_at": "2026-12-18T18:33:31.794229+00:00",
+      "version": "2612.29057v1"
     }
   },
   "requests": {
@@ -1087,6 +1107,13 @@
       "estimated_cost_usd": 0.0041808,
       "prompt_tokens": 4344,
       "completion_tokens": 1527
+    },
+    "actions-50361573133": {
+      "ceiling_usd": 0.0200352,
+      "status": "completed",
+      "estimated_cost_usd": 0.0042348,
+      "prompt_tokens": 4523,
+      "completion_tokens": 1516
     }
   },
   "papers": {
@@ -5001,7 +5028,7 @@
       "updated": "2026-12-15T06:55:06Z",
       "url": "https://arxiv.org/abs/2612.23870v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-17T18:47:24.963751+00:00"
+      "retrieved_at": "2026-12-18T18:33:32.880641+00:00"
     },
     "2612.23458": {
       "id": "2612.23458v1",
@@ -5229,7 +5256,7 @@
       "updated": "2026-12-12T10:30:38Z",
       "url": "https://arxiv.org/abs/2612.19839v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-17T18:47:24.964134+00:00"
+      "retrieved_at": "2026-12-18T18:33:32.880973+00:00"
     },
     "2612.19520": {
       "id": "2612.19520v1",
@@ -5274,7 +5301,7 @@
       "updated": "2026-12-16T09:21:52Z",
       "url": "https://arxiv.org/abs/2612.26204v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-17T18:47:24.963600+00:00"
+      "retrieved_at": "2026-12-18T18:33:32.880508+00:00"
     },
     "2612.25570": {
       "id": "2612.25570v1",
@@ -5309,6 +5336,102 @@
       "url": "https://arxiv.org/abs/2612.25446v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-17T18:47:24.963685+00:00"
+    },
+    "2612.29249": {
+      "id": "2612.29249v1",
+      "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+      "abstract": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (FM) action heads widely used by the strongest driving policies. We address both. First, we build a scalable, model-agnostic closed-loop training infrastructure, supporting the high throughput needed for post-training large end-to-end AV policies such as VLAs. Second, we show that strong FM policies can be post-trained effectively in closed loop, both with the policy-gradient method Flow-GRPO and with closed-loop supervised finetuning (CL-SFT). We then introduce Corrected Self-Distillation (CSD), a new CL-SFT recipe that constructs target for self-distillation. In particular, one variant derives the target from expert demonstration, and we name it Expert CSD (E-CSD). Another variant derives the target from customized rewards, and is named Reward CSD (R-CSD). R-CSD checks the policy's own plans against scene geometry and recorded actor futures, repairs or retargets failed plans, and distills the policy with them. In the AlpaSim simulator, R-CSD raises the average distance traveled per incident of Alpamayo 2 Edge, a strong base VLA policy, by 2.6$\\times$ and improves the success rate in stop sign scenarios by 6$\\times$ with less than 3% of the BC compute budget. The result shows that closed-loop training can unlock significant improvement even over strong base AV policies after BC plateaus.",
+      "authors": [
+        "Yuxiao Chen",
+        "Maximilian Igl",
+        "Peter Karkus",
+        "Alexander Naumann",
+        "Jef Packer",
+        "Bertrand Douillard",
+        "Michael Watson",
+        "Lan Feng",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "published": "2026-12-17T17:50:37Z",
+      "updated": "2026-12-17T17:50:37Z",
+      "url": "https://arxiv.org/abs/2612.29249v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-18T18:33:32.880354+00:00"
+    },
+    "2612.29057": {
+      "id": "2612.29057v1",
+      "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+      "abstract": "Diffusion models have emerged as powerful tools for generating diverse urban driving videos. However, existing approaches typically rely on predefined map layouts to guide generation, limiting their ability to synthesize novel scenes. We present JUMEAU, a unified framework for the joint generation of map layouts and perspective driving videos. We first introduce a novel map representation that encodes road geometry, scene layout, and dynamic agent attributes. Represented in bird's-eye view, the map provides a spatially comprehensive and occlusion-free description of the scene, complementing the visual appearance captured by perspective videos. Building on this, we propose a multimodal spatiotemporal diffusion transformer that denoises map and image latents together, enabling the simultaneous generation of visually realistic videos and structurally consistent scene annotations. Extensive experiments demonstrate that JUMEAU achieves high-quality generation while maintaining strong structural and visual alignment between the generated maps and videos. Beyond joint generation, JUMEAU supports map-conditioned image generation, enabling precise control over ego-vehicle behavior, surrounding agents, and scene appearance, as well as image-to-map generation for structured perception and scene understanding.",
+      "authors": [
+        "Thang-Anh-Quan Nguyen",
+        "Fusang Wang",
+        "Nathan Piasco",
+        "Luis Roldão",
+        "Moussab Bennehar",
+        "Dzmitry Tsishkou",
+        "Laurent Caraffa",
+        "Fabien Moutarde",
+        "Jean-Philippe Tarel",
+        "Roland Brémond"
+      ],
+      "published": "2026-12-17T16:18:35Z",
+      "updated": "2026-12-17T16:18:35Z",
+      "url": "https://arxiv.org/abs/2612.29057v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-18T18:33:32.880405+00:00"
+    },
+    "2612.28461": {
+      "id": "2612.28461v1",
+      "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+      "abstract": "Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on intermediate outputs. Although single-stage generation avoids this, cross-modal correspondence remains ambiguous due to differences in sensor projection and sampling. Moreover, existing single-modal fidelity metrics do not capture cross-modal geometric consistency. To this end, we propose GMWorld, a geometry-aware framework for multimodal generation. To establish cross-modal geometric correspondence, we introduce a Ray Geometry Prior (RGP) to construct geometric candidates and employ Bidirectional Geometric Interaction (BGI) to select and transfer complementary information. Reliability-aware Geometric Refinement (RGR) further adjusts candidate weights and modulates message strength during training. Besides, we introduce X-Metric, an evaluation suite that quantifies cross-modal geometric consistency in terms of regional distributions, boundary alignment, local range ordering, and pointwise range consistency. On nuScenes, GMWorld achieves an FID/FVD of 2.72/8.83 for video generation, an MMD/JSD of $0.13 \\times 10^{-4}$/0.027 for point-cloud generation, and an aggregate cross-modal consistency score (XMC) of 75.83. The generated data also improve downstream perception, highlighting GMWorld's potential for data generation in driving simulators.",
+      "authors": [
+        "Jinlong Wang",
+        "Yuang Jia",
+        "Junhong Lin",
+        "Linhui Wang",
+        "Siyuan Lu",
+        "Yaoyi Li",
+        "Lin Cheng",
+        "Wei Gao"
+      ],
+      "published": "2026-12-17T11:58:28Z",
+      "updated": "2026-12-17T11:58:28Z",
+      "url": "https://arxiv.org/abs/2612.28461v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-18T18:33:32.880434+00:00"
+    },
+    "2612.28074": {
+      "id": "2612.28074v1",
+      "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+      "abstract": "Recent advancements in Vision-Language Models (VLMs) and Generative World Models have catalyzed a paradigm shift in end-to-end autonomous driving. However, integrating these technologies is hindered by two limitations: the inherent lack of physical grounding in generalist VLMs, and the severe inference latency of sequential architectures. To bridge these gaps, we propose UniPLM, a unified framework that jointly integrates future scene generation, trajectory planning, and scene reasoning within a lightweight VLM backbone. To guarantee feasible planning and consistent high-fidelity generation, we introduce a Dual-Phase Spatiotemporal Fidelity Refinement strategy to enhance future frame generation quality. Concurrently, a World Prior Injection mechanism aggregates scene dynamics and injects them as direct priors into the Action Model, and a Physical Quantity Encoder projects ego-status and trajectory constraints into the VLM, grounding both generation and planning in physical realities. Extensive experiments demonstrate that, among reinforcement-learning-free methods, our compact 1B-parameter model establishes state-of-the-art performance, achieving an 89.7 PDM Score for closed-loop planning on the challenging NAVSIM benchmark, and an FID of 6.1 for future frame generation on the NVIDIA PhysicalAI dataset. Additionally, task-specific modules design avoids catastrophic forgetting, preserving the robust scene reasoning capabilities of the foundation model.",
+      "authors": [
+        "Weixuan Qiao",
+        "Zichao Dong",
+        "Xiaolu Liu",
+        "Xin Zhan",
+        "Junbo Chen",
+        "Jianke Zhu"
+      ],
+      "published": "2026-12-17T07:16:21Z",
+      "updated": "2026-12-17T07:16:21Z",
+      "url": "https://arxiv.org/abs/2612.28074v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-18T18:33:32.880461+00:00"
+    },
+    "2612.28003": {
+      "id": "2612.28003v1",
+      "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+      "abstract": "A vision-language-action driving model on another vehicle observes the road through a different camera rig. This study investigated how much the released Alpamayo 2 Edge degrades in closed loop when only the camera rig changes, and whether it can be adapted without target-vehicle recordings. At the reported inference latency, its scene score on validation scenes decreased from 0.953 (passenger-vehicle rig) to 0.775 (truck rig) and 0.698 (bus rig). Neither image reprojection nor supervised fine-tuning improved closed-loop driving. KART, a key-value adapter for rig transfer, adds a low-rank correction to the cached keys and values read by the frozen action expert. Its 4.1M parameters learn from the model's own best samples in simulation. With another truck's recordings added, KART raised the scene score on test scenes with the truck rig from 0.670 to 0.732 and lowered the at-fault collision rate from 0.144 to 0.096. With an unseen bus rig, the scene score increased from 0.657 to 0.710. KART reduced the displacement error by 37% on held-out scenes of that truck and, trained in simulation alone with randomized rigs, by 14% on a real passenger vehicle with a different camera configuration. The released model can thus be adapted without retraining.",
+      "authors": [
+        "HyunSeo Jang",
+        "Seung-Hyun Kong"
+      ],
+      "published": "2026-12-17T06:21:37Z",
+      "updated": "2026-12-17T06:21:37Z",
+      "url": "https://arxiv.org/abs/2612.28003v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-18T18:33:32.880484+00:00"
     }
   },
   "history": {
@@ -10412,6 +10535,135 @@
         "prompt_tokens": 4344,
         "completion_tokens": 1527
       }
+    },
+    "actions-50361573133": {
+      "created_at": "2026-12-18T18:33:31.794229+00:00",
+      "papers": [
+        {
+          "id": "2612.29249v1",
+          "contribution": "Proposes closed-loop post-training for flow-matching policies, introducing Corrected Self-Distillation (CSD) variants that improve driving success and robustness efficiently after behavior cloning plateaus.",
+          "limitation": "The abstract does not detail limitations; results are shown in simulation (AlpaSim), so real-world efficacy is not established.",
+          "gap": "It remains unclear how well closed-loop post-training and CSD generalize to diverse driving scenarios, sensors, or real-world conditions."
+        },
+        {
+          "id": "2612.28074v1",
+          "contribution": "Introduces UniPLM, integrating future scene generation, trajectory planning, and scene reasoning in a lightweight Vision-Language Model backbone, achieving state-of-the-art performance on NAVSIM and PhysicalAI datasets without reinforcement learning.",
+          "limitation": "The abstract does not discuss challenges in scaling or adapting beyond tested benchmarks; real-time inference latency and robustness across multimodal inputs are unspecified.",
+          "gap": "The method's applicability to explaining driving decisions or human-centered assistant tasks is not explored in the abstract."
+        },
+        {
+          "id": "2612.28461v1",
+          "contribution": "Presents GMWorld, a geometry-aware multimodal framework for joint camera and LiDAR generation, introducing Ray Geometry Prior and a new cross-modal consistency metric (X-Metric); improves downstream perception tasks.",
+          "limitation": "The method relies on synthetic data generation and metrics based on nuScenes; real-world transferability and multimodal behavioral understanding remain untested.",
+          "gap": "Faithful explainability of generated multimodal scenes and their direct use in autonomous driving decision-making is not addressed."
+        },
+        {
+          "id": "2612.28003v1",
+          "contribution": "Proposes KART, a key-value adapter to adapt vision-language-action policies across different vehicle camera rigs without target-vehicle data, improving closed-loop driving performance and generalization.",
+          "limitation": "Adaptation effectiveness is reported at specific inference latency; generalization to very different sensors or scenarios beyond tested rigs is uncertain.",
+          "gap": "The approach does not address multimodal driver state or reasoning explanations, focusing solely on rig transfer adaptation."
+        },
+        {
+          "id": "2612.29057v1",
+          "contribution": "Develops JUMEAU, a diffusion-based framework jointly generating urban map layouts and driving videos, enabling multimodal structural and visual alignment and supporting map-conditioned scene generation and perception.",
+          "limitation": "While powerful for generation, the approach's direct impact on driving behavior understanding or explainable driving reasoning is not demonstrated.",
+          "gap": "Use of this joint generation for downstream autonomous driving tasks like planning or explanation is speculative and requires validation."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Integration of multimodal data (camera, LiDAR, maps) is key to advancing autonomous driving simulation, planning, and data augmentation.",
+            "uncertainty": "How these generative models impact real-world driving safety and interpretability is yet unproven.",
+            "evidence_ids": [
+              "2612.29057v1",
+              "2612.28461v1",
+              "2612.28074v1"
+            ]
+          },
+          {
+            "finding": "Closed-loop training and policy adaptation enhance autonomous driving robustness beyond static behavior cloning.",
+            "uncertainty": "Current demonstrations are mostly simulation-based; transfer to diverse, open-world conditions is not validated.",
+            "evidence_ids": [
+              "2612.29249v1",
+              "2612.28003v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "UniPLM (2612.28074v1) combines scene generation, planning, and reasoning in a unified VLM, achieving SOTA results, whereas GMWorld (2612.28461v1) focuses on multimodal sensor data generation for augmentation and JUMEAU (2612.29057v1) targets joint map-video generation with diffusion models.",
+            "limitation": "None directly benchmarked against each other; scope and goals differ which complicates direct performance comparison.",
+            "evidence_ids": [
+              "2612.28074v1",
+              "2612.28461v1",
+              "2612.29057v1"
+            ]
+          },
+          {
+            "comparison": "KART (2612.28003v1) uniquely adapts VLA policies across vehicle rigs via efficient key-value adapters without retraining, complementing closed-loop policy improvements from 2612.29249v1 but focusing on cross-vehicle multimodal input alignment rather than policy robustness.",
+            "limitation": "Adaptation is limited to rig change; its role in holistic multimodal interpretation is unaddressed.",
+            "evidence_ids": [
+              "2612.28003v1",
+              "2612.29249v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can closed-loop post-training with Corrected Self-Distillation improve real-world driving policy robustness beyond simulation?",
+            "hypothesis": "CSD post-training reduces compounding errors and improves real-world closed-loop driving metrics compared to vanilla BC.",
+            "method": "Implement CSD in real-vehicle simulators and validate on real driving benchmarks with closed-loop evaluation.",
+            "datasets": "WOMD-Reasoning, nuScenes extended with real closed-loop runs.",
+            "baselines": "Behavior Cloning, offline RL, Flow-GRPO.",
+            "metrics": "Success rate, distance per incident, closed-loop trajectory accuracy.",
+            "compute": "GPU-enabled; moderate training time; multiple seeds for stability.",
+            "risk": "Real-world variability may degrade CSD benefits; evaluation cost higher.",
+            "novelty_check": "Extends simulation success of CSD to real driving; novel application of self-distillation.",
+            "priority_rationale": "Addresses critical gap in making closed-loop training practical and reliable in real contexts.",
+            "evidence_ids": [
+              "2612.29249v1"
+            ]
+          },
+          {
+            "question": "Does integrating physical grounding and world priors in a unified VLM like UniPLM enhance explainability of autonomous driving decisions?",
+            "hypothesis": "Explicit physical encoding and prior injection improve interpretable reasoning alongside planning and generation compared to monolithic VLMs.",
+            "method": "Extend UniPLM with interpretable layers and analyze internal representations for driving scenarios.",
+            "datasets": "NAVSIM, NVIDIA PhysicalAI, WOMD-Reasoning.",
+            "baselines": "Generalist VLMs without physical grounding.",
+            "metrics": "Explainability scores, planning success, fidelity of generated frames.",
+            "compute": "Large GPU clusters for VLM training; interpretability methods require moderate resources.",
+            "risk": "Interpretable features may reduce performance or be hard to extract robustly.",
+            "novelty_check": "Bridging VLM multimodal fusion with physical, explainable reasoning is novel.",
+            "priority_rationale": "Combines faithfulness and reasoning in a human-centered framework, crucial for trustworthy assistant systems.",
+            "evidence_ids": [
+              "2612.28074v1"
+            ]
+          },
+          {
+            "question": "Can joint diffusion generation of maps and front-view videos improve downstream driving behavior understanding and planning?",
+            "hypothesis": "Simultaneous map-video generation aligned structurally supports enhanced policies integrating scene layout and visual cues for planning.",
+            "method": "Train JUMEAU-style diffusion models and evaluate impact on policy learning and anomaly detection tasks.",
+            "datasets": "Urban driving datasets (e.g., nuScenes, WOMD-Reasoning augmented with maps).",
+            "baselines": "Separate map and image generation methods, standard video generation.",
+            "metrics": "Planning success, scene understanding accuracy, synthesized data quality metrics (FID, consistency).",
+            "compute": "High GPU training for diffusion models; large data storage.",
+            "risk": "Joint generation complexity may hinder model scalability; effect on actual driving policy uncertain.",
+            "novelty_check": "Joint multimodal map-video synthesis for behavior understanding is new.",
+            "priority_rationale": "Links multimodal generation advances to utilities in autonomous driving cognition and planning.",
+            "evidence_ids": [
+              "2612.29057v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0200352,
+        "status": "completed",
+        "estimated_cost_usd": 0.0042348,
+        "prompt_tokens": 4523,
+        "completion_tokens": 1516
+      }
     }
   },
   "zotero": {
@@ -11230,9 +11482,29 @@
         "2612.25570": {
           "status": "created",
           "item_key": "HA2QK8JC"
+        },
+        "2612.28003": {
+          "status": "created",
+          "item_key": "BNCHAX86"
+        },
+        "2612.28074": {
+          "status": "created",
+          "item_key": "RSZZS4X4"
+        },
+        "2612.28461": {
+          "status": "created",
+          "item_key": "FBHFFF2E"
+        },
+        "2612.29057": {
+          "status": "created",
+          "item_key": "NR4FACRC"
+        },
+        "2612.29249": {
+          "status": "created",
+          "item_key": "ITNBTDMT"
         }
       },
-      "not_before": 1797533286.9030058
+      "not_before": 1797618854.84034
     }
   }
 }
