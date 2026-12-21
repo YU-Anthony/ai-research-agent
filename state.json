@@ -868,6 +868,26 @@
     "2612.26204": {
       "reported_at": "2026-12-19T18:00:16.404128+00:00",
       "version": "2612.26204v1"
+    },
+    "2612.31264": {
+      "reported_at": "2026-12-21T21:55:26.377050+00:00",
+      "version": "2612.31264v1"
+    },
+    "2612.30211": {
+      "reported_at": "2026-12-21T21:55:26.377050+00:00",
+      "version": "2612.30211v1"
+    },
+    "2612.29987": {
+      "reported_at": "2026-12-21T21:55:26.377050+00:00",
+      "version": "2612.29987v1"
+    },
+    "2612.29683": {
+      "reported_at": "2026-12-21T21:55:26.377050+00:00",
+      "version": "2612.29683v1"
+    },
+    "2612.29621": {
+      "reported_at": "2026-12-21T21:55:26.377050+00:00",
+      "version": "2612.29621v1"
     }
   },
   "requests": {
@@ -1129,6 +1149,13 @@
       "estimated_cost_usd": 0.0019732,
       "prompt_tokens": 1653,
       "completion_tokens": 820
+    },
+    "actions-50908300445": {
+      "ceiling_usd": 0.0195,
+      "status": "completed",
+      "estimated_cost_usd": 0.0040948,
+      "prompt_tokens": 4113,
+      "completion_tokens": 1531
     }
   },
   "papers": {
@@ -5447,6 +5474,137 @@
       "url": "https://arxiv.org/abs/2612.28003v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-18T18:33:32.880484+00:00"
+    },
+    "2612.31264": {
+      "id": "2612.31264v1",
+      "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+      "abstract": "Video-language reasoning requires understanding how visual content evolves over time. Yet such changes may arise from camera motion, target-object dynamics, or both, making their physical source ambiguous. We identify a recurring failure mode in current video-language models (VLMs), termed motion-source misattribution, where observed changes are attributed to the wrong physical source. Our empirical analysis shows that motion judgments are not reliably bound to the queried target, source information is recoverable but not reliably source-selective, and camera and object evidence interact non-additively when both motions co-occur. These findings reveal a clear gap, as encoding motion cues does not guarantee organizing them by physical source. To address this gap, we propose MoSDeR (Motion-Source Decomposition and Reasoning), which structures temporal evidence into query-conditioned camera and object factors. MoSDeR first binds motion evidence to the queried entity, then routes the two factors into the native reasoning pathway, and finally composes them non-exclusively under concurrent motion. To evaluate motion-source attribution across diverse conditions, we curate a unified target-level benchmark spanning egocentric and allocentric settings, indoor interactions, autonomous-driving scenes, and diverse camera-object motion configurations. Across three VLMs, MoSDeR exceeds the runner-up in Overall accuracy by 3.64% on our benchmark and 6.75% on OmniVCHall on average, indicating consistent attribution gains and broader downstream benefits.",
+      "authors": [
+        "Yao Fu",
+        "Kanglei Zhou",
+        "Ziyi Chang",
+        "Liyuan Wang"
+      ],
+      "published": "2026-12-18T18:16:21Z",
+      "updated": "2026-12-18T18:16:21Z",
+      "url": "https://arxiv.org/abs/2612.31264v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218782+00:00"
+    },
+    "2612.30332": {
+      "id": "2612.30332v1",
+      "title": "Towards Faithful Benchmarking for On-the-Fly Category Discovery: Semantic Preservation, Online Dynamics and Temporal Auditability",
+      "abstract": "On-the-Fly Category Discovery (OCD) requires models to recognize known classes while discovering novel categories from a continuously arriving test stream. However, existing protocols largely inherit Hungarian-style evaluation from NCD and GCD, treating pre-established known-class outputs and newly created novel clusters as equally permutation-invariant. Such post-hoc relabeling can reinterpret committed known-class decisions, weaken penalties for known-novel routing errors, and conceal failures at the discovery boundary. Moreover, endpoint-only scores overlook the sequential nature of OCD. We therefore propose an AAUC-based online evaluation protocol that preserves known-class output identities, restricts Hungarian matching to anonymous novel clusters, penalizes missed and false discoveries through union-based evaluation, and measures performance throughout the stream using AAUC-H. A paired re-evaluation of six representative methods on seven benchmarks substantially changes their rankings and exposes boundary collapse, category fragmentation, excessive merging, and online degradation overlooked by conventional metrics. To further mitigate concerns about test-category overlap with vision-language pretraining data, we construct BYD-NEV-OCD-2023, a fine-grained dataset comprising vehicle categories introduced after the release of widely used pretrained backbones and curated through automated filtering, deduplication, and multi-round manual verification. Together, our protocol and benchmark provide a more faithful and reliable foundation for evaluating OCD.",
+      "authors": [
+        "Bohan Zhang",
+        "Ceteng Fu",
+        "Weidong Tang",
+        "Zhixiang Chi",
+        "Yang Wang",
+        "Yanan Wu"
+      ],
+      "published": "2026-12-18T09:02:56Z",
+      "updated": "2026-12-18T09:02:56Z",
+      "url": "https://arxiv.org/abs/2612.30332v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218827+00:00"
+    },
+    "2612.30211": {
+      "id": "2612.30211v1",
+      "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+      "abstract": "Vision-Language-Action (VLA) models have emerged as a promising paradigm in trajectory planning for end-to-end autonomous driving, with post-training playing a key role in correcting planning failures. However, its effectiveness is constrained by substantial computational overhead and the high cost of collecting additional long-tail failure data. To address these challenges, we propose R$^2$-VLA, the first framework for efficient trajectory optimization through Representation Repair on intermediate VLA features. It leverages failure cases solely from existing training data while keeping the vision-language model (VLM) and action head completely frozen. Specifically, we first develop a Contrastive Repair Consolidation (CRC) module to construct a bank of repair operators that capture shared patterns across scenes. These operators are derived from feature shifts obtained by contrasting the base VLA's failed trajectory predictions with corresponding ground-truth trajectories, using solely the existing training set. We then introduce Repair-Preview Routing (RPR), a lightweight routing network that selects an appropriate repair operator based on scene observations and trajectory previews. The selected operator is applied to the VLM representation, which is subsequently fed into the action head to generate the final trajectory. Extensive experiments on NAVSIM demonstrate that R$^2$-VLA boosts PDMS from 90.48 to 92.76 and ePDMS from 86.30 to 91.04, achieving an average gain of 47.9 points across 1,251 failure scenarios without fine-tuning either the VLM or the action head.",
+      "authors": [
+        "Tian Zhang",
+        "Jiachun Shi",
+        "Hongrui Ye",
+        "Yusen Wang",
+        "Zengmao Wang",
+        "Qingping Zheng",
+        "Kaixuan Zhou",
+        "Chen Zhao",
+        "Yu Wu",
+        "Yadong Shao",
+        "Honglin Li",
+        "Rui Huang",
+        "Tao Chen"
+      ],
+      "published": "2026-12-18T07:25:35Z",
+      "updated": "2026-12-18T07:25:35Z",
+      "url": "https://arxiv.org/abs/2612.30211v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218870+00:00"
+    },
+    "2612.30137": {
+      "id": "2612.30137v1",
+      "title": "Seeing the Channel Beyond Position: Attitude-Aware Large Multimodal Model-Assisted Channel Estimation for UAV Communications",
+      "abstract": "Accurate channel estimation is crucial for low-altitude communications, where three-dimensional uncrewed aerial vehicle (UAV) mobility alters propagation geometry and conventional pilot measurements cannot directly reveal environmental interactions such as reflection and blockage. To address these challenges, we propose an attitude-aware large multimodal model (LMM)-assisted channel estimation framework (AA-LMM-CE) that jointly exploits visual sensing data, inertial measurement unit (IMU) measurements, and pilot observations to capture contextual channel information. Specifically, we adopt visual channel parameters (VCPs), comprising UAV positions, scatterer indices, and reflection-point locations, as an intermediate representation. Based on coarse pilot-based estimates of geometric channel parameters (GCPs), we design customized prompts incorporating environmental information to guide the LMM in inferring propagation geometry from visual sensing data. The predicted VCPs are used to recompute path angles and delays, thereby refining the propagation geometry. Furthermore, we propose a pilot-assisted attitude-aware channel reconstruction (AA-CR) module to mitigate attitude estimation errors caused by IMU measurement noise and sensor biases. This module integrates lightweight network-based attitude correction with complex path gain estimation, leveraging pilot observations to refine IMU attitude estimates and construct corrected array responses. This design mitigates attitude-induced array response mismatch and improves full space-frequency domain channel reconstruction accuracy. Simulation results demonstrate that the proposed framework achieves high channel estimation accuracy with limited pilot observations and exhibits robustness and adaptability across different scatterer layouts and antenna configurations.",
+      "authors": [
+        "Jiayang Wan",
+        "Yafei Wang",
+        "Jiawei Zhuang",
+        "Zheng Lin",
+        "Wenjin Wang",
+        "Shi Jin",
+        "Tony Q. S. Quek"
+      ],
+      "published": "2026-12-18T06:29:10Z",
+      "updated": "2026-12-18T06:29:10Z",
+      "url": "https://arxiv.org/abs/2612.30137v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218897+00:00"
+    },
+    "2612.29987": {
+      "id": "2612.29987v1",
+      "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
+      "abstract": "Retrieval-augmented generation (RAG) has recently been introduced to enhance the reasoning ability of vision-language models (VLMs) for autonomous driving (AD) by incorporating external driving knowledge. However, existing RAG-based AD systems typically perform retrieval indiscriminately, assuming that external knowledge is always beneficial. This assumption does not always hold. RAG can be redundant in simple scenarios and may even introduce misleading information when retrieval is imperfect, leading to extra latency and hallucinated reasoning. To address this limitation, we propose ARDrive, a RAG-aware driving framework that formulates retrieval usage as a learnable, context-dependent decision rather than a fixed inference procedure. ARDrive introduces a learnable [RAG] token as a dynamic retrieval gate and trains it through a two-stage RAG-aware pipeline. First, supervised fine-tuning (SFT) establishes initial retrieval awareness using performance-gain-driven pseudo labels generated by comparing RAG and No-RAG reasoning outcomes with an LLM-based semantic scorer. Second, RAG-aware reinforcement learning (RL) further refines the retrieval policy by directly optimizing the trade-off between reasoning accuracy and retrieval cost. Experiments on public AD benchmarks show that ARDrive reduces reasoning latency by 14% and RAG activation by 34%, while improving driving reasoning performance over conventional always-RAG baselines.",
+      "authors": [
+        "Xiaohan Zhang",
+        "Qihao Peng",
+        "Lun Luo",
+        "Wangping Xu",
+        "Mingxia Chen",
+        "Maochun Luo",
+        "Lizhe Liu",
+        "Si-Yuan Cao",
+        "Hui-liang Shen",
+        "Sheng Yang"
+      ],
+      "published": "2026-12-18T03:47:33Z",
+      "updated": "2026-12-18T03:47:33Z",
+      "url": "https://arxiv.org/abs/2612.29987v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218926+00:00"
+    },
+    "2612.29683": {
+      "id": "2612.29683v1",
+      "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+      "abstract": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's interpretation of contextual information, manipulating this information can induce contextually inappropriate tool invocations (tool hijacking). In agentic autonomous driving, untrusted environmental information (e.g., text on roadside displays) can manipulate driving agents into invoking safety-critical tools. In this work, we investigate tool hijacking in autonomous driving through indirect prompt injection, whereby adversarial environmental information induces contextually unjustified driving actions. To facilitate our investigation, we introduce DriveInject, a benchmark comprising 5,988 cases spanning 7 driving actions. In DriveInject, we pair adversarial messages with genuine counterparts to jointly assess security and operational utility. Using our benchmark, we evaluate the effectiveness of tool hijacking in autonomous driving with eight language models in the textual setting, with further evaluation of selected models in visual and closed-loop settings. Our results reveal susceptibility to tool hijacking across all eight models, with textual attack success rates of 12.8-33.9% among the five models evaluated on the full benchmark. In closed-loop experiments in CARLA, 49-55% of episodes with tool hijacking result in targeted driving actions. Our two proposed mitigation techniques, reasoning-based mitigation and adapter-based fine-tuning, improve security in textual cases. However, persistent vulnerabilities in closed-loop driving highlight the need for system-level safeguards beyond agent-level mitigations.",
+      "authors": [
+        "Fozle Rabbi Shafi",
+        "Mahdieh Safarzadehvahed",
+        "M. Anwar Hossain",
+        "Mohammad Zulkernine"
+      ],
+      "published": "2026-12-17T21:21:42Z",
+      "updated": "2026-12-17T21:21:42Z",
+      "url": "https://arxiv.org/abs/2612.29683v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218950+00:00"
+    },
+    "2612.29621": {
+      "id": "2612.29621v1",
+      "title": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
+      "abstract": "NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs with minimal concept annotations, but ground each concept with a single prototype, which is limiting when a concept has several realisations, or modes, unknown a priori. We formalise a NeSy data-generation process with multiple latent modes per concept and propose Mode-Aware PrOtotypical NeuroSymbolic AI for Concept Learning (MOSAIC), which discovers anonymous modes from concept-level annotations alone using infinite mixtures and couples them with any NeSy reasoner. We derive its embedding update and prove that optimal mode-aware predictors ground the concepts and recover their modes up to a permutation, that query-to-prototype distances identify these predictors up to Euclidean transformations, and that mode-blind predictors instead remain mode-entangled even under full concept supervision. Empirically, MOSAIC improves concept grounding over existing RS mitigation strategies on the new Omniglot-EvenOdd benchmark and on the real-world, high-stakes autonomous driving BDD-OIA task.",
+      "authors": [
+        "Luca Andolfi",
+        "Lolézio Viora Marquet",
+        "Eleonora Giunchiglia"
+      ],
+      "published": "2026-12-17T20:19:31Z",
+      "updated": "2026-12-17T20:19:31Z",
+      "url": "https://arxiv.org/abs/2612.29621v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-21T21:55:27.218971+00:00"
     }
   },
   "history": {
@@ -10769,6 +10927,147 @@
       "papers": [],
       "synthesis": {},
       "usage": {}
+    },
+    "actions-50908300445": {
+      "created_at": "2026-12-21T21:55:26.377050+00:00",
+      "papers": [
+        {
+          "id": "2612.31264v1",
+          "contribution": "Identifies motion-source misattribution in video-language models and proposes MoSDeR to decompose and reason about motion sources, improving attribution accuracy, including in autonomous-driving scenes.",
+          "limitation": "Focus is on motion-source attribution; does not explicitly address comprehensive driving behavior understanding or explanations.",
+          "gap": "Integration of motion-source attribution into broader driving behavior understanding and explanation frameworks is unexplored."
+        },
+        {
+          "id": "2612.30211v1",
+          "contribution": "Introduces R2-VLA for efficient trajectory optimization via representation repair without fine-tuning base VLA model, enhancing planning in autonomous driving using existing training data.",
+          "limitation": "Relies on existing training data for repair operators; effectiveness on unseen scenarios or diverse multimodal inputs not specified.",
+          "gap": "Extension to incorporate multimodal inputs or explainability in repaired trajectories is not discussed."
+        },
+        {
+          "id": "2612.29987v1",
+          "contribution": "Proposes ARDrive, a retrieval-augmented generation framework with a dynamic retrieval gate that improves reasoning accuracy and latency for vision-language autonomous driving models by context-dependent retrieval.",
+          "limitation": "Assumes availability of external driving knowledge; managing erroneous retrievals relies on learned gating but risks remain in complex scenarios.",
+          "gap": "Faithful, grounded explanations for retrieval decisions and driving reasoning remain unexplored."
+        },
+        {
+          "id": "2612.29683v1",
+          "contribution": "Analyzes security risks of tool hijacking via indirect prompt injection in autonomous driving agents and introduces DriveInject benchmark to evaluate and mitigate such attacks.",
+          "limitation": "Mitigation methods improve textual security but vulnerable closed-loop driving remains, indicating partial coverage of real-world risks.",
+          "gap": "Robust, explainable, human-centered defense strategies against adversarial prompt injections in multimodal driving contexts are lacking."
+        },
+        {
+          "id": "2612.29621v1",
+          "contribution": "Proposes MOSAIC, a mode-aware prototypical neuro-symbolic AI approach improving concept learning by discovering multiple concept modes, with applications including autonomous driving tasks.",
+          "limitation": "Concept learning demonstrated on specific benchmarks; integration with multimodal driving behavior data and reasoning explanations is unaddressed.",
+          "gap": "Bridging mode-aware concept grounding with explainable driving behavior understanding and decision reasoning needs exploration."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal autonomous driving benefits from specialized modular reasoning, e.g., motion-source decomposition or representation repair, enhancing robustness and accuracy.",
+            "uncertainty": "Effectiveness of modular methods across diverse unseen scenarios and integration with explanation frameworks is underexplored.",
+            "evidence_ids": [
+              "2612.31264v1",
+              "2612.30211v1"
+            ]
+          },
+          {
+            "finding": "Dynamic, context-aware mechanisms (e.g., ARDrive's retrieval gating) improve driving reasoning efficiency and accuracy by selectively using external knowledge.",
+            "uncertainty": "Balance between retrieval benefits and risks of hallucination or error propagation remains challenging.",
+            "evidence_ids": [
+              "2612.29987v1"
+            ]
+          },
+          {
+            "finding": "Security vulnerabilities stemming from untrusted environmental inputs in agentic autonomous driving expose new attack surfaces needing mitigation.",
+            "uncertainty": "Complete mitigation remains elusive particularly in closed-loop driving settings, requiring more advanced safeguards.",
+            "evidence_ids": [
+              "2612.29683v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "MoSDeR (2612.31264v1) structures temporal motion evidence for driving scenes, while R2-VLA (2612.30211v1) optimizes trajectories via representation repair; both target robustness but at different model stages.",
+            "limitation": "Neither explicitly integrates explainable reasoning or human-centered driver-state understanding, a limitation in interpretability and user trust.",
+            "evidence_ids": [
+              "2612.31264v1",
+              "2612.30211v1"
+            ]
+          },
+          {
+            "comparison": "ARDrive (2612.29987v1) learns when to retrieve external knowledge dynamically, contrasting fixed retrieval in traditional RAG AD approaches, improving efficiency and preventing misleading info.",
+            "limitation": "Does not fully address explainability of retrieval decisions, a gap for user-centered trust in driving assistants.",
+            "evidence_ids": [
+              "2612.29987v1"
+            ]
+          },
+          {
+            "comparison": "MOSAIC (2612.29621v1) focuses on neuro-symbolic concept learning with mode-awareness improving concept grounding, complementing deep learning-heavy approaches like R2-VLA and MoSDeR.",
+            "limitation": "Application to multimodal driving reasoning and faithful driving explanation remains future work.",
+            "evidence_ids": [
+              "2612.29621v1",
+              "2612.30211v1",
+              "2612.31264v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can motion-source attribution improve multimodal understanding and explainable reasoning of driving behavior?",
+            "hypothesis": "Incorporating motion-source decomposition into multimodal driving models enhances behavior prediction fidelity and grounded explanations.",
+            "method": "Integrate MoSDeR with multimodal VLAs; evaluate on WMOD-Reasoning; generate causal, human-interpretable explanations.",
+            "datasets": "WMOD-Reasoning, MoSDeR benchmark datasets; autonomous-driving video-language datasets.",
+            "baselines": "Standard VLA, MoSDeR without multimodal integration.",
+            "metrics": "Attribution accuracy, behavior prediction accuracy, explanation faithfulness metrics.",
+            "compute": "Moderate GPU (e.g., 1-2 A100), standard training time, 3 seeds.",
+            "risk": "Attribution gains may not translate to reasoning improvement; explanation metrics lack standardization.",
+            "novelty_check": "Novel in coupling explicit motion-source decomposition with explainable multimodal driving reasoning.",
+            "priority_rationale": "High impact on trustworthy autonomous driving behavior understanding.",
+            "evidence_ids": [
+              "2612.31264v1"
+            ]
+          },
+          {
+            "question": "Does selective retrieval gating reduce hallucinated reasoning and improve driver-assist model responsiveness?",
+            "hypothesis": "Learnable retrieval gating in RAG frameworks reduces unnecessary retrieval and hallucination, enhancing realtime driving reasoning.",
+            "method": "Implement and refine ARDrive's dual-stage gating on an autonomous driving VLM; assess retrieval frequency, latency, and accuracy.",
+            "datasets": "Public AD benchmarks used by ARDrive; ideally WMOD-Reasoning for challenge.",
+            "baselines": "Always-RAG models, models without retrieval gating.",
+            "metrics": "Retrieval activation rate, reasoning latency, driving decision accuracy, hallucination rate.",
+            "compute": "Moderate GPU; reinforcement learning training phase; multiple seeds for stability.",
+            "risk": "Risk of gating disabling helpful retrievals in critical scenarios.",
+            "novelty_check": "Extends dynamic retrieval gating concepts to AD driving reasoning with human-centered latency focus.",
+            "priority_rationale": "Improves practical deployment efficiency and trustworthiness of AD assistants.",
+            "evidence_ids": [
+              "2612.29987v1"
+            ]
+          },
+          {
+            "question": "Can mode-aware concept grounding increase robustness and explainability in driver-state and assistant modeling?",
+            "hypothesis": "MOSAIC's multiple-mode concept grounding improves neuro-symbolic concept learning robustness and supports interpretable driver-state representations.",
+            "method": "Adapt MOSAIC to driver-state multimodal data; evaluate concept grounding accuracy and explanation clarity.",
+            "datasets": "BDD-OIA autonomous driving dataset, potentially extended with driver-state data.",
+            "baselines": "Mode-blind prototypical NeSy predictors, unimodal concept models.",
+            "metrics": "Concept grounding accuracy, interpretability scores, downstream assistant task performance.",
+            "compute": "Moderate GPU, few training epochs, multiple seeds for consistency.",
+            "risk": "Concept modes may not align clearly with human-interpretable driver states.",
+            "novelty_check": "Novel application of mode-aware neuro-symbolic AI in driver-state modeling and explanation.",
+            "priority_rationale": "Enables human-centered assistant explanations and robust concept understanding.",
+            "evidence_ids": [
+              "2612.29621v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0195,
+        "status": "completed",
+        "estimated_cost_usd": 0.0040948,
+        "prompt_tokens": 4113,
+        "completion_tokens": 1531
+      }
     }
   },
   "zotero": {
@@ -11615,9 +11914,29 @@
         "2612.26204": {
           "status": "created",
           "item_key": "ASXAZV4I"
+        },
+        "2612.29621": {
+          "status": "created",
+          "item_key": "69RECQQP"
+        },
+        "2612.29683": {
+          "status": "created",
+          "item_key": "QFFMUQTJ"
+        },
+        "2612.29987": {
+          "status": "created",
+          "item_key": "AIM4UIQR"
+        },
+        "2612.30211": {
+          "status": "created",
+          "item_key": "55SXVK5T"
+        },
+        "2612.31264": {
+          "status": "created",
+          "item_key": "4SAMUIVB"
         }
       },
-      "not_before": 1797703241.942001
+      "not_before": 1797890176.0766509
     }
   }
 }

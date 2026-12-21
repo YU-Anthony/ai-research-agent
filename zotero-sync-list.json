@@ -1521,6 +1521,41 @@
         "url": "https://arxiv.org/abs/2612.29249",
         "zotero_item_key": "ITNBTDMT",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.29621",
+        "title": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
+        "url": "https://arxiv.org/abs/2612.29621",
+        "zotero_item_key": "69RECQQP",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.29683",
+        "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.29683",
+        "zotero_item_key": "QFFMUQTJ",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.29987",
+        "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.29987",
+        "zotero_item_key": "AIM4UIQR",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.30211",
+        "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+        "url": "https://arxiv.org/abs/2612.30211",
+        "zotero_item_key": "55SXVK5T",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.31264",
+        "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+        "url": "https://arxiv.org/abs/2612.31264",
+        "zotero_item_key": "4SAMUIVB",
+        "status": "created"
       }
     ]
   }
