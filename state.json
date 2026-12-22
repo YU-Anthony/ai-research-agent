@@ -888,6 +888,26 @@
     "2612.29621": {
       "reported_at": "2026-12-21T21:55:26.377050+00:00",
       "version": "2612.29621v1"
+    },
+    "2612.34715": {
+      "reported_at": "2026-12-22T20:07:31.954432+00:00",
+      "version": "2612.34715v1"
+    },
+    "2612.34399": {
+      "reported_at": "2026-12-22T20:07:31.954432+00:00",
+      "version": "2612.34399v1"
+    },
+    "2612.31971": {
+      "reported_at": "2026-12-22T20:07:31.954432+00:00",
+      "version": "2612.31971v1"
+    },
+    "2612.32028": {
+      "reported_at": "2026-12-22T20:07:31.954432+00:00",
+      "version": "2612.32028v1"
+    },
+    "2612.31697": {
+      "reported_at": "2026-12-22T20:07:31.954432+00:00",
+      "version": "2612.31697v1"
     }
   },
   "requests": {
@@ -1156,6 +1176,13 @@
       "estimated_cost_usd": 0.0040948,
       "prompt_tokens": 4113,
       "completion_tokens": 1531
+    },
+    "actions-51157257446": {
+      "ceiling_usd": 0.0226816,
+      "status": "completed",
+      "estimated_cost_usd": 0.005151200000000001,
+      "prompt_tokens": 6014,
+      "completion_tokens": 1716
     }
   },
   "papers": {
@@ -5507,7 +5534,7 @@
       "updated": "2026-12-18T09:02:56Z",
       "url": "https://arxiv.org/abs/2612.30332v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-21T21:55:27.218827+00:00"
+      "retrieved_at": "2026-12-22T20:07:32.932942+00:00"
     },
     "2612.30211": {
       "id": "2612.30211v1",
@@ -5551,7 +5578,7 @@
       "updated": "2026-12-18T06:29:10Z",
       "url": "https://arxiv.org/abs/2612.30137v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-21T21:55:27.218897+00:00"
+      "retrieved_at": "2026-12-22T20:07:32.933013+00:00"
     },
     "2612.29987": {
       "id": "2612.29987v1",
@@ -5605,6 +5632,168 @@
       "url": "https://arxiv.org/abs/2612.29621v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-21T21:55:27.218971+00:00"
+    },
+    "2612.34715": {
+      "id": "2612.34715v1",
+      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "abstract": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful. Our study covers a broad range of WMs, including generative, like Cosmos Predict and Vista, and representation-predictive models, such as VJEPA-2. In our experiments, where we predict whether a safety critical scenario will occur or not using only pre-event observations on the Nexar dashcam dataset, we show that predictive features contributed by WMs improve safety assessment across all evaluated WM-VLM pairings. This benefit also transfers beyond the training dataset to unseen datasets. Our exploration of the design space to combine VLMs and WMs revealed that a simple latent-token concatenation achieves performance comparable to image-space conditioning and supports natural-language safety explanations. WM features improve F1 by 5.2-24.3 percentage points over matched VLM-only baselines across all nine WM-VLM pairings. Cosmos Predict + Qwen3-2B improves F1 over Qwen3-2B alone by up to 15.1 percentage points across three unseen datasets without target-dataset fine-tuning. These findings highlight the value of combining semantic reasoning and learned prediction for anticipatory driving safety.",
+      "authors": [
+        "Han Qi",
+        "Wenhao Ding",
+        "Shuhong Zheng",
+        "Chaowei Xiao",
+        "Xinshuo Weng",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Heng Yang",
+        "Sushant Veer"
+      ],
+      "published": "2026-12-21T12:57:26Z",
+      "updated": "2026-12-21T12:57:26Z",
+      "url": "https://arxiv.org/abs/2612.34715v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932624+00:00"
+    },
+    "2612.34621": {
+      "id": "2612.34621v1",
+      "title": "LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry",
+      "abstract": "Vertical drift, the growth of pitch and height errors with travelled distance, is a well-known weakness of LiDAR odometry on road vehicles. Several open-source pipelines rotate the KITTI beams upward by a hard-coded 0.205 deg, but how this intrinsic calibration constant is obtained, how it affects the odometry and whether other sensors require one have not been explained. For spinning multi-beam LiDARs, we show that it compensates an effective elevation offset common to all beams. An offset of 0.05 deg to 0.2 deg bends flat ground into a shallow cone in every scan, which scan-to-map registration converts into a pitch drift of 17 to 35 deg/km per degree of offset. We present LEVEL, a plug-in that removes the offset from the input of an unmodified odometry and determines it at two levels: a sensor value, estimated from the ground cone without poses, inertial data or ground truth, together with tests that detect when it cannot be estimated or is unreliable, and a host value, which refines the sensor value for a given odometry with two runs on one reference sequence. Calibrated on one sequence per sensor, LEVEL recovers the KITTI constant to within 0.006 deg and reduces the mean pitch drift of KISS-ICP and GenZ-ICP from 5.31 and 5.39 to 0.21 and 0.27 deg/km. On 26 test sequences of the Odyssey dataset (128-beam Ouster), for which no correction had been published, the drift falls from 3.10 and 3.33 to 0.26 and 0.38 deg/km and the height error by factors of 9.0 and 13.3; on a Boreas-RT test drive (128-beam Velodyne) the height error falls by factors of 10.8 and 2.0. Four further scan-to-map pipelines follow the same drift law on KITTI. The route dependence of the drift-free value, about 0.01 deg, bounds the accuracy of a constant correction.",
+      "authors": [
+        "Lingtong Zhong"
+      ],
+      "published": "2026-12-21T12:07:06Z",
+      "updated": "2026-12-21T12:07:06Z",
+      "url": "https://arxiv.org/abs/2612.34621v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932675+00:00"
+    },
+    "2612.34399": {
+      "id": "2612.34399v1",
+      "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+      "abstract": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes. With this system, we gather 4481 pairs of clean and degraded driving clips, labelled by large-capacity VLMs through a pipeline aligned with human annotation, which constitute our \\textbf{MEIGA} dataset, covering 10 driving tasks ranging from object existence to hazard detection. Using MEIGA, we benchmark 16 VLMs, from small models to large-capacity ones, and show that all of them degrade on corrupted inputs. Finally, we show that small VLMs finetuned on MEIGA match or surpass large VLMs, and that training on a mixture of clean, synthetic and real degraded data yields the best results on degraded clips. Code and dataset at https://cidautai.github.io/MEIGA.",
+      "authors": [
+        "Daniel Feijoo",
+        "Paula Garrido-Mellado",
+        "Marcelo Sanchez",
+        "Alvaro Garcia",
+        "Marcos V. Conde"
+      ],
+      "published": "2026-12-21T09:41:37Z",
+      "updated": "2026-12-21T09:41:37Z",
+      "url": "https://arxiv.org/abs/2612.34399v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932703+00:00"
+    },
+    "2612.34170": {
+      "id": "2612.34170v1",
+      "title": "A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues",
+      "abstract": "Federated learning (FL) enables mobile clients to train a shared model while keeping raw data local. Static clients with stable connectivity can return their updates on time. As clients move, changes in network topology and wireless connectivity can interrupt update delivery, and new environments can change what clients observe. Existing surveys cover communication efficiency, data heterogeneity, and privacy preservation, but few use client mobility as the organizing principle. This survey analyzes how mobility affects client participation, local data distributions, and privacy-preserving mechanisms, and shows that these effects are interrelated. Repeated upload failures under short contact times can leave the affected clients' data underrepresented in training. This bias stems from participation, not from changes in local data. The same failures can leave too few recovery shares for secure aggregation and worsen the privacy-utility trade-off of differential privacy. These findings lead to a mobility-centered taxonomy of methods for participation management, adaptation to data heterogeneity and distribution shifts, and privacy preservation. For each category, the survey assesses whether the methods' assumptions hold as clients move, and for participation management, it compares the mobility models and datasets used in evaluation. Applications in vehicular networks, unmanned aerial vehicle systems, low Earth orbit satellite networks, and mobile robotics illustrate how distinct mobility patterns shape communication opportunities and local observations. Finally, open issues are discussed, from spatial intelligence, evolving multimodal foundation models, and embodied agents to cross-domain trust and public benchmarks.",
+      "authors": [
+        "Xing Chang",
+        "Mohammad S. Obaidat",
+        "Muhammad Khurram Khan",
+        "Kapal Dev",
+        "Kai Han",
+        "Abderrahim Benslimane",
+        "Jiangtian Nie",
+        "Arumugam Nallanathan",
+        "Nuocheng Yang",
+        "Theodoros A. Tsiftsis",
+        "Marie Siew"
+      ],
+      "published": "2026-12-21T07:02:44Z",
+      "updated": "2026-12-21T07:02:44Z",
+      "url": "https://arxiv.org/abs/2612.34170v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932738+00:00"
+    },
+    "2612.33580": {
+      "id": "2612.33580v1",
+      "title": "Control Safety-driven Fast Neural Architecture Search",
+      "abstract": "A racing car estimates its distance to the left wall, the width of the track and its heading from one laser scan. If the three neural networks that produce these estimates must share a fixed memory budget, which one should be largest? The controller may be particularly sensitive to a heading error, yet the accuracy of a proposed heading network will be known only after training. We explain how Spectral-Perturbation Neural Architecture Search (SP-NAS) uses this observation to narrow the search for perception networks in a cyber-physical system. We derive a local sensitivity measure from the feedback dynamics and use it to rank the quantities to be estimated. When assigning target sizes, we use parameter count as a proxy for the prediction accuracy we expect after sufficient training. We show when this heuristic agrees with minimizing a weighted prediction error and why the two can give different allocations. Within the resulting size limits, we train candidate networks briefly and rank them by how closely the simulated vehicle follows the centerline. We then retrain the selected architectures with a longer schedule. Across five budgets and six held-out F1TENTH circuits, the mean cross-track root mean square error fell by $13.6\\%$ to $25.1\\%$ relative to a joint search constrained only by the total budget and by $13.1\\%$ to $29.5\\%$ relative to hand-designed networks. Worked examples explain how the timing, bias and correlation of perception errors affect the choice of an allocation.",
+      "authors": [
+        "Tingan Zhu",
+        "Mier Li",
+        "Prateek Ganguli",
+        "Samarjit Chakraborty"
+      ],
+      "published": "2026-12-20T19:21:42Z",
+      "updated": "2026-12-20T19:21:42Z",
+      "url": "https://arxiv.org/abs/2612.33580v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932764+00:00"
+    },
+    "2612.32028": {
+      "id": "2612.32028v1",
+      "title": "PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials",
+      "abstract": "End-to-end autonomous driving has made substantial progress in routine scenarios, yet reliable decision-making in challenging long-tail scenarios remains difficult. Addressing this challenge requires policies to understand how surrounding traffic participants constrain ego motion across space and time. Inspired by the relationships among sources, potentials, and gradients in physical fields, we propose PhiDrive, a vision-language-action framework that learns traffic risk potentials before learning driving actions. Each traffic participant is modeled as a moving source of an anisotropic scalar potential, whose orientation, spatial extent, and strength are determined by its state and geometry. Temporal propagation and multi-source superposition combine these local contributions into a shared risk potential landscape. Potential values describe the spatial distribution of traffic influence, while negative gradients indicate directions of local potential decrease. To incorporate this structure into driving representations, we jointly supervise the adaptation of pretrained visual memory using potential values, spatial derivatives, and source attributes before trajectory learning. A conditional flow expert then integrates the adapted visual memory with explicit field memory to learn driving from expert trajectories, followed by Risk-GRPO policy refinement using driving rewards. PhiDrive achieves 92.84 PDMS with NAVSIM v1 evaluation and 86.29 EPDMS using v2 metrics. Stratified analysis further shows pronounced gains on difficult scenes: on 1,298 baseline-defined difficult scenes, mean PDMS improves by 86.2% before reward refinement. Risk potentials thus provide a unified, physics-inspired representation connecting traffic geometry, visual representation learning, and driving behavior.",
+      "authors": [
+        "Yilong Qiu",
+        "Jianhao Pan",
+        " Wangkun",
+        " Mo",
+        "Yifan Wang",
+        "Shuo Bao",
+        "Yan Liben",
+        "Xinzhou Wang",
+        "Fuchun Sun"
+      ],
+      "published": "2026-12-19T06:57:09Z",
+      "updated": "2026-12-19T06:57:09Z",
+      "url": "https://arxiv.org/abs/2612.32028v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932812+00:00"
+    },
+    "2612.31971": {
+      "id": "2612.31971v1",
+      "title": "Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF",
+      "abstract": "Reasoning is expected to help vision-language-action (VLA) models drive in out-of-distribution (OOD) situations. However, recent works challenge this expectation, showing that reasoning tokens bear little causal relationship to the predicted actions. This raises the question of how reasoning VLAs act in extreme driving cases and OOD situations. This work provides a systematic view of the problem. Our analysis shows that reasoning carries real information, but it is systematically \\emph{ignored} during trajectory production in normal driving. In most driving scenes the vehicle only needs to go straight ahead, so the models learn to produce their final straight driving action without the need of reading the reasoning tokens. In OOD and extreme driving situations, the reasoning tokens become significantly more relevant to the trajectory, yet they continue to be ignored. This combination is the root cause of the weak causal relationship between reasoning and action. We propose a method, named Reasoning Enforcement (REnF), that strengthens the influence of the reasoning tokens during trajectory sampling. One important observation is that in extreme driving and OOD situations, the reasoning model is also more likely to hallucinate. To limit the consequences of hallucinated reasoning in these cases, we propose the VLA Trajectory Scorer (VLATS), a scorer trained on NavSIM with trajectories from the VLAs and from REnF. It detects the trajectories, obtained through reasoning, that would cause accidents with other objects or leave the map. Together, REnF and VLATS achieve 15\\% to 35\\% improvement on OOD settings and hard driving cases.",
+      "authors": [
+        "Anh Dung Dinh",
+        "Vuong Sy Thang",
+        "Nguyen Ngoc Viet",
+        "Flora D. Salim"
+      ],
+      "published": "2026-12-19T05:41:01Z",
+      "updated": "2026-12-19T05:41:01Z",
+      "url": "https://arxiv.org/abs/2612.31971v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932839+00:00"
+    },
+    "2612.31697": {
+      "id": "2612.31697v1",
+      "title": "Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty",
+      "abstract": "Safe decision-making under uncertain agent behaviour requires an ego agent to account for surrounding agents with latent behavioural modes and diverse future evolutions. This paper proposes a decision-making framework that integrates a hybrid Markov decision process with model predictive control, and preserves uncertainty over current surrounding agent modes by treating posterior-supported behavioural hypotheses as distinct roots for scenario generation. Recursive Bayesian inference maintains posterior mode probabilities and mode-conditioned Gaussian state estimates, which provide the initial conditions for scenario generation. Unlike approaches that commit to a single mode or collapse multiple hypotheses into a mixed prediction, the proposed framework propagates these roots into plausible future behavioural and motion evolutions and reduces them to a compact scenario set for chance-constrained ego agent decision-making. The framework is evaluated in autonomous driving through a controlled cut-in simulation and 212 naturalistic cut-in replays from the highD dataset. The results show that the framework retains plausible behavioural alternatives during surrounding agent mode transitions and supports context-dependent ego agent decisions through multimodal scenario prediction.",
+      "authors": [
+        "Siyuan Li",
+        "Chengyuan Liu",
+        "Xuefang Li",
+        "Wen-Hua Chen"
+      ],
+      "published": "2026-12-18T21:56:39Z",
+      "updated": "2026-12-18T21:56:39Z",
+      "url": "https://arxiv.org/abs/2612.31697v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932866+00:00"
+    },
+    "2612.31463": {
+      "id": "2612.31463v1",
+      "title": "A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics",
+      "abstract": "The growing use of L2+ driver assistance systems has raised concerns about system performance and driver supervision during crashes. Limited access to vehicle data makes it difficult to reconstruct human-machine interactions before impact. This study presents a structured dataset of 326 real-world assisted-driving crashes collected from dashcam videos shared on social media. To our knowledge, this is the first crash dataset to provide vehicle motion time series and driver assistance status extracted directly from vehicle displays and aligned to first impact. Object detection and optical character recognition (OCR) methods were used to extract speed, driving mode and pedal states frame by frame. Speed readings came directly from the vehicle display without estimation from video footage. A large multimodal model extracted 15 scene semantics fields. The dataset contains 24,269 frame-level records, including automatic emergency braking status for 80 cases. Two researchers independently verified all records. The dataset supports risk modelling, human-machine interaction analysis and crash reconstruction validation.",
+      "authors": [
+        "Yijun Zhang",
+        "Hui Zhang",
+        "James Haworth",
+        "Zhenfeng Ma",
+        "Zhen Gu",
+        "Yitai Cheng",
+        "Kai Tian"
+      ],
+      "published": "2026-12-18T17:12:17Z",
+      "updated": "2026-12-18T17:12:17Z",
+      "url": "https://arxiv.org/abs/2612.31463v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-22T20:07:32.932917+00:00"
     }
   },
   "history": {
@@ -11068,6 +11257,144 @@
         "prompt_tokens": 4113,
         "completion_tokens": 1531
       }
+    },
+    "actions-51157257446": {
+      "created_at": "2026-12-22T20:07:31.954432+00:00",
+      "papers": [
+        {
+          "id": "2612.34715v1",
+          "contribution": "Combines vision-language models (VLMs) and world models (WMs) for improved driving risk anticipation, showing WM features boost F1 by 5.2-24.3 points over VLM-only baselines and improve generalization to unseen datasets.",
+          "limitation": "Study focuses on Nexar dashcam dataset and a limited set of WM-VLM pairings; applicability to broader scenarios and full autonomy stacks is unclear.",
+          "gap": "Needs exploration of integrating these models in real-time driving and assessing impact on downstream driving decisions beyond safety scenario prediction."
+        },
+        {
+          "id": "2612.34399v1",
+          "contribution": "Introduces MEIGA dataset with paired clean and degraded camera data for autonomous driving; benchmarks 16 vision-language models (VLMs) showing all degrade with corrupted inputs; fine-tuning small VLMs on MEIGA surpasses larger models on degraded data.",
+          "limitation": "Focus on camera degradations limits direct relevance to multimodal sensor fusion; results primarily cover perception robustness, less so on decision-making or behavior understanding.",
+          "gap": "Extension to multimodal inputs and integration with downstream driving tasks needed to fully assess robustness in behavior understanding and reasoning."
+        },
+        {
+          "id": "2612.31971v1",
+          "contribution": "Analyzes reasoning tokens' causal role in vision-language-action models for driving, revealing they are ignored in normal driving but vital in out-of-distribution (OOD) situations. Proposes REnF to enforce reasoning use and VLATS to detect hallucinated reasoning-driven trajectories, improving OOD performance by 15-35%.",
+          "limitation": "Evaluation is on simulated datasets (NavSIM), so real-world transferability and impact on real driving safety is tentative.",
+          "gap": "Further work needed to validate reasoning enforcement and trajectory scoring in diverse, real-world driving behavior and multimodal inputs."
+        },
+        {
+          "id": "2612.32028v1",
+          "contribution": "Presents PhiDrive, a physics-inspired framework modeling traffic participants as anisotropic scalar potential sources; learns risk potential landscapes linking traffic geometry, visual representations, and driving behavior, showing large improvements especially in difficult scenes.",
+          "limitation": "Primarily evaluated on NAVSIM simulation; real-world validation and incorporation of multimodal sensor inputs not addressed.",
+          "gap": "Integrating PhiDrive's risk potentials with actual multimodal sensor data and real autonomous driving scenarios is a future direction."
+        },
+        {
+          "id": "2612.31697v1",
+          "contribution": "Proposes scenario generation in decision-making under latent-agent uncertainty via hybrid MDP and MPC, propagating multiple behavioral modes with Bayesian inference to support multimodal scenario prediction. Validated on cut-in simulations and naturalistic driving data from highD dataset.",
+          "limitation": "Evaluation focuses on cut-in scenarios; generalization to broader driving behaviors and multimodal sensor fusion contexts is uncertain.",
+          "gap": "Expanding framework to integrate multimodal perception and richer behavioral modes in diverse traffic scenarios is a research opportunity."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Integration of semantic reasoning with predictive world models enhances anticipatory driving risk assessment.",
+            "uncertainty": "The extent to which such integration improves downstream control inputs and real-time safety remains to be fully validated.",
+            "evidence_ids": [
+              "2612.34715v1"
+            ]
+          },
+          {
+            "finding": "Vision-language models show sensitivity to camera input degradation; finetuning with real degraded data improves robustness notably.",
+            "uncertainty": "Applicability to multimodal inputs and actual driving decisions under degradation is not fully explored.",
+            "evidence_ids": [
+              "2612.34399v1"
+            ]
+          },
+          {
+            "finding": "Enforcing utilization of reasoning tokens enhances performance in out-of-distribution and extreme driving scenarios in VLAs.",
+            "uncertainty": "Reliance on simulated datasets and potential hallucinated reasoning tokens pose challenges for real-world deployment.",
+            "evidence_ids": [
+              "2612.31971v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "Both 2612.34715v1 and 2612.31971v1 stress improving reasoning and prediction in driving via vision-language and world or reasoning models, but the former combines VLMs with WMs for risk anticipation, while the latter focuses on enforcing reasoning token influence to improve action prediction under OOD.",
+            "limitation": "2612.34715v1 emphasizes anticipatory risk assessment, with less focus on action causality; 2612.31971v1 focuses on reasoning token usage but evaluated mostly in simulation.",
+            "evidence_ids": [
+              "2612.34715v1",
+              "2612.31971v1"
+            ]
+          },
+          {
+            "comparison": "2612.32028v1 and 2612.31697v1 both incorporate physics-inspired or probabilistic reasoning for driving behavior understanding, with PhiDrive modeling spatial risk potentials and the scenario generation approach modeling latent agent modes using MPC.",
+            "limitation": "Both evaluated primarily in simulation settings; integration with real multimodal sensor data and visual-language models is an open challenge.",
+            "evidence_ids": [
+              "2612.32028v1",
+              "2612.31697v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Does integrating world model predictive features with vision-language reasoning improve real-time risk-aware driving behavior in multimodal input scenarios?",
+            "hypothesis": "Combining WMs with VLMs enhances risk anticipation and downstream driving safety metrics over VLMs alone under multimodal perception.",
+            "method": "Extend 2612.34715v1 approach by integrating multimodal sensor inputs; evaluate risk anticipation and driving outcomes in closed-loop simulation.",
+            "datasets": "Nexar, highD, and MEIGA datasets (2612.34399v1) for degraded inputs.",
+            "baselines": "VLM-only and WM-only models.",
+            "metrics": "F1 for risk detection, driving safety scores, out-of-distribution robustness.",
+            "compute": "Moderate GPU for model training and inference, multiple seeds for stability.",
+            "risk": "Complex integration may not translate to improved closed-loop driving performance.",
+            "novelty_check": "Novel in combining WM-VLM for multimodal driving behavior understanding with downstream tasks, extends prior static evaluations.",
+            "priority_rationale": "High significance in bridging perception and behavior with explainable predictions.",
+            "evidence_ids": [
+              "2612.34715v1",
+              "2612.34399v1",
+              "2612.32028v1"
+            ]
+          },
+          {
+            "question": "Can reinforcement of reasoning token usage via REnF improve robustness and explainability of vision-language driving agents under real-world distribution shifts?",
+            "hypothesis": "Enforcing reasoning token influence and scoring reasoning-driven trajectories improves OOD and extreme scenario driving robustness and explanation faithfulness.",
+            "method": "Apply REnF and VLATS from 2612.31971v1 on real-world datasets like MEIGA and crash data from 2612.31463v1, comparing action causality and safety metrics.",
+            "datasets": "NavSIM for baseline; MEIGA and driver assistance crash dataset for real-world cases.",
+            "baselines": "Standard VLA models without reasoning enforcement.",
+            "metrics": "Trajectory accuracy, causal influence measures, safety-critical event rates.",
+            "compute": "Moderate compute; additional annotation may be required for evaluation.",
+            "risk": "Hallucinated reasoning in real data may introduce errors; complex annotations needed.",
+            "novelty_check": "Builds on recent insights into reasoning token causality; extends simulation results to real data.",
+            "priority_rationale": "Addresses human-centered explainable autonomous driving in OOD contexts.",
+            "evidence_ids": [
+              "2612.31971v1",
+              "2612.34399v1",
+              "2612.31463v1"
+            ]
+          },
+          {
+            "question": "Can physics-inspired risk potential representations from PhiDrive be integrated with multimodal perception and scenario generation to improve explainable driving safety in complex interactions?",
+            "hypothesis": "Unified physics-based potentials combined with multimodal inputs and multi-hypothesis scenarios yield better driving behavior understanding and safer decisions.",
+            "method": "Combine PhiDrive (2612.32028v1) potentials with scenario generation framework (2612.31697v1) using vision-language and sensor modalities.",
+            "datasets": "NAVSIM and highD datasets.",
+            "baselines": "PhiDrive only, scenario generation only.",
+            "metrics": "PDMS/EPDMS, scenario prediction accuracy, decision safety metrics.",
+            "compute": "Higher compute due to integration of methods and modalities.",
+            "risk": "Complexity may hinder real-time deployment; integration challenges.",
+            "novelty_check": "Integrates physics-formalism with multi-hypothesis probabilistic planning and multimodal perception.",
+            "priority_rationale": "Addresses multimodal driving behavior understanding and explainable reasoning jointly.",
+            "evidence_ids": [
+              "2612.32028v1",
+              "2612.31697v1",
+              "2612.34399v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0226816,
+        "status": "completed",
+        "estimated_cost_usd": 0.005151200000000001,
+        "prompt_tokens": 6014,
+        "completion_tokens": 1716
+      }
     }
   },
   "zotero": {
@@ -11934,9 +12261,29 @@
         "2612.31264": {
           "status": "created",
           "item_key": "4SAMUIVB"
+        },
+        "2612.31697": {
+          "status": "created",
+          "item_key": "TZNAWXJG"
+        },
+        "2612.31971": {
+          "status": "created",
+          "item_key": "R9IURP72"
+        },
+        "2612.32028": {
+          "status": "created",
+          "item_key": "MV5PR3C2"
+        },
+        "2612.34399": {
+          "status": "created",
+          "item_key": "HQTIUU53"
+        },
+        "2612.34715": {
+          "status": "created",
+          "item_key": "4V5J42P3"
         }
       },
-      "not_before": 1797890176.0766509
+      "not_before": 1797970103.0793998
     }
   }
 }

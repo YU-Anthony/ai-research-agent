@@ -1556,6 +1556,41 @@
         "url": "https://arxiv.org/abs/2612.31264",
         "zotero_item_key": "4SAMUIVB",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.31697",
+        "title": "Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty",
+        "url": "https://arxiv.org/abs/2612.31697",
+        "zotero_item_key": "TZNAWXJG",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.31971",
+        "title": "Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF",
+        "url": "https://arxiv.org/abs/2612.31971",
+        "zotero_item_key": "R9IURP72",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.32028",
+        "title": "PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials",
+        "url": "https://arxiv.org/abs/2612.32028",
+        "zotero_item_key": "MV5PR3C2",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.34399",
+        "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+        "url": "https://arxiv.org/abs/2612.34399",
+        "zotero_item_key": "HQTIUU53",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.34715",
+        "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+        "url": "https://arxiv.org/abs/2612.34715",
+        "zotero_item_key": "4V5J42P3",
+        "status": "created"
       }
     ]
   }
