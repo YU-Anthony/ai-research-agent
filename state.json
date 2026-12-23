@@ -908,6 +908,30 @@
     "2612.31697": {
       "reported_at": "2026-12-22T20:07:31.954432+00:00",
       "version": "2612.31697v1"
+    },
+    "2612.37446": {
+      "reported_at": "2026-12-23T19:45:33.860461+00:00",
+      "version": "2612.37446v1"
+    },
+    "2612.36909": {
+      "reported_at": "2026-12-23T19:45:33.860461+00:00",
+      "version": "2612.36909v1"
+    },
+    "2612.35707": {
+      "reported_at": "2026-12-23T19:45:33.860461+00:00",
+      "version": "2612.35707v1"
+    },
+    "2612.31463": {
+      "reported_at": "2026-12-23T19:45:33.860461+00:00",
+      "version": "2612.31463v1"
+    },
+    "2612.30332": {
+      "reported_at": "2026-12-23T19:45:33.860461+00:00",
+      "version": "2612.30332v1"
+    },
+    "2612.30137": {
+      "reported_at": "2026-12-23T19:45:33.860461+00:00",
+      "version": "2612.30137v1"
     }
   },
   "requests": {
@@ -1183,6 +1207,13 @@
       "estimated_cost_usd": 0.005151200000000001,
       "prompt_tokens": 6014,
       "completion_tokens": 1716
+    },
+    "actions-51422322680": {
+      "ceiling_usd": 0.022110400000000002,
+      "status": "completed",
+      "estimated_cost_usd": 0.0049056,
+      "prompt_tokens": 5728,
+      "completion_tokens": 1634
     }
   },
   "papers": {
@@ -5534,7 +5565,7 @@
       "updated": "2026-12-18T09:02:56Z",
       "url": "https://arxiv.org/abs/2612.30332v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-22T20:07:32.932942+00:00"
+      "retrieved_at": "2026-12-23T19:45:34.880315+00:00"
     },
     "2612.30211": {
       "id": "2612.30211v1",
@@ -5578,7 +5609,7 @@
       "updated": "2026-12-18T06:29:10Z",
       "url": "https://arxiv.org/abs/2612.30137v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-22T20:07:32.933013+00:00"
+      "retrieved_at": "2026-12-23T19:45:34.880407+00:00"
     },
     "2612.29987": {
       "id": "2612.29987v1",
@@ -5665,7 +5696,7 @@
       "updated": "2026-12-21T12:07:06Z",
       "url": "https://arxiv.org/abs/2612.34621v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-22T20:07:32.932675+00:00"
+      "retrieved_at": "2026-12-23T19:45:34.879955+00:00"
     },
     "2612.34399": {
       "id": "2612.34399v1",
@@ -5705,7 +5736,7 @@
       "updated": "2026-12-21T07:02:44Z",
       "url": "https://arxiv.org/abs/2612.34170v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-22T20:07:32.932738+00:00"
+      "retrieved_at": "2026-12-23T19:45:34.880045+00:00"
     },
     "2612.33580": {
       "id": "2612.33580v1",
@@ -5721,7 +5752,7 @@
       "updated": "2026-12-20T19:21:42Z",
       "url": "https://arxiv.org/abs/2612.33580v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-22T20:07:32.932764+00:00"
+      "retrieved_at": "2026-12-23T19:45:34.880083+00:00"
     },
     "2612.32028": {
       "id": "2612.32028v1",
@@ -5793,7 +5824,72 @@
       "updated": "2026-12-18T17:12:17Z",
       "url": "https://arxiv.org/abs/2612.31463v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-22T20:07:32.932917+00:00"
+      "retrieved_at": "2026-12-23T19:45:34.880277+00:00"
+    },
+    "2612.37446": {
+      "id": "2612.37446v1",
+      "title": "Multimodal Unstructured Drive (MUDrive)",
+      "abstract": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine. MUDrive provides synchronized data from multiple RGB cameras, LiDAR, GPS, and IMU sensors across hundreds of long-horizon driving sequences spanning seven distinct off-road biomes, including forests, deserts, snow, and savannah environments. Each sequence features continuous changes in weather and lighting, enabling the study of temporal distribution shift and delayed terrain-induced failures. In addition to environmental diversity, MUDrive includes sequence-level annotations for collision events, terrain-induced immobilization, and weather-associated sensor blockages, supporting research in risk-aware planning and robustness evaluation. By combining long-duration temporal coverage, multimodal sensing, and procedurally generated terrain diversity, MUDrive provides a benchmark designed for systematic evaluation of learning-based autonomous driving models in unstructured, safety-critical environments. MUDrive is available at https://doi.org/10.21227/6vyn-cg61.",
+      "authors": [
+        "Tim Ross",
+        "Julia Boone",
+        "Yagiz Doner",
+        "Fatemeh Afghah"
+      ],
+      "published": "2026-12-22T16:43:53Z",
+      "updated": "2026-12-22T16:43:53Z",
+      "url": "https://arxiv.org/abs/2612.37446v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-23T19:45:34.879724+00:00"
+    },
+    "2612.37316": {
+      "id": "2612.37316v1",
+      "title": "MERCUR: GNSS-denied UAV Network Simulator with Decentralized Time Synchronization & Doppler Effect",
+      "abstract": "Unmaned Aerial Vehicle (UAV) networks have numerous civil and military applications, but their wireless communication stacks pose challenges that often differ from conventional wireless networks such as long links, high mobility, and aerial propagation effects. In many Flying Ad-hoc NETwork (FANET) scenarios, the use of Time Division Multiple Access (TDMA) is well suited for reasons similar to those in cellular or satellite systems; however, some UAV networks face additional constraints, notably the need for fully decentralized operation with symmetric node roles and time synchronization without external references such as Global Navigation Satellite System (GNSS), especially in GNSS-denied scenarios. Designing such complex systems typically follows an iterative process in which protocols are specified, simulated, and then validated experimentally. Yet most existing simulators do not provide sufficient support for a suitable combination of TDMA framing, inter-node clock desynchronization, realistic Air-to-Air (A2A) and Air-to-Ground (A2G) channels, Doppler effects, or other related features. To address these limitations, we introduce the simulator MERCUR, Mobility-aware Environment for Resilient Cooperative UAV timing Reference, a network simulator for decentralized TDMA-based UAV networks. We compare its design and capabilities with respect to existing tools, and describe its main modules. We demonstrate its use through known time-synchronization protocols, which are highly sensitive to timing inaccuracies, in both static or mobility scenarios.",
+      "authors": [
+        "Corentin Gautier",
+        "Cedric Adjih",
+        "Eric Todeschini",
+        "Emmanuel Baccelli"
+      ],
+      "published": "2026-12-22T15:38:51Z",
+      "updated": "2026-12-22T15:38:51Z",
+      "url": "https://arxiv.org/abs/2612.37316v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-23T19:45:34.879784+00:00"
+    },
+    "2612.36909": {
+      "id": "2612.36909v1",
+      "title": "Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation",
+      "abstract": "Recent driving vision-language-action models (VLAs) are trained to predict explicit spatiotemporal information about their surroundings. However, our analysis reveals that this knowledge does not always translate into safe actions. For example, in roughly one-third of Qwen-Drive's NAVSIM navtest collisions, its planned trajectory intersects its own forecasts of surrounding vehicles. This suggests that the VLA's scene representation contains collision-relevant information that its action expert does not reliably act on. We demonstrate this knowing-doing gap for two recent VLAs with different types of spatiotemporal knowledge, namely Qwen-Drive and DriveVLA-W0. To address the gap, we introduce RAWD (Reweighted Attention With self-Distillation). During training, a teacher network increases the action expert's attention to hazard tokens identified by the model itself. A student learns to reproduce this behavior, so that the model can be deployed without additional inference cost. On NAVSIM navtest, RAWD reduces collisions by 29% for Qwen-Drive and 27% for DriveVLA-W0, while reducing time-to-collision violations by 25% and 19% respectively. In contrast, plain trajectory-imitation fine-tuning on the same data reduces neither. The gains transfer zero-shot to nuReasoning, reducing agent collisions by 13% and 8%, and to closed-loop evaluation on held-out AlpaSim PAI-AV scenes, reducing time-to-collision infractions by 7% and 10%. Additionally, supervision based on ground-truth perception yields smaller collision reductions than supervision guided by the model's explicit spatiotemporal knowledge. Project page: https://gergi.tech/rawd",
+      "authors": [
+        "Shamoun Gergi",
+        "Truls Nyberg",
+        "Yunus Emre Sahin",
+        "Olov Andersson"
+      ],
+      "published": "2026-12-22T12:25:39Z",
+      "updated": "2026-12-22T12:25:39Z",
+      "url": "https://arxiv.org/abs/2612.36909v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-23T19:45:34.879827+00:00"
+    },
+    "2612.35707": {
+      "id": "2612.35707v1",
+      "title": "RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs",
+      "abstract": "Vision-language-action (VLA) models offer a promising paradigm for autonomous driving, but their high inference latency hinders real-time deployment on edge devices. A 10 Hz planner allows 100 ms per step, yet Alpamayo-R1 takes 172 ms on an H100 GPU even with FlashDrive, a state-of-the-art acceleration pipeline. Existing driving VLAs perform context-agnostic computation, processing all camera views at every step regardless of relevance. Our key insight is that the amount and spatial distribution of visual information needed for accurate planning vary across driving contexts, creating an opportunity for inference optimization. We present RT-Glance, a lightweight framework that adapts VLA reasoning computation to driving context. Unlike existing acceleration techniques, RT-Glance determines where computation is needed before processing new frames. It projects a corridor along the model's previous trajectory into each camera, encodes only cameras that see it, and refreshes tokens ranked highest by a learned scorer. Other tokens retain their previous representations, allowing the model to maintain a view of the whole scene. To prevent incorrect plans from persisting without correction, RT-Glance bounds every token's age and refreshes the whole scene at low speed. We evaluate RT-Glance on three Alpamayo models (2B to 10B parameters) across server and edge GPUs. On an H100, it runs Alpamayo-R1 and Alpamayo 1.5 in about 81 ms per step, meeting the 100 ms deadline in 99% of steps. This is a 2.1x speedup over FlashDrive without accuracy degradation on either model. On a Jetson AGX Thor, it accelerates Alpamayo 2 Edge by 2.7x with no accuracy loss. These results show that driving context provides a new, complementary dimension for VLA inference optimization, improving the latency-accuracy trade-off for real-time deployment on resource-constrained edge devices.",
+      "authors": [
+        "Bimal Thapa Magar",
+        "Dawei Chen",
+        "Yingcong Li",
+        "Qingzhao Zhang",
+        "Liangkai Liu"
+      ],
+      "published": "2026-12-21T19:26:09Z",
+      "updated": "2026-12-21T19:26:09Z",
+      "url": "https://arxiv.org/abs/2612.35707v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-23T19:45:34.879873+00:00"
     }
   },
   "history": {
@@ -11395,6 +11491,154 @@
         "prompt_tokens": 6014,
         "completion_tokens": 1716
       }
+    },
+    "actions-51422322680": {
+      "created_at": "2026-12-23T19:45:33.860461+00:00",
+      "papers": [
+        {
+          "id": "2612.37446v1",
+          "contribution": "Introduces MUDrive, a large-scale synthetic multimodal dataset with RGB, LiDAR, GPS, and IMU for off-road autonomous driving over diverse biomes with annotations for collision, terrain immobilization, and sensor blockages.",
+          "limitation": "Synthetic data may not capture all real-world off-road complexities; transferability to real environments is uncertain.",
+          "gap": "Lacks validation on real-world off-road data and downstream model performance evaluation using MUDrive."
+        },
+        {
+          "id": "2612.36909v1",
+          "contribution": "Identifies the \"knowing-doing\" gap in driving VLAs where scene knowledge fails to guide safe actions. Proposes RAWD attention-guided distillation improving collision rates and time-to-collision metrics across datasets.",
+          "limitation": "Focuses on spatiotemporal attention within VLAs; generalization to other multimodal inputs or explanation measures is unclear.",
+          "gap": "Needs exploration of integrating multimodal behavior understanding with interpretable driving explanations and causal reasoning."
+        },
+        {
+          "id": "2612.35707v1",
+          "contribution": "Presents RT-Glance, a context-aware adaptive reasoning framework that dynamically focuses VLA computation on relevant camera views, achieving 2-2.7x speedups on edge and server GPUs without accuracy loss.",
+          "limitation": "Evaluations focus on latency and accuracy; effects on driving behavior understanding and explanation capability are not detailed.",
+          "gap": "Does not explicitly address how adaptive inference affects model explainability or behavior interpretation in multimodal driving contexts."
+        },
+        {
+          "id": "2612.31463v1",
+          "contribution": "Provides a large real-world crash dataset of 326 assisted-driving crashes with vehicle motion, driver assistance status from vehicle displays, and detailed scene semantics extracted via multimodal models and OCR.",
+          "limitation": "Dataset limited to L2+ assistance crashes shared on social media; possible biases in crash scenarios and limited information on driver state.",
+          "gap": "Opportunity to connect vehicle data with multimodal scene semantics for behavior understanding and human-machine interaction analysis."
+        },
+        {
+          "id": "2612.30332v1",
+          "contribution": "Proposes a faithful online evaluation protocol for On-the-Fly Category Discovery (OCD), preserving known-class outputs and tracking online dynamics, revealing failures hidden by conventional metrics.",
+          "limitation": "Focus on OCD evaluation metrics and clustering; direct application to driving behavior or explainable reasoning is indirect.",
+          "gap": "Potential to adapt faithful sequential evaluation for online driving behavior understanding and temporally consistent explanation verification."
+        },
+        {
+          "id": "2612.30137v1",
+          "contribution": "Introduces an attitude-aware large multimodal model-assisted UAV communication channel estimation framework using visual, inertial, and pilot data, refining channel geometry and compensating attitude errors.",
+          "limitation": "Focus is on UAV communications and channel estimation rather than driving behavior or reasoning.",
+          "gap": "Provides insights on integrating multimodal sensing with model-assisted reasoning that could inspire driving perception and explanation systems."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal sensing integration is key for advancing autonomous driving, combining vision, LiDAR, IMU, and temporal annotations for robust model training and evaluation.",
+            "uncertainty": "Generality to real-world environments and model adaptation to diverse terrain and scenarios needs further validation.",
+            "evidence_ids": [
+              "2612.37446v1",
+              "2612.31463v1"
+            ]
+          },
+          {
+            "finding": "Adaptive and efficient inference via context-aware mechanisms optimizes driving VLAs, balancing latency and accuracy for real-time edge deployment.",
+            "uncertainty": "Impact on interpretability and behavior explanation remains to be explored.",
+            "evidence_ids": [
+              "2612.35707v1"
+            ]
+          },
+          {
+            "finding": "Bridging the gap between model knowledge and action execution enhances driving safety, indicating room for improved attention mechanisms and distillation techniques.",
+            "uncertainty": "Transfer to multimodal, cross-domain driving scenarios and integration with explanation methods is open.",
+            "evidence_ids": [
+              "2612.36909v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "MUDrive provides a synthetic off-road dataset (2612.37446v1) vs real-world crash data in 2612.31463v1; both aid behavior understanding but differ in data origin and scope.",
+            "limitation": "Synthetic data's ecological validity vs limited real crash scenario variety must be weighed.",
+            "evidence_ids": [
+              "2612.37446v1",
+              "2612.31463v1"
+            ]
+          },
+          {
+            "comparison": "RAWD attention-guided distillation (2612.36909v1) targets improved collision avoidance in VLAs, while RT-Glance (2612.35707v1) optimizes VLA inference latency via context-awareness.",
+            "limitation": "RAWD focuses on safety behavior improvement, RT-Glance on computational efficiency; integration of both remains unexplored.",
+            "evidence_ids": [
+              "2612.36909v1",
+              "2612.35707v1"
+            ]
+          },
+          {
+            "comparison": "2612.30332v1 introduces faithful online evaluation protocols for category discovery, which contrasts with conventional static evaluations prevalent in driving datasets and VLAs.",
+            "limitation": "While advancing evaluation methodology, direct applications to explainable driving reasoning require adaptation.",
+            "evidence_ids": [
+              "2612.30332v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can MUDrive's multimodal synthetic data improve multimodal VLAs' behavior understanding and risk-aware planning?",
+            "hypothesis": "Training VLAs on MUDrive's diverse synthetic data enhances off-road behavior prediction and robustness versus current datasets.",
+            "method": "Train state-of-the-art multimodal VLAs on MUDrive, evaluate on off-road tasks for collision and terrain failure prediction.",
+            "datasets": "MUDrive, supplemented with real off-road datasets for comparison.",
+            "baselines": "VLAs trained on traditional urban datasets.",
+            "metrics": "Collision rate, terrain-induced failure rate, temporal prediction accuracy.",
+            "compute": "High GPU compute for training VLAs on large synthetic data; moderate for evaluation.",
+            "risk": "Synthetic data may not generalize; simulation-to-real gap may limit improvements.",
+            "novelty_check": "MUDrive uniquely combines off-road multimodal sensing; leveraging it for behavior understanding is novel.",
+            "priority_rationale": "Addresses underexplored off-road driving with multimodal data, with high practical relevance.",
+            "evidence_ids": [
+              "2612.37446v1",
+              "2612.36909v1"
+            ]
+          },
+          {
+            "question": "How does adaptive inference with RT-Glance affect multimodal VLA explanation and behavior interpretability?",
+            "hypothesis": "Context-aware token refresh preserves accuracy without loss of explanation fidelity compared to full inference.",
+            "method": "Apply RT-Glance to VLAs with embedded explanation modules; compare explanation quality and latency versus baseline.",
+            "datasets": "Alpamayo, NAVSIM, nuReasoning datasets.",
+            "baselines": "Full-vs-adaptive inference models without RT-Glance.",
+            "metrics": "Explanation fidelity, latency, driving accuracy, collision reduction.",
+            "compute": "Moderate computational cost on edge devices; requires GPU for training and evaluation.",
+            "risk": "Adaptive inference might degrade explanation consistency.",
+            "novelty_check": "Combining adaptive inference with explanation evaluation is novel in driving VLAs.",
+            "priority_rationale": "Improves deployment feasibility and trustworthiness on edge devices.",
+            "evidence_ids": [
+              "2612.35707v1",
+              "2612.36909v1"
+            ]
+          },
+          {
+            "question": "Can real-world crash dataset multimodal semantics enhance human-centric driving behavior understanding and supervised driving assistant design?",
+            "hypothesis": "Multimodal scene and vehicle data from 2612.31463v1 enable improved driver-state analysis and intervention proposal.",
+            "method": "Use crash dataset to train models for driver state detection and risk prediction; design supervisory feedback systems.",
+            "datasets": "2612.31463v1 crash dataset plus conventional driving datasets.",
+            "baselines": "Driver behavior models without explicit crash multimodal semantics.",
+            "metrics": "Crash prediction accuracy, intervention effectiveness, driver attention measures.",
+            "compute": "Moderate compute for model training and simulation.",
+            "risk": "Dataset bias from social media sources; limited driver-state diversity.",
+            "novelty_check": "Explicit integration of crash multimodal semantics with driver assistance is novel.",
+            "priority_rationale": "Directly links multimodal data to human-centered safety improvements.",
+            "evidence_ids": [
+              "2612.31463v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.022110400000000002,
+        "status": "completed",
+        "estimated_cost_usd": 0.0049056,
+        "prompt_tokens": 5728,
+        "completion_tokens": 1634
+      }
     }
   },
   "zotero": {
@@ -12281,9 +12525,33 @@
         "2612.34715": {
           "status": "created",
           "item_key": "4V5J42P3"
+        },
+        "2612.30137": {
+          "status": "created",
+          "item_key": "W7E5XZUF"
+        },
+        "2612.30332": {
+          "status": "created",
+          "item_key": "WTIK72W9"
+        },
+        "2612.31463": {
+          "status": "created",
+          "item_key": "2IA8XNJ8"
+        },
+        "2612.35707": {
+          "status": "created",
+          "item_key": "6U24RQNN"
+        },
+        "2612.36909": {
+          "status": "created",
+          "item_key": "DRAV23BI"
+        },
+        "2612.37446": {
+          "status": "created",
+          "item_key": "MS44AF2K"
         }
       },
-      "not_before": 1797970103.0793998
+      "not_before": 1798055178.4269116
     }
   }
 }

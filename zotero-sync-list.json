@@ -1544,6 +1544,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.30137",
+        "title": "Seeing the Channel Beyond Position: Attitude-Aware Large Multimodal Model-Assisted Channel Estimation for UAV Communications",
+        "url": "https://arxiv.org/abs/2612.30137",
+        "zotero_item_key": "W7E5XZUF",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.30211",
         "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
         "url": "https://arxiv.org/abs/2612.30211",
@@ -1551,10 +1558,24 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.30332",
+        "title": "Towards Faithful Benchmarking for On-the-Fly Category Discovery: Semantic Preservation, Online Dynamics and Temporal Auditability",
+        "url": "https://arxiv.org/abs/2612.30332",
+        "zotero_item_key": "WTIK72W9",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.31264",
         "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
         "url": "https://arxiv.org/abs/2612.31264",
         "zotero_item_key": "4SAMUIVB",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.31463",
+        "title": "A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics",
+        "url": "https://arxiv.org/abs/2612.31463",
+        "zotero_item_key": "2IA8XNJ8",
         "status": "created"
       },
       {
@@ -1590,6 +1611,27 @@
         "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
         "url": "https://arxiv.org/abs/2612.34715",
         "zotero_item_key": "4V5J42P3",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.35707",
+        "title": "RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs",
+        "url": "https://arxiv.org/abs/2612.35707",
+        "zotero_item_key": "6U24RQNN",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.36909",
+        "title": "Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation",
+        "url": "https://arxiv.org/abs/2612.36909",
+        "zotero_item_key": "DRAV23BI",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.37446",
+        "title": "Multimodal Unstructured Drive (MUDrive)",
+        "url": "https://arxiv.org/abs/2612.37446",
+        "zotero_item_key": "MS44AF2K",
         "status": "created"
       }
     ]
