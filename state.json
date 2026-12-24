@@ -932,6 +932,26 @@
     "2612.30137": {
       "reported_at": "2026-12-23T19:45:33.860461+00:00",
       "version": "2612.30137v1"
+    },
+    "2612.38559": {
+      "reported_at": "2026-12-24T19:44:39.220651+00:00",
+      "version": "2612.38559v1"
+    },
+    "2612.38396": {
+      "reported_at": "2026-12-24T19:44:39.220651+00:00",
+      "version": "2612.38396v1"
+    },
+    "2612.38325": {
+      "reported_at": "2026-12-24T19:44:39.220651+00:00",
+      "version": "2612.38325v1"
+    },
+    "2612.37891": {
+      "reported_at": "2026-12-24T19:44:39.220651+00:00",
+      "version": "2612.37891v1"
+    },
+    "2612.38773": {
+      "reported_at": "2026-12-24T19:44:39.220651+00:00",
+      "version": "2612.38773v1"
     }
   },
   "requests": {
@@ -1214,6 +1234,13 @@
       "estimated_cost_usd": 0.0049056,
       "prompt_tokens": 5728,
       "completion_tokens": 1634
+    },
+    "actions-51655173311": {
+      "ceiling_usd": 0.0225456,
+      "status": "completed",
+      "estimated_cost_usd": 0.004618,
+      "prompt_tokens": 6057,
+      "completion_tokens": 1372
     }
   },
   "papers": {
@@ -5696,7 +5723,7 @@
       "updated": "2026-12-21T12:07:06Z",
       "url": "https://arxiv.org/abs/2612.34621v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-23T19:45:34.879955+00:00"
+      "retrieved_at": "2026-12-24T19:44:40.966132+00:00"
     },
     "2612.34399": {
       "id": "2612.34399v1",
@@ -5736,7 +5763,7 @@
       "updated": "2026-12-21T07:02:44Z",
       "url": "https://arxiv.org/abs/2612.34170v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-23T19:45:34.880045+00:00"
+      "retrieved_at": "2026-12-24T19:44:40.966195+00:00"
     },
     "2612.33580": {
       "id": "2612.33580v1",
@@ -5752,7 +5779,7 @@
       "updated": "2026-12-20T19:21:42Z",
       "url": "https://arxiv.org/abs/2612.33580v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-23T19:45:34.880083+00:00"
+      "retrieved_at": "2026-12-24T19:44:40.966220+00:00"
     },
     "2612.32028": {
       "id": "2612.32028v1",
@@ -5856,7 +5883,7 @@
       "updated": "2026-12-22T15:38:51Z",
       "url": "https://arxiv.org/abs/2612.37316v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-23T19:45:34.879784+00:00"
+      "retrieved_at": "2026-12-24T19:44:40.966009+00:00"
     },
     "2612.36909": {
       "id": "2612.36909v1",
@@ -5890,6 +5917,126 @@
       "url": "https://arxiv.org/abs/2612.35707v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-23T19:45:34.879873+00:00"
+    },
+    "2612.39537": {
+      "id": "2612.39537v1",
+      "title": "Multimodal Strategic Classification Under Asymmetric Costs",
+      "abstract": "Modern screening and valuation systems, such as used-vehicle appraisal and rental pricing, combine modalities with severely asymmetric manipulation costs. Rewriting descriptions is nearly free, whereas falsifying verified platform histories or imagery remains prohibitively expensive. In mixed populations of honest and strategic users, empirical risk minimization can leave classifiers vulnerable to manipulation. Strategically robust linear classifiers must increasingly downweight low-cost modalities, potentially sacrificing accuracy on honest users. Adversarially trained neural networks can also remain vulnerable when local gradient search misses distant, low-cost manipulations. We prove that when low-cost modalities are freely manipulable and high-cost ones are immutable, the Bayes-optimal rule is an anchor-gated conjunction coupling an adaptive high-cost gate with a joint classifier. To realize this structure under finite costs, we propose Anchor-Gated Minimum (AG-Min), a concave conjunction of two linear classifiers trained via an exact closed-form dual, and extend it to neural networks where the gate provably bounds the score attainable through manipulation. Across seven datasets, linear AG-Min trained end to end and AG-Min-NL each outperform the best baseline in their class on 18 of 21 settings. We further validate AG-Min with actual text manipulation via LLM-simulated strategic rewriting of fraudulent job postings.",
+      "authors": [
+        "Liyuan Zhang",
+        "Xiaolin Fang",
+        "Tongxin Zhu",
+        "Jinke Ma",
+        "Dongdong Gui",
+        "Teqi Wang"
+      ],
+      "published": "2026-12-23T17:14:47Z",
+      "updated": "2026-12-23T17:14:47Z",
+      "url": "https://arxiv.org/abs/2612.39537v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965774+00:00"
+    },
+    "2612.38773": {
+      "id": "2612.38773v1",
+      "title": "Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning",
+      "abstract": "Symmetric conflicts at unsignalized intersections are usually resolved by breaking the symmetry, through priorities, queues or reasoning depths. We show that this need comes from representing coordination as an order of the agents. No order of the agents can be symmetric, but a precedence deciding who passes first at each conflict point can: when agents of one symmetry orbit conflict, every symmetric precedence is cyclic, like a roundabout without an island. The per-point first-come-first-served precedence is such a cycle, stays the same near symmetry, and is delay-optimal in the precedence model of the standard two-lane intersection. A decentralized level-$k$ planner with one level for all vehicles keeps the symmetry, and its safety-anchored level-0 predicts this cycle. Eight vehicles from an exactly symmetric start cross without collision, communication or tie-breaking, and thirty-two, all in the intersection at once, keep the symmetry. Imposing an order costs 45--91\\% more delay. In continuous traffic through seven real junctions and in closed loop with CARLA, with each vehicle playing only its nearest neighbors, the planner runs in real time at a cost independent of the traffic, completes every run without collision or lock, and clears more vehicles than SUMO's junction rules.",
+      "authors": [
+        "Zhihao Lin",
+        "Anh-Tu Nguyen",
+        "Hui Zhang",
+        "Yoshinobu Kawahara"
+      ],
+      "published": "2026-12-23T10:17:09Z",
+      "updated": "2026-12-23T10:17:09Z",
+      "url": "https://arxiv.org/abs/2612.38773v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965817+00:00"
+    },
+    "2612.38559": {
+      "id": "2612.38559v1",
+      "title": "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+      "abstract": "Autonomous driving policies are commonly optimized by evaluating the quality of each predicted plan in isolation, despite being executed through continuous replanning. This formulation overlooks a distinct aspect of sequential decision-making: the quality of transitions between consecutive plans. As a result, a planner can produce individually high-quality trajectories while exhibiting unstable behavior over time, repeatedly altering its intended motion without a corresponding change in the scene. The missing ingredient is an explicit objective over inter-plan transitions, capturing whether successive predictions evolve coherently with the changing scene rather than merely optimizing each plan in isolation. We present ReTranDrive, which defines this objective by shifting the optimization target from single-step planning quality to sequential execution coherence: scoring a plan against the current observation alone becomes a transition-aware formulation over consecutive plan pairs. Applied to a VLM-conditioned diffusion planner as a differentiable term during imitation and a simulator-verifiable reward during reinforcement, it regularizes only those inter-plan changes not warranted by scene evolution rather than enforcing unconditional temporal consistency. To resolve the credit-assignment challenge inherent in pairwise scoring, we introduce an asymmetric scheme that assigns inconsistency strictly to the decision responsible for it. On the NAVSIM benchmark, ReTranDrive attains a state-of-the-art EPDMS of 90.94 under the extended metric and a PDMS of 94.40, reaching 99.58% of human driving performance. Code is available at https://github.com/AFARI-Research/ReTranDrive",
+      "authors": [
+        "Rongjing Wang",
+        "Ji Song",
+        "Hao Chen",
+        "Yanghui Lin",
+        "Liang Zheng",
+        "Chong Zhao",
+        "Feiyang Tan"
+      ],
+      "published": "2026-12-23T08:23:18Z",
+      "updated": "2026-12-23T08:23:18Z",
+      "url": "https://arxiv.org/abs/2612.38559v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965850+00:00"
+    },
+    "2612.38396": {
+      "id": "2612.38396v1",
+      "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+      "abstract": "Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across rollout groups. Motivated by this, we introduce reward-variance-aware RL, which explores different treatments of variance-dependent scaling to induce complementary driving specializations. Specifically, Dr.GRPO removes standard-deviation normalization and yields a safety-oriented expert, while our Variance-Gated Scaling GRPO (VGS-GRPO) retains controlled variance-dependent scaling and produces a progress-oriented expert from the same base policy and RL data. Building on this finding, we propose Driving-OPD, a three-stage post training framework consisting of supervised fine-tuning (SFT), reward-variance-aware RL for complementary expert learning, and On-Policy Distillation (OPD) for expert integration. We use Win-Margin-Based Scenario Selection and Dual-Teacher Routing to improve multi-expert distillation by providing more effective expert-specific supervision. Without explicit Chain-of-Thought reasoning or additional planning modules, Driving-OPD directly generates trajectories autoregressively and achieves 92.8 PDMS on NAVSIM v1 and 91.4 EPDMS on NAVSIM v2, highlighting the strong post-training potential of autoregressive Driving VLAs.",
+      "authors": [
+        "Zhiqi Xia",
+        "Yihuan Wang",
+        "Jinlong Hu",
+        "Yikang Zhou",
+        "Congliang Li",
+        "Junjie Yao",
+        "Chao Lu",
+        "Huanran Wang",
+        "Zhiyong Cui",
+        "Shunping Ji"
+      ],
+      "published": "2026-12-23T06:00:39Z",
+      "updated": "2026-12-23T06:00:39Z",
+      "url": "https://arxiv.org/abs/2612.38396v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965882+00:00"
+    },
+    "2612.38325": {
+      "id": "2612.38325v1",
+      "title": "Tell You What I Need: Planning-Utility-Aware Semantic Evidence Acquisition for Communication-Efficient Cooperative Driving",
+      "abstract": "Connected and autonomous vehicles (CAVs) are emerging as ubiquitous mobile computing platforms, yet blind spots, occlusions, and limited sensing ranges threaten safe trajectory planning. Recent advances in Vehicle-to-Everything (V2X) communication facilitate cooperative driving to mitigate these limitations through information sharing. Nevertheless, existing planning-aware cooperation systems create a potential mismatch between estimated planning relevance and actual planning value, leaving critical planning uncertainties unresolved and posing risks to driving safety. To address this mismatch, we propose Re$^2$CoDrive, a semantic request--response framework that enables planning-utility-aware acquisition of missing planning evidence. Specifically, we first design a Planning-Utility-Aware Gap-Guided Evidence Requester (PAGER) to generate targeted requests by identifying and prioritizing missing evidence based on predicted planning value. Second, we introduce a Request-Aware Visual Evidence Responder (RAVER) to generate reliability-aware responses grounded in collaborators' local observations. Finally, we develop an ego-side fusion module to integrate these responses and refine the initial trajectory. Experiments on the VLA4CoDrive dataset with two multimodal large language models demonstrate 8.0--14.0\\% lower average L2 planning error and over 90\\% less communication than the strongest cooperative baseline, using about 2.4 KB per planning instance.",
+      "authors": [
+        "Xin Xu",
+        "Yanchao Zhao",
+        "Ye Li",
+        "Zhenhan Zhu",
+        "Zhe Zhang",
+        "Lei Xie"
+      ],
+      "published": "2026-12-23T04:56:06Z",
+      "updated": "2026-12-23T04:56:06Z",
+      "url": "https://arxiv.org/abs/2612.38325v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965908+00:00"
+    },
+    "2612.37917": {
+      "id": "2612.37917v1",
+      "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "abstract": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a 6,000 lb tow, a winter crossing of the Rockies and a sparse-charger route. Every prompt fixed the same rules (start at 90%, never arrive below 10%, at most 10 hours a day, no hotel charging) and output table. Answers were scored by script only: each charger was checked against public station data and for compatibility, each leg's feasibility was checked two ways (an EPA-range rule and a charging-aware planner's energy model), and each plan was compared with the planner's. ChatGPT and Claude produced usable plans: 21 and 23 of 25 answers had no critical failure. Their stated arrival charges ran a median 3-4 points below the planner's model, and their few errors were Superchargers closed to other makes, one unnamed charger and five marginal winter or towing legs. Gemini produced usable plans in only 3 of 25 answers: 64 of its 170 legs failed the EPA-range rule, and its arrival charges ran a median 10 points above the planner's. Rerun at a high reasoning setting, the same model managed 7 of 25 (p = 0.29). The usable assistants' plans were slower than the planner's, not unsafe: ChatGPT added a median two days and 6 hours of charging to the winter crossing, and Claude routed it a median 281 miles longer. We release the prompts, answers, scoring scripts and decisions.",
+      "authors": [
+        "Bryan Dixon"
+      ],
+      "published": "2026-12-22T20:56:08Z",
+      "updated": "2026-12-22T20:56:08Z",
+      "url": "https://arxiv.org/abs/2612.37917v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965934+00:00"
+    },
+    "2612.37891": {
+      "id": "2612.37891v1",
+      "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "abstract": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping. An advantage function over the augmented state space ensures stable policy improvement under context-dependent dynamics. We evaluate the approach in a longitudinal autonomous driving car-following scenario with varying traffic conditions and latent human states. Compared to PID, vanilla PPO, and a hybrid risk-governed controller, the proposed method achieves improved safety and robustness under dynamic conditions, while maintaining the comfort and stability of policy-gradient methods. The results demonstrate the value of multimodal context integration for safe, adaptive autonomous decision-making.",
+      "authors": [
+        "Ali Salamati",
+        "Swantje Plambeck"
+      ],
+      "published": "2026-12-22T20:26:46Z",
+      "updated": "2026-12-22T20:26:46Z",
+      "url": "https://arxiv.org/abs/2612.37891v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-24T19:44:40.965956+00:00"
     }
   },
   "history": {
@@ -11639,6 +11786,142 @@
         "prompt_tokens": 5728,
         "completion_tokens": 1634
       }
+    },
+    "actions-51655173311": {
+      "created_at": "2026-12-24T19:44:39.220651+00:00",
+      "papers": [
+        {
+          "id": "2612.38559v1",
+          "contribution": "Introduces ReTranDrive, a framework for autonomous driving optimizing inter-plan transitions for coherent sequential execution, improving stability and human-like performance on NAVSIM.",
+          "limitation": "Focuses on transition coherence without explicit Chain-of-Thought or planning modules; unknown performance on real-world multimodal driving data.",
+          "gap": "Integration with multimodal perception data and explainable reasoning remains unexplored."
+        },
+        {
+          "id": "2612.38396v1",
+          "contribution": "Presents Driving-OPD, a reward-variance-aware RL framework producing complementary driving experts and integrates them via on-policy distillation, yielding state-of-the-art results on NAVSIM.",
+          "limitation": "Relies on structured reward models and imitation; lacks explicit reasoning explanations for driving decisions.",
+          "gap": "Human-centered driver-state modeling and explainable policy reasoning are not addressed."
+        },
+        {
+          "id": "2612.38325v1",
+          "contribution": "Proposes Re$^2$CoDrive, a planning-utility-aware semantic evidence acquisition system for cooperative driving via communication-efficient information exchange guided by planning relevance.",
+          "limitation": "Demonstrated on VLA4CoDrive dataset with two large language models; scalability and real-time deployment effects unclear.",
+          "gap": "Bridging cooperative multimodal driving data with grounded, explainable planning remains open."
+        },
+        {
+          "id": "2612.37891v1",
+          "contribution": "Extends PPO with multimodal cognitive-affective context for adaptive, risk-aware autonomous driving decisions, improving safety and robustness in dynamic traffic.",
+          "limitation": "Evaluated in car-following scenarios; multimodal signals and human state inference details and generalization remain limited.",
+          "gap": "Incorporating human-centered, explainable interpretations for driving behavior needs further research."
+        },
+        {
+          "id": "2612.38773v1",
+          "contribution": "Demonstrates symmetric cyclic precedence resolving multi-agent intersection conflicts without breaking symmetry, enabling decentralized real-time planning with minimal delay.",
+          "limitation": "Focuses on multi-agent planning at intersections; multimodal perception and driver behavior modeling are not included.",
+          "gap": "Integrating multimodal autonomous driving behavior understanding and explanation in decentralized planning is unexplored."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal inputs from vision, language, and cognitive-affective states are being integrated for adaptive and safe driving decisions.",
+            "uncertainty": "Extent of effective fusion and scalability to complex real-world scenarios is under-explored.",
+            "evidence_ids": [
+              "2612.38559v1",
+              "2612.37891v1"
+            ]
+          },
+          {
+            "finding": "Reward-variance-aware RL can produce complementary driving experts that improve performance when distilled.",
+            "uncertainty": "Generality across datasets and explainability of learned policies remain to be validated.",
+            "evidence_ids": [
+              "2612.38396v1"
+            ]
+          },
+          {
+            "finding": "Communication-efficient, planning-utility-aware cooperation frameworks lower planning uncertainty in cooperative autonomous driving.",
+            "uncertainty": "Impact on real-time systems and large multi-agent networks is not fully tested.",
+            "evidence_ids": [
+              "2612.38325v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "ReTranDrive and Driving-OPD both focus on improving sequential driving policy quality via RL and imitation, but ReTranDrive targets transition coherence explicitly, while Driving-OPD optimizes complementary experts with on-policy distillation.",
+            "limitation": "Neither explicitly covers explainable reasoning or human-state modeling in-depth.",
+            "evidence_ids": [
+              "2612.38559v1",
+              "2612.38396v1"
+            ]
+          },
+          {
+            "comparison": "Re$^2$CoDrive focuses on cooperative multimodal communication to reduce planning uncertainty, contrasting with ReTranDrive and Driving-OPD which emphasize single-agent plan transitions and RL specialization.",
+            "limitation": "Re$^2$CoDrive's scalability and effect in end-to-end multimodal planning require further study.",
+            "evidence_ids": [
+              "2612.38325v1",
+              "2612.38559v1",
+              "2612.38396v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can integrating multimodal cognitive-affective context into RL-driven autonomous driving improve explainability of driving decisions?",
+            "hypothesis": "Context-aware RL policies provide interpretable adaptations reflecting human cognitive states, enhancing trust and safety.",
+            "method": "Extend context-aware PPO with attention-based explainability modules.",
+            "datasets": "NAVSIM, real-world driving datasets with human state annotations (unverified).",
+            "baselines": "Vanilla PPO, context-agnostic RL agents.",
+            "metrics": "Safety, comfort, policy interpretability scores, attention alignment.",
+            "compute": "Moderate GPU usage for RL training; explanation computation overhead.",
+            "risk": "Human state inference errors may mislead explainability.",
+            "novelty_check": "Combines multimodal human context into RL with explicit explanation modules, novel in driving domain.",
+            "priority_rationale": "High significance for human-centered autonomous systems; feasible with existing data and methods.",
+            "evidence_ids": [
+              "2612.37891v1",
+              "2612.38396v1"
+            ]
+          },
+          {
+            "question": "Does planning-utility-aware multimodal evidence sharing improve cooperative autonomous driving safety and efficiency?",
+            "hypothesis": "Semantic prioritization of communication reduces unnecessary data and improves planning accuracy under bandwidth constraints.",
+            "method": "Implement and test Re$^2$CoDrive framework with multimodal LLMs for evidence request-response.",
+            "datasets": "VLA4CoDrive dataset, potential extension to other cooperative driving datasets.",
+            "baselines": "Full-data sharing, naive request-response protocols.",
+            "metrics": "Planning error, communication overhead, safety incidents.",
+            "compute": "Lightweight network communication simulators, moderate computational for LLMs.",
+            "risk": "Latencies and model scaling in real-world deployments may degrade gains.",
+            "novelty_check": "Integrates planning-utility semantic evidence with multimodal LLMs for communication-aware cooperative driving.",
+            "priority_rationale": "Addresses safety-critical cooperative interactions; communication efficiency crucial in real systems.",
+            "evidence_ids": [
+              "2612.38325v1"
+            ]
+          },
+          {
+            "question": "Can cyclic precedence-based multi-agent intersection planning be extended with multimodal perception and explainable reasoning?",
+            "hypothesis": "Incorporating multimodal context enables decentralized planners to adapt to uncertain scenarios and provide explainable conflict resolutions.",
+            "method": "Augment decentralized level-k planners with multimodal perception inputs and explanation modules.",
+            "datasets": "CARLA intersection scenarios, SUMO simulations with multimodal sensor data (unverified).",
+            "baselines": "Precedence-based planner without multimodal input; centralized planners.",
+            "metrics": "Collision rate, delay, explanation fidelity, computational cost.",
+            "compute": "Real-time simulation hardware, capability for multi-agent concurrency.",
+            "risk": "Complexity may affect real-time guarantees and safety.",
+            "novelty_check": "Novel extension bridging decentralized planning with multimodal explanations for autonomous driving.",
+            "priority_rationale": "Combines scalable intersection management with human-centered explainability, crucial for deployment trust.",
+            "evidence_ids": [
+              "2612.38773v1",
+              "2612.37891v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0225456,
+        "status": "completed",
+        "estimated_cost_usd": 0.004618,
+        "prompt_tokens": 6057,
+        "completion_tokens": 1372
+      }
     }
   },
   "zotero": {
@@ -12549,9 +12832,29 @@
         "2612.37446": {
           "status": "created",
           "item_key": "MS44AF2K"
+        },
+        "2612.37891": {
+          "status": "created",
+          "item_key": "M2FXDMS6"
+        },
+        "2612.38325": {
+          "status": "created",
+          "item_key": "US5JKSFB"
+        },
+        "2612.38396": {
+          "status": "created",
+          "item_key": "IGR9NRFK"
+        },
+        "2612.38559": {
+          "status": "created",
+          "item_key": "FA7FQVIH"
+        },
+        "2612.38773": {
+          "status": "created",
+          "item_key": "P239EC3P"
         }
       },
-      "not_before": 1798055178.4269116
+      "not_before": 1798141513.3884337
     }
   }
 }

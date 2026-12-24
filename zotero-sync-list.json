@@ -1633,6 +1633,41 @@
         "url": "https://arxiv.org/abs/2612.37446",
         "zotero_item_key": "MS44AF2K",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.37891",
+        "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+        "url": "https://arxiv.org/abs/2612.37891",
+        "zotero_item_key": "M2FXDMS6",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.38325",
+        "title": "Tell You What I Need: Planning-Utility-Aware Semantic Evidence Acquisition for Communication-Efficient Cooperative Driving",
+        "url": "https://arxiv.org/abs/2612.38325",
+        "zotero_item_key": "US5JKSFB",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.38396",
+        "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+        "url": "https://arxiv.org/abs/2612.38396",
+        "zotero_item_key": "IGR9NRFK",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.38559",
+        "title": "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.38559",
+        "zotero_item_key": "FA7FQVIH",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.38773",
+        "title": "Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning",
+        "url": "https://arxiv.org/abs/2612.38773",
+        "zotero_item_key": "P239EC3P",
+        "status": "created"
       }
     ]
   }
