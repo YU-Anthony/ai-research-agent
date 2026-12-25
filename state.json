@@ -952,6 +952,26 @@
     "2612.38773": {
       "reported_at": "2026-12-24T19:44:39.220651+00:00",
       "version": "2612.38773v1"
+    },
+    "2612.40796": {
+      "reported_at": "2026-12-25T19:31:02.181460+00:00",
+      "version": "2612.40796v1"
+    },
+    "2612.40282": {
+      "reported_at": "2026-12-25T19:31:02.181460+00:00",
+      "version": "2612.40282v1"
+    },
+    "2612.37917": {
+      "reported_at": "2026-12-25T19:31:02.181460+00:00",
+      "version": "2612.37917v1"
+    },
+    "2612.33580": {
+      "reported_at": "2026-12-25T19:31:02.181460+00:00",
+      "version": "2612.33580v1"
+    },
+    "2612.34621": {
+      "reported_at": "2026-12-25T19:31:02.181460+00:00",
+      "version": "2612.34621v1"
     }
   },
   "requests": {
@@ -1241,6 +1261,13 @@
       "estimated_cost_usd": 0.004618,
       "prompt_tokens": 6057,
       "completion_tokens": 1372
+    },
+    "actions-51836718734": {
+      "ceiling_usd": 0.0213524,
+      "status": "completed",
+      "estimated_cost_usd": 0.00502,
+      "prompt_tokens": 5334,
+      "completion_tokens": 1804
     }
   },
   "papers": {
@@ -5723,7 +5750,7 @@
       "updated": "2026-12-21T12:07:06Z",
       "url": "https://arxiv.org/abs/2612.34621v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-24T19:44:40.966132+00:00"
+      "retrieved_at": "2026-12-25T19:31:03.593732+00:00"
     },
     "2612.34399": {
       "id": "2612.34399v1",
@@ -5763,7 +5790,7 @@
       "updated": "2026-12-21T07:02:44Z",
       "url": "https://arxiv.org/abs/2612.34170v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-24T19:44:40.966195+00:00"
+      "retrieved_at": "2026-12-25T19:31:03.593811+00:00"
     },
     "2612.33580": {
       "id": "2612.33580v1",
@@ -5779,7 +5806,7 @@
       "updated": "2026-12-20T19:21:42Z",
       "url": "https://arxiv.org/abs/2612.33580v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-24T19:44:40.966220+00:00"
+      "retrieved_at": "2026-12-25T19:31:03.593847+00:00"
     },
     "2612.32028": {
       "id": "2612.32028v1",
@@ -5883,7 +5910,7 @@
       "updated": "2026-12-22T15:38:51Z",
       "url": "https://arxiv.org/abs/2612.37316v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-24T19:44:40.966009+00:00"
+      "retrieved_at": "2026-12-25T19:31:03.593575+00:00"
     },
     "2612.36909": {
       "id": "2612.36909v1",
@@ -5934,7 +5961,7 @@
       "updated": "2026-12-23T17:14:47Z",
       "url": "https://arxiv.org/abs/2612.39537v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-24T19:44:40.965774+00:00"
+      "retrieved_at": "2026-12-25T19:31:03.593266+00:00"
     },
     "2612.38773": {
       "id": "2612.38773v1",
@@ -6022,7 +6049,7 @@
       "updated": "2026-12-22T20:56:08Z",
       "url": "https://arxiv.org/abs/2612.37917v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-24T19:44:40.965934+00:00"
+      "retrieved_at": "2026-12-25T19:31:03.593461+00:00"
     },
     "2612.37891": {
       "id": "2612.37891v1",
@@ -6037,6 +6064,71 @@
       "url": "https://arxiv.org/abs/2612.37891v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-24T19:44:40.965956+00:00"
+    },
+    "2612.40796": {
+      "id": "2612.40796v1",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
+      "authors": [
+        "Zikang Zhou",
+        "Chantong Wang",
+        "Hongxin Chen",
+        "Liang Zhong",
+        "Yangxin Wu",
+        "Yiming Wan",
+        "Bin Zhang",
+        "Ruixiang Sun",
+        "Yi Sun",
+        "Kai Liang",
+        "Ruoyu Chen",
+        "Hua Hu",
+        "Xingtai Gui",
+        "Chuangrong Chen",
+        "Jianming Li",
+        "Hao Sun",
+        "Haokun Wang",
+        "Linjunhao Xiao",
+        "Lu Zhang",
+        "Wei Zhang",
+        "Zhaoyuan Zou",
+        "Zichao Guo",
+        "Peiliang Li",
+        "Xiaozhi Chen"
+      ],
+      "published": "2026-12-24T11:18:07Z",
+      "updated": "2026-12-24T11:18:07Z",
+      "url": "https://arxiv.org/abs/2612.40796v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-25T19:31:03.593135+00:00"
+    },
+    "2612.40555": {
+      "id": "2612.40555v1",
+      "title": "SUMO-MP: An Open, Unified, and Extensible Framework for Max-Pressure Traffic Signal Control",
+      "abstract": "Max-pressure (MP) traffic signal control has evolved into a broad family of methods that share a common mathematical foundation while differing in their operational implementation. This study presents SUMO-MP, an open-source Python package that translates this shared foundation into a unified and extensible framework for Simulation of Urban MObility (SUMO), a microscopic traffic simulator. Through automatic logical network construction and configurable control components, SUMO-MP streamlines both the deployment of existing MP methods and the development of new formulations within a common simulation environment. A benchmark comprising 111 simulation runs across three real-world networks shows how operational modeling choices affect control performance. On a network with 28 signalized intersections, logical network construction reduces delay for connected-vehicle travel-time-based MP (CV-MP) by 43.1\\% relative to a physical-edge-based implementation, while effective service estimation reduces delay for link-length-weighted queue-based MP (WQ-MP) by 27.6\\% relative to nominal service estimation. The framework also supports composing existing control mechanisms, as illustrated by a multimodal controller that reduces bus and tram delays by 43.8\\% and 63.1\\%, respectively, compared with unweighted CV-MP while maintaining comparable overall vehicle delay. Together with its openly available benchmark suite, SUMO-MP establishes a shared research infrastructure for reproducible evaluation and methodological advancement in MP traffic signal control.",
+      "authors": [
+        "Chaopeng Tan",
+        "Qiongdan Hu",
+        "Meng Wang"
+      ],
+      "published": "2026-12-24T08:15:07Z",
+      "updated": "2026-12-24T08:15:07Z",
+      "url": "https://arxiv.org/abs/2612.40555v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-25T19:31:03.593191+00:00"
+    },
+    "2612.40282": {
+      "id": "2612.40282v1",
+      "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+      "abstract": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform.",
+      "authors": [
+        "Xin Li",
+        "Changmook Kang"
+      ],
+      "published": "2026-12-24T04:13:54Z",
+      "updated": "2026-12-24T04:13:54Z",
+      "url": "https://arxiv.org/abs/2612.40282v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-25T19:31:03.593229+00:00"
     }
   },
   "history": {
@@ -11922,6 +12014,151 @@
         "prompt_tokens": 6057,
         "completion_tokens": 1372
       }
+    },
+    "actions-51836718734": {
+      "created_at": "2026-12-25T19:31:02.181460+00:00",
+      "papers": [
+        {
+          "id": "2612.40796v1",
+          "contribution": "Introduces ORIGIN-0, a 1B-parameter physics-native foundation model using action-centric RAW learning to unify physical AI tasks including autonomous driving, achieving frontier multi-domain performance without distillation.",
+          "limitation": "Abstract does not specify limitations; potential limitations may include scalability beyond 1B parameters or deployment constraints; details are tentative.",
+          "gap": "Unclear how model handles explainability or human-centered reasoning in driving; limited info on interpretability or driver behavior understanding."
+        },
+        {
+          "id": "2612.40282v1",
+          "contribution": "Proposes PAIR, a polarity-aware ego-conditioned interaction module for VLA autonomous driving models that explicitly models planning-relevant ego-scene interactions, improving compliance and progress on driving benchmarks.",
+          "limitation": "Improvements are scene-dependent and trading off motion comfort and safety; PAIR does not always improve overall score over generic interaction modeling.",
+          "gap": "Lacks comprehensive evaluation on human-centered driver state understanding or explainable reasoning; trade-offs in safety and comfort suggest further refinement needed."
+        },
+        {
+          "id": "2612.37917v1",
+          "contribution": "Evaluates general-purpose AI assistants (ChatGPT, Claude, Gemini) on EV road trip planning against a charging-aware planner, revealing varying plan feasibility and shortcomings in reasoning about EV constraints.",
+          "limitation": "Assistants produce mostly slower, less efficient plans and sometimes unsafe legs; some models perform poorly on feasibility checks; limited to scenario planning, not control or real-time behavior.",
+          "gap": "Does not address multimodal driving behavior understanding or explainable driving reasoning; focuses on route planning only."
+        },
+        {
+          "id": "2612.33580v1",
+          "contribution": "Introduces SP-NAS, a neural architecture search using feedback dynamics sensitivities to allocate perception network sizes for safety-driven estimation in autonomous racing, yielding better track-following accuracy within memory budgets.",
+          "limitation": "Relies on parameter count as proxy for accuracy, potentially imperfect; tested on racing scenarios with specific circuits; generalizability uncertain.",
+          "gap": "Does not explicitly address multimodal fusion beyond laser scan inputs; limited discussion on explainable driving reasoning or driver behavior modeling."
+        },
+        {
+          "id": "2612.34621v1",
+          "contribution": "Presents LEVEL, a plug-in technique calibrating LiDAR elevation offset to reduce vertical drift in odometry, significantly improving pitch and height accuracy across datasets and pipelines.",
+          "limitation": "Calibration depends on route-specific factors; accuracy bounded by drift-free offset variability; may require per-sensor tuning.",
+          "gap": "Focused on sensor calibration; does not cover multimodal data fusion, autonomous driving behavior understanding, or explainability."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Physics-native action-centric representation learning and unified latent world modeling are emerging as scalable paradigms for multimodal physical AI including autonomous driving (2612.40796v1).",
+            "uncertainty": "Wider applicability and integration with explainable and human-centered driving models remain to be validated.",
+            "evidence_ids": [
+              "2612.40796v1"
+            ]
+          },
+          {
+            "finding": "Explicit modeling of ego-scene interactions with polarity-aware routing enhances planning-aware multimodal autonomous driving models but with scene-dependent gains and trade-offs in safety and comfort (2612.40282v1).",
+            "uncertainty": "Optimal interaction modeling remains dependent on context; risks include reduced comfort and safety.",
+            "evidence_ids": [
+              "2612.40282v1"
+            ]
+          },
+          {
+            "finding": "Multimodal autonomous system design benefits from feedback dynamics sensitivity for perception network size allocation prioritizing control safety (2612.33580v1).",
+            "uncertainty": "Approach tested mostly in racing contexts; broader generalization to complex multimodal data is speculative.",
+            "evidence_ids": [
+              "2612.33580v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "ORIGIN-0 (2612.40796v1) offers an end-to-end foundation model spanning driving and embodied AI, whereas PAIR (2612.40282v1) focuses on explicit planning-relevant ego-scene interaction within VLA models for driving.",
+            "limitation": "PAIR's improvements are scene-dependent and trade-off comfort/safety; ORIGIN-0's explainability and driver behavior interpretation not detailed.",
+            "evidence_ids": [
+              "2612.40796v1",
+              "2612.40282v1"
+            ]
+          },
+          {
+            "comparison": "SP-NAS (2612.33580v1) targets perception network sizing driven by control feedback dynamics to enhance safety, complementing ORIGIN-0’s and PAIR’s focus on latent physical representations and interaction modeling respectively.",
+            "limitation": "SP-NAS is domain-specific to racing and parameter-size proxy may be imperfect; ORIGIN-0 and PAIR do not explicitly address perception network resource allocation.",
+            "evidence_ids": [
+              "2612.33580v1",
+              "2612.40796v1",
+              "2612.40282v1"
+            ]
+          },
+          {
+            "comparison": "LEVEL (2612.34621v1) addresses fundamental LiDAR sensor calibration to reduce drift, a low-level challenge complementary to the high-level latent modeling in ORIGIN-0 and interaction modules like PAIR.",
+            "limitation": "LEVEL does not address multimodal or reasoning aspects; ORIGIN-0 and PAIR do not explore sensor calibration explicitly.",
+            "evidence_ids": [
+              "2612.34621v1",
+              "2612.40796v1",
+              "2612.40282v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can integrating explicit polarity-aware interaction modules improve the explainability and safety trade-offs in latent multimodal foundation models for autonomous driving?",
+            "hypothesis": "Incorporating PAIR-like polarity-aware routing into physics-native joint-embedding predictive architectures enhances planning explanations and scene-dependent safety.",
+            "method": "Augment ORIGIN-0 style models with PAIR modules for interaction tokens, evaluate on driving benchmarks assessing explainability and safety metrics.",
+            "datasets": "nuScenes, NAVSIM V2, multi-domain ORIGIN-0 datasets; synthetic driving scenarios.",
+            "baselines": "Original ORIGIN-0, ORIGIN-0 + generic interaction modeling, PAIR standalone.",
+            "metrics": "Trajectory compliance, safety, motion comfort, explainability assessments (e.g. attribution scores).",
+            "compute": "GPU clusters for fine-tuning ~1B params; memory for multimodal fusion; 3-5 seeds.",
+            "risk": "Complexity increase may degrade generalization or runtime; explainability gains uncertain.",
+            "novelty_check": "Combines newest large-scale physics-native models with explicit interaction modules for explainable multimodal driving.",
+            "priority_rationale": "Bridges cutting-edge foundation models and explicit interaction for safer, explainable autonomous driving.",
+            "evidence_ids": [
+              "2612.40796v1",
+              "2612.40282v1"
+            ]
+          },
+          {
+            "question": "Does calibration of sensor elevation offsets enhance multimodal perception accuracy and robustness in large-scale action-centric models for autonomous driving?",
+            "hypothesis": "Applying LEVEL calibration reduces vertical drift and improves latent representation quality and downstream trajectory predictions in multimodal models.",
+            "method": "Integrate LEVEL-based sensor calibration preprocessing with ORIGIN-0-like models; measure improvements in odometry and action predictions.",
+            "datasets": "KITTI, Odyssey, Boreas-RT, ORIGIN-0 multimodal driving datasets.",
+            "baselines": "ORIGIN-0 without LEVEL calibration, classical odometry methods.",
+            "metrics": "Pitch drift, height error, action prediction accuracy, downstream driving performance.",
+            "compute": "Standard compute for sensor calibration and model retraining; moderate GPU resources.",
+            "risk": "Calibration gains may not translate to latent model improvements; requires sensor access.",
+            "novelty_check": "First to combine sensor-level calibration with large-scale latent physical model training for driving.",
+            "priority_rationale": "Improves foundational sensor data quality critical for robust multimodal driving behavior understanding.",
+            "evidence_ids": [
+              "2612.34621v1",
+              "2612.40796v1"
+            ]
+          },
+          {
+            "question": "Can sensitivity-driven neural architecture search enhance multimodal perception model design for human-centered autonomous driving assistants under fixed compute budgets?",
+            "hypothesis": "SP-NAS can optimize perception networks prioritizing error modes critical to driver safety, yielding better comfort and control in multimodal driving agents.",
+            "method": "Extend SP-NAS to multimodal inputs (e.g., camera, LiDAR), validate on control safety-driven benchmarks comparing network architectures.",
+            "datasets": "F1TENTH racing, synthetic driving simulations, possibly real autonomous datasets.",
+            "baselines": "Random or uniform architecture allocation, manual designs, state-of-the-art multimodal perception nets.",
+            "metrics": "Cross-track error, prediction accuracy, control safety metrics, network size vs. performance.",
+            "compute": "Moderate GPU cluster for architecture search and training, multiple seeds for stability.",
+            "risk": "Parameter count may not fully proxy accuracy on complex data; multimodal fusion challenges.",
+            "novelty_check": "Applies control-sensitive architecture search to multimodal autonomous driving perception with human-centered safety focus.",
+            "priority_rationale": "Improves efficient resource allocation for perception under real-time constraints vital in driving assistance.",
+            "evidence_ids": [
+              "2612.33580v1",
+              "2612.40796v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0213524,
+        "status": "completed",
+        "estimated_cost_usd": 0.00502,
+        "prompt_tokens": 5334,
+        "completion_tokens": 1804
+      }
     }
   },
   "zotero": {
@@ -12852,9 +13089,29 @@
         "2612.38773": {
           "status": "created",
           "item_key": "P239EC3P"
+        },
+        "2612.33580": {
+          "status": "created",
+          "item_key": "84JVKDWG"
+        },
+        "2612.34621": {
+          "status": "created",
+          "item_key": "HV7ZGIU7"
+        },
+        "2612.37917": {
+          "status": "created",
+          "item_key": "UCXD9BEX"
+        },
+        "2612.40282": {
+          "status": "created",
+          "item_key": "2X3RIK86"
+        },
+        "2612.40796": {
+          "status": "created",
+          "item_key": "GCKKRBKC"
         }
       },
-      "not_before": 1798141513.3884337
+      "not_before": 1798227101.8064141
     }
   }
 }

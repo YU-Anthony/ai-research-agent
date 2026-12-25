@@ -1600,10 +1600,24 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.33580",
+        "title": "Control Safety-driven Fast Neural Architecture Search",
+        "url": "https://arxiv.org/abs/2612.33580",
+        "zotero_item_key": "84JVKDWG",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.34399",
         "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
         "url": "https://arxiv.org/abs/2612.34399",
         "zotero_item_key": "HQTIUU53",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.34621",
+        "title": "LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry",
+        "url": "https://arxiv.org/abs/2612.34621",
+        "zotero_item_key": "HV7ZGIU7",
         "status": "created"
       },
       {
@@ -1642,6 +1656,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.37917",
+        "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+        "url": "https://arxiv.org/abs/2612.37917",
+        "zotero_item_key": "UCXD9BEX",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.38325",
         "title": "Tell You What I Need: Planning-Utility-Aware Semantic Evidence Acquisition for Communication-Efficient Cooperative Driving",
         "url": "https://arxiv.org/abs/2612.38325",
@@ -1667,6 +1688,20 @@
         "title": "Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning",
         "url": "https://arxiv.org/abs/2612.38773",
         "zotero_item_key": "P239EC3P",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.40282",
+        "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.40282",
+        "zotero_item_key": "2X3RIK86",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.40796",
+        "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+        "url": "https://arxiv.org/abs/2612.40796",
+        "zotero_item_key": "GCKKRBKC",
         "status": "created"
       }
     ]
