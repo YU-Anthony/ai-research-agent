@@ -1607,6 +1607,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.34170",
+        "title": "A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues",
+        "url": "https://arxiv.org/abs/2612.34170",
+        "zotero_item_key": "8FEGFHPH",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.34399",
         "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
         "url": "https://arxiv.org/abs/2612.34399",
@@ -1639,6 +1646,13 @@
         "title": "Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation",
         "url": "https://arxiv.org/abs/2612.36909",
         "zotero_item_key": "DRAV23BI",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.37316",
+        "title": "MERCUR: GNSS-denied UAV Network Simulator with Decentralized Time Synchronization & Doppler Effect",
+        "url": "https://arxiv.org/abs/2612.37316",
+        "zotero_item_key": "52KDS44S",
         "status": "created"
       },
       {
@@ -1691,10 +1705,24 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.39537",
+        "title": "Multimodal Strategic Classification Under Asymmetric Costs",
+        "url": "https://arxiv.org/abs/2612.39537",
+        "zotero_item_key": "DTRC43WN",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.40282",
         "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.40282",
         "zotero_item_key": "2X3RIK86",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.40555",
+        "title": "SUMO-MP: An Open, Unified, and Extensible Framework for Max-Pressure Traffic Signal Control",
+        "url": "https://arxiv.org/abs/2612.40555",
+        "zotero_item_key": "TK5NRD22",
         "status": "created"
       },
       {

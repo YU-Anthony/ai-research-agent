@@ -972,6 +972,22 @@
     "2612.34621": {
       "reported_at": "2026-12-25T19:31:02.181460+00:00",
       "version": "2612.34621v1"
+    },
+    "2612.40555": {
+      "reported_at": "2026-12-26T18:35:04.017507+00:00",
+      "version": "2612.40555v1"
+    },
+    "2612.39537": {
+      "reported_at": "2026-12-26T18:35:04.017507+00:00",
+      "version": "2612.39537v1"
+    },
+    "2612.37316": {
+      "reported_at": "2026-12-26T18:35:04.017507+00:00",
+      "version": "2612.37316v1"
+    },
+    "2612.34170": {
+      "reported_at": "2026-12-26T18:35:04.017507+00:00",
+      "version": "2612.34170v1"
     }
   },
   "requests": {
@@ -1268,6 +1284,13 @@
       "estimated_cost_usd": 0.00502,
       "prompt_tokens": 5334,
       "completion_tokens": 1804
+    },
+    "actions-51990628593": {
+      "ceiling_usd": 0.0168932,
+      "status": "completed",
+      "estimated_cost_usd": 0.0029728000000000003,
+      "prompt_tokens": 2576,
+      "completion_tokens": 1214
     }
   },
   "papers": {
@@ -5790,7 +5813,7 @@
       "updated": "2026-12-21T07:02:44Z",
       "url": "https://arxiv.org/abs/2612.34170v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-25T19:31:03.593811+00:00"
+      "retrieved_at": "2026-12-26T18:35:04.928494+00:00"
     },
     "2612.33580": {
       "id": "2612.33580v1",
@@ -5910,7 +5933,7 @@
       "updated": "2026-12-22T15:38:51Z",
       "url": "https://arxiv.org/abs/2612.37316v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-25T19:31:03.593575+00:00"
+      "retrieved_at": "2026-12-26T18:35:04.928284+00:00"
     },
     "2612.36909": {
       "id": "2612.36909v1",
@@ -5961,7 +5984,7 @@
       "updated": "2026-12-23T17:14:47Z",
       "url": "https://arxiv.org/abs/2612.39537v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-25T19:31:03.593266+00:00"
+      "retrieved_at": "2026-12-26T18:35:04.927939+00:00"
     },
     "2612.38773": {
       "id": "2612.38773v1",
@@ -6114,7 +6137,7 @@
       "updated": "2026-12-24T08:15:07Z",
       "url": "https://arxiv.org/abs/2612.40555v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-25T19:31:03.593191+00:00"
+      "retrieved_at": "2026-12-26T18:35:04.927872+00:00"
     },
     "2612.40282": {
       "id": "2612.40282v1",
@@ -12159,6 +12182,126 @@
         "prompt_tokens": 5334,
         "completion_tokens": 1804
       }
+    },
+    "actions-51990628593": {
+      "created_at": "2026-12-26T18:35:04.017507+00:00",
+      "papers": [
+        {
+          "id": "2612.40555v1",
+          "contribution": "Introduces SUMO-MP, an open-source, unified framework for max-pressure traffic signal control that supports multimodal traffic and enables reproducible evaluation for different control methods.",
+          "limitation": "Focuses on traffic signal control, not directly on autonomous vehicle behavior or explainable driving reasoning; applicability to driving behavior understanding is indirect.",
+          "gap": "Lacks models or analysis of individual driving behavior or multimodal sensor fusion for autonomous driving agents."
+        },
+        {
+          "id": "2612.39537v1",
+          "contribution": "Proposes Anchor-Gated Minimum (AG-Min) classifiers for multimodal strategic classification addressing asymmetric manipulation costs, improving robustness to adversarial modality manipulation.",
+          "limitation": "Targets classification problems with modality manipulation, not directly on driving behavior understanding or autonomous vehicle decision-making.",
+          "gap": "Does not explicitly address multimodal driving scenarios or explainable reasoning in driving contexts."
+        },
+        {
+          "id": "2612.37316v1",
+          "contribution": "Presents MERCUR, a UAV network simulator supporting decentralized TDMA timing synchronization without GNSS, incorporating Doppler effects and mobility-aware wireless channels.",
+          "limitation": "Focused on UAV network communication protocols rather than autonomous driving behavior or driving decision explanation.",
+          "gap": "Does not model driving behavior or multimodal sensor fusion related to vehicle autonomy or driving reasoning."
+        },
+        {
+          "id": "2612.34170v1",
+          "contribution": "Offers a mobility-centered survey of federated learning in mobile networks focusing on client participation, data heterogeneity, and privacy under mobility, with applications including vehicular and UAV systems.",
+          "limitation": "Survey and conceptual; lacks new models or experimental validations specifically for driving behavior understanding or explainable reasoning.",
+          "gap": "Does not focus on multimodal driving behavior modeling or explicit driving explanations but provides context on mobility effects in distributed learning."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal frameworks increasingly address heterogeneous data and asymmetric costs or modalities (e.g., sensor data or manipulation in classification).",
+            "uncertainty": "How these methods can be adapted specifically to multimodal autonomous driving behavior and reasoning remains unclear.",
+            "evidence_ids": [
+              "2612.39537v1",
+              "2612.40555v1"
+            ]
+          },
+          {
+            "finding": "Mobility significantly affects learning, participation, and performance in distributed models, impacting model validity in real-world driving contexts.",
+            "uncertainty": "The extent to which federated learning under mobility can directly improve autonomous driving explanations or behavior understanding is not demonstrated.",
+            "evidence_ids": [
+              "2612.34170v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "SUMO-MP framework focuses on traffic-level control optimizing signal timings multiclass vehicle delays, while federated learning survey addresses individual mobile client model updates under mobility.",
+            "limitation": "Neither directly tackle vehicle-level multimodal sensor fusion or explainable driving reasoning.",
+            "evidence_ids": [
+              "2612.40555v1",
+              "2612.34170v1"
+            ]
+          },
+          {
+            "comparison": "AG-Min classifiers handle strategic manipulations in multimodal data classification, whereas MERCUR simulates decentralized UAV timing synchronization with real wireless channel effects.",
+            "limitation": "They operate in different application domains and do not directly inform multimodal driving behavior modeling or explanation.",
+            "evidence_ids": [
+              "2612.39537v1",
+              "2612.37316v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can strategic classification methods like AG-Min improve robustness of autonomous driving perception models against modality-specific adversarial manipulations?",
+            "hypothesis": "AG-Min gating can reduce vulnerability to low-cost modality manipulation while maintaining honest driving behavior perception accuracy.",
+            "method": "Integrate AG-Min gating into driving perception pipelines using simulated modality manipulations.",
+            "datasets": "Multimodal driving datasets with adversarial perturbations, e.g., nuScenes variants.",
+            "baselines": "Standard neural perception models without strategic gating.",
+            "metrics": "Robustness to adversarial attacks, accuracy on honest data.",
+            "compute": "GPU-required training, moderate memory/time, multiple seeds for robustness.",
+            "risk": "Potential mismatch of classification setting to continuous driving perception.",
+            "novelty_check": "AG-Min novel in multimodal adversarial robustness but new to autonomous driving domain.",
+            "priority_rationale": "High significance as it addresses multimodal robustness; moderate feasibility.",
+            "evidence_ids": [
+              "2612.39537v1"
+            ]
+          },
+          {
+            "question": "How can a framework like SUMO-MP be extended to integrate multimodal autonomous vehicle behavior models for realistic traffic simulations?",
+            "hypothesis": "Incorporating autonomous driving behaviors and multimodal inputs into SUMO-MP improves fidelity of urban traffic simulations for AV behavior and interaction assessment.",
+            "method": "Augment SUMO-MP with vehicle-level multimodal autonomous behavior models and test in urban traffic scenarios.",
+            "datasets": "SUMO urban network simulations with recorded driving and multimodal sensor data.",
+            "baselines": "SUMO-MP without AV behavior integration.",
+            "metrics": "Traffic flow metrics and individual AV behavior realism.",
+            "compute": "High memory, simulation time; CPU/GPU hybrid.",
+            "risk": "Complexity in modeling multimodal AV behavior accurately.",
+            "novelty_check": "Combines traffic-level control with multimodal AV behavior within a unified simulator.",
+            "priority_rationale": "Significant for bridging macroscopic signal control and microscopic driving behavior modeling.",
+            "evidence_ids": [
+              "2612.40555v1"
+            ]
+          },
+          {
+            "question": "Can federated learning under mobility constraints improve collective autonomous driving models with privacy-preserving multimodal data sharing?",
+            "hypothesis": "Mobility-aware FL methods maintain model accuracy and client participation despite connectivity variability in vehicular networks.",
+            "method": "Deploy FL with mobility-aware participation management on vehicular multimodal datasets.",
+            "datasets": "Vehicular federated driving datasets with mobility annotations.",
+            "baselines": "Standard FL without mobility consideration.",
+            "metrics": "Model accuracy, participation rate, privacy-utility trade-off.",
+            "compute": "Distributed compute with mobility simulation, moderate GPUs.",
+            "risk": "Network simulation complexity and lack of standardized vehicular FL datasets.",
+            "novelty_check": "Extends surveyed FL mobility methods specifically to multimodal driving contexts.",
+            "priority_rationale": "Important for privacy and robustness in distributed driving models; feasible given data.",
+            "evidence_ids": [
+              "2612.34170v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.0168932,
+        "status": "completed",
+        "estimated_cost_usd": 0.0029728000000000003,
+        "prompt_tokens": 2576,
+        "completion_tokens": 1214
+      }
     }
   },
   "zotero": {
@@ -13109,9 +13252,25 @@
         "2612.40796": {
           "status": "created",
           "item_key": "GCKKRBKC"
+        },
+        "2612.34170": {
+          "status": "created",
+          "item_key": "8FEGFHPH"
+        },
+        "2612.37316": {
+          "status": "created",
+          "item_key": "52KDS44S"
+        },
+        "2612.39537": {
+          "status": "created",
+          "item_key": "DTRC43WN"
+        },
+        "2612.40555": {
+          "status": "created",
+          "item_key": "TK5NRD22"
         }
       },
-      "not_before": 1798227101.8064141
+      "not_before": 1798310138.3677402
     }
   }
 }
