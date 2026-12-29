@@ -1731,6 +1731,41 @@
         "url": "https://arxiv.org/abs/2612.40796",
         "zotero_item_key": "GCKKRBKC",
         "status": "created"
+      },
+      {
+        "arxiv_id": "2612.41799",
+        "title": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.41799",
+        "zotero_item_key": "XPUFP6RD",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.42869",
+        "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.42869",
+        "zotero_item_key": "XTAW2JCS",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.43208",
+        "title": "DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards",
+        "url": "https://arxiv.org/abs/2612.43208",
+        "zotero_item_key": "ASVAWDH4",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.44374",
+        "title": "Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning",
+        "url": "https://arxiv.org/abs/2612.44374",
+        "zotero_item_key": "GBHZ32AK",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.44468",
+        "title": "Label-Efficient Semantic Annotation of Driving Behavior",
+        "url": "https://arxiv.org/abs/2612.44468",
+        "zotero_item_key": "6WKVV4SE",
+        "status": "created"
       }
     ]
   }

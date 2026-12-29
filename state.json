@@ -988,6 +988,26 @@
     "2612.34170": {
       "reported_at": "2026-12-26T18:35:04.017507+00:00",
       "version": "2612.34170v1"
+    },
+    "2612.44374": {
+      "reported_at": "2026-12-29T21:00:55.034467+00:00",
+      "version": "2612.44374v1"
+    },
+    "2612.44468": {
+      "reported_at": "2026-12-29T21:00:55.034467+00:00",
+      "version": "2612.44468v1"
+    },
+    "2612.42869": {
+      "reported_at": "2026-12-29T21:00:55.034467+00:00",
+      "version": "2612.42869v1"
+    },
+    "2612.41799": {
+      "reported_at": "2026-12-29T21:00:55.034467+00:00",
+      "version": "2612.41799v1"
+    },
+    "2612.43208": {
+      "reported_at": "2026-12-29T21:00:55.034467+00:00",
+      "version": "2612.43208v1"
     }
   },
   "requests": {
@@ -1291,6 +1311,13 @@
       "estimated_cost_usd": 0.0029728000000000003,
       "prompt_tokens": 2576,
       "completion_tokens": 1214
+    },
+    "actions-52612694099": {
+      "ceiling_usd": 0.02712,
+      "status": "completed",
+      "estimated_cost_usd": 0.0059344,
+      "prompt_tokens": 8844,
+      "completion_tokens": 1498
     }
   },
   "papers": {
@@ -6152,6 +6179,300 @@
       "url": "https://arxiv.org/abs/2612.40282v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-25T19:31:03.593229+00:00"
+    },
+    "2612.44508": {
+      "id": "2612.44508v1",
+      "title": "Gravity-Anchored Tilt Correction: A Plug-in Layer that Suppresses Height Drift in LiDAR-Inertial Odometry",
+      "abstract": "Height is the weakest coordinate of LiDAR-inertial odometry on the road. The estimated trajectory slowly tilts away from the horizontal, the map preserves the tilt, and after a few kilometres the height is wrong by tens of metres. The inertial sensor inside the estimator does not prevent this, because a tilted map and a biased accelerometer explain the same measurements. The earlier work LEVEL (arXiv:2612.34621) removes the systematic part of the tilt with a constant correction of the scans; this paper continues it, extends it to the use of an inertial sensor, and removes the part that no constant can. To this end, the missing reference is restored outside the estimator. A correction layer attached to the output of an unmodified odometry measures the direction of gravity from the accelerometer and from the velocity of the odometry itself over ten seconds, and turns the trajectory back towards it by a small fraction at every scan. The two errors that would corrupt this reference, the accelerometer offset and the error of the vertical at the start, are estimated online; they become distinguishable from a tilt of the odometry when the vehicle turns. A low-noise gyroscope, where available, reduces the lag of the correction. On 37 drives (161 km) from four public datasets with four different inertial sensors, the layer reduces the height error that FAST-LIO2 accumulates from the start of a drive from 81.4 to 1.36 m on average, and the error that remains after alignment of the whole trajectory from 11.1 to 0.56 m, without affecting the horizontal accuracy. With the same parameters it reduces the accumulated height error of LIO-SAM and of the LiDAR-only systems KISS-ICP and GenZ-ICP by factors of 22, 45 and 69.",
+      "authors": [
+        "Lingtong Zhong",
+        "Binbin Li",
+        "Guoqing Chen"
+      ],
+      "published": "2026-12-28T08:52:21Z",
+      "updated": "2026-12-28T08:52:21Z",
+      "url": "https://arxiv.org/abs/2612.44508v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060754+00:00"
+    },
+    "2612.44468": {
+      "id": "2612.44468v1",
+      "title": "Label-Efficient Semantic Annotation of Driving Behavior",
+      "abstract": "Annotating driving behavior in naturalistic settings is critical for road safety and driver monitoring systems, yet it is constrained by the scarcity of labeled data and the cost of manual annotation. Driving data record high-frequency, multivariate sensor streams rich in behavioral information, but turning them into interpretable labels requires expert annotation that does not scale. We introduce AutoLabel, a knowledge-guided framework that annotates driving behavior directly from raw sensor data without instance-level labels; human input is limited to a predefined behavior taxonomy and a small set of expert rules, specified once. AutoLabel formulates behavior discovery as a single objective over representations, clusters, and their temporal coherence. Semantic grounding is then performed by a large language model that reasons comparatively over interpretable descriptors under the expert rules, assigning each discovered behavior a label with an agreement-based confidence. On three real-world driving datasets, AutoLabel achieves up to 97.8% macro-F1, outperforms the closest annotation-based method by more than 20 points, and performs comparably to label-efficient methods that require labeled data.",
+      "authors": [
+        "Osho Osho",
+        "Suchetana Chakraborty"
+      ],
+      "published": "2026-12-28T08:25:25Z",
+      "updated": "2026-12-28T08:25:25Z",
+      "url": "https://arxiv.org/abs/2612.44468v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060797+00:00"
+    },
+    "2612.44408": {
+      "id": "2612.44408v1",
+      "title": "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark",
+      "abstract": "Tracking adversarial unmanned aerial vehicles (UAVs) from a moving pursuer UAV is critical for low-altitude security, yet existing benchmarks are largely restricted to single-modality RGB inputs or assume perfectly aligned multi-modal sensors. In real-world aerial deployment, relying solely on RGB fails under adverse lighting such as night and strong glare, while independent dual-sensor systems inevitably produce spatially misaligned RGB and thermal infrared (TIR) streams due to heterogeneous resolutions, field-of-view discrepancies, and dynamic parallax. To bridge this gap, we introduce \\emph{U3-RGBT}, a benchmark dedicated to unaligned RGBT air-to-air tracking. Captured by two dual-sensor UAV platforms (DJI Matrice 30T and DJI Matrice 4TD) without manual pre-alignment, U3-RGBT comprises 210 paired RGB-TIR video sequences totaling 282 K frames across diverse backgrounds, the full diurnal cycle, and complex evasive maneuvers. Each sequence is annotated with axis-aligned bounding boxes, natural language prompts, and 15 tracking attributes. We further evaluate 60 representative trackers spanning visual-based, vision-language, RGBT-based, RGB-X, and SAM-based paradigms, revealing substantial performance bottlenecks under dual-dynamic motion and cross-modal misalignment. The complete dataset, along with codes and tracking results, will be publicly accessible at \\href{https://github.com/983632847/Awesome-Multimodal-Object-Tracking}{\\color{magenta}{here}}.",
+      "authors": [
+        "Chunhui Zhang",
+        "Zhilong Zhang",
+        "Chengwei Li",
+        "Xiaoyang Lin",
+        "Jiajun Zhu",
+        "Dawei Lu",
+        "Yong Wang",
+        "Hongqi Fan"
+      ],
+      "published": "2026-12-28T07:34:11Z",
+      "updated": "2026-12-28T07:34:11Z",
+      "url": "https://arxiv.org/abs/2612.44408v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060827+00:00"
+    },
+    "2612.44374": {
+      "id": "2612.44374v1",
+      "title": "Temporal Hazard-Aware Traffic Scene Graph Generation for Ego-Centric Hazard Reasoning",
+      "abstract": "Identifying traffic hazards requires understanding which scene entities matter to the ego vehicle, how each affects driving safety, on which side, and how urgently. Existing traffic scene graphs either enumerate numerous triplets that obscure safety-critical hazards, or reduce relations to generic spatial positions and scalar distance weights. HATS highlights ego-centric, hazard-aware relations, yet operates on a single image and leaves motion cues unobserved. We propose T-HATS, incorporating preceding clip frames to construct explicit, traffic-specific relational representations for interpretable hazard identification and prioritization. It encodes each reference entity with heterogeneous descriptors, fusing them across time via reference-anchored attention to decode severity level and, for relevant entities, effect mechanism and relative side. We augment 1500 Cityscapes sequences with 37528 entity-level severity annotations (19320 relevant entities with additional relational attributes) via an interactive web portal combining adaptive suggestions and mask-based verification. T-HATS matches HATS on relevance classification while substantially improving fine-grained reasoning. It raises prominence F1 from 84.1% to 91.6%, hazard-prioritization MRR@1 from 90.1% to 97.1%, relevant-entity scene-graph detection R@50 from 39.7% to 65.3% (62.3% mR@50), and relation-prediction R@1 by 9.7--15.7 points across mechanism, side, and severity. Ablations confirm the contribution of each component and show that wider temporal span outweighs higher frame density. Additionally, a lightweight risk head on frozen outputs remains competitive on drive-disjoint Honda-571 (AUC 0.908) and leads on syn-1043 (AUC 0.988). These findings demonstrate that reference-anchored temporal context enables interpretable, transferable hazard reasoning and risk assessment. Code and annotations will be released upon acceptance.",
+      "authors": [
+        "Yaoqi Huang",
+        "Julie Stephany Berrio Perez",
+        "Mao Shan",
+        "Stewart Worrall"
+      ],
+      "published": "2026-12-28T07:08:34Z",
+      "updated": "2026-12-28T07:08:34Z",
+      "url": "https://arxiv.org/abs/2612.44374v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060852+00:00"
+    },
+    "2612.43990": {
+      "id": "2612.43990v1",
+      "title": "Connected Physical AI Systems: Why Robots at Scale Need Beyond 6G Wireless",
+      "abstract": "Physical artificial intelligence (Physical AI) systems, in which learned models perceive, reason, and act through robots and machines, are moving from research laboratories to industrial applications. Their models are too large and power-hungry to run entirely on battery-powered heterogeneous autonomous guided vehicles (hAGVs), yet their control loops are too time-critical to depend on a remote server over an unreliable link. In this vision paper, we argue that beyond-6G (B6G) radio access technologies, which bring embodied communications, sensing, and computing to every robot, are the key enablers of distributed and fully connected Physical AI systems. We identify four limitations of today's Physical AI systems: deterministic connectivity, spatiotemporal sensing alignment, computing efficiency, and teaching and training in real time. Using future construction and production sites as examples, we outline four interconnected B6G research directions: deterministic connectivity, connected embodied sensing and computing, embodied on-device and edge learning, and spatial computing for Physical AI.",
+      "authors": [
+        "Haris Gacanin"
+      ],
+      "published": "2026-12-27T21:57:37Z",
+      "updated": "2026-12-27T21:57:37Z",
+      "url": "https://arxiv.org/abs/2612.43990v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060869+00:00"
+    },
+    "2612.43136": {
+      "id": "2612.43136v1",
+      "title": "Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning",
+      "abstract": "Streaming Video-LLMs offer a promising interface for traffic monitoring, mobile robotics, and collaborative perception, yet most are designed for a single video stream. In multi-camera settings, decisive evidence may emerge at different times across synchronized views. Direct concatenation increases visual-token usage and offers no explicit control over response timing. This setting requires reducing visual redundancy, determining when to answer, and organizing current and historical evidence within a fixed visual-token budget. We introduce MV-StreamVQA (Multi-View Streaming Video Question Answering), a benchmark of 1,472 episodes annotated with query, evidence-reveal, and decision checkpoints to jointly evaluate cross-view reasoning and causal response timing. We further propose VISTA (View-collaborative Inference via Streaming Token Allocation), a framework built around a frozen Video-LLM. VISTA combines motion-energy-based token selection with a spatial coverage reserve, a shared per-view binary response sentinel with only 4,097 trainable parameters, and a fixed-budget scheduler that organizes current and historical evidence with explicit view and time identifiers. VISTA achieves 21.7% Causal Episode Accuracy and 45.7% Answer Accuracy, surpassing the strongest respective baselines by 3.3 and 7.6 percentage points. In a fixed-budget diagnostic, it approaches the uncompressed FullPrefix reference in accuracy with a 12.4x reduction in answer-backbone visual tokens. A physical three-vehicle prototype achieves 82.0% answer accuracy, demonstrating practical utility.",
+      "authors": [
+        "Xiaohe Li",
+        "Kaixin Zhang",
+        "Zide Fan",
+        "Jiahao Li",
+        "Jie Huang",
+        "Fangli Mou",
+        "Yingyan Hou",
+        "Yawen Deng",
+        "Xinyu Zhao",
+        "Lei Wang"
+      ],
+      "published": "2026-12-27T02:51:28Z",
+      "updated": "2026-12-27T02:51:28Z",
+      "url": "https://arxiv.org/abs/2612.43136v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060898+00:00"
+    },
+    "2612.42925": {
+      "id": "2612.42925v1",
+      "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
+      "abstract": "Imitation Learning for autonomous driving depends critically on the quality of training data, yet human driving data inevitably contains misbehaviors (e.g., unnecessary steering on a straight road). Identifying them through human annotation is labor-intensive, so the challenge is to remove incorrect actions without human filtering while retaining rare but useful behaviors. In our setting, the controller and training data evolve over rounds of training, filtering, and deployment. To address that challenge, we propose an agentic framework that autonomously executes the full loop of curating the imperfect data, training a controller, deploying it, collecting new data, and deciding hyperparameters. One contribution is a two-stage cleaning mechanism: a fully unsupervised vision-action autoencoder scores each image-action pair; the agent adaptively sets thresholds from evolving score distributions and deployment feedback; finally, only a small \"gray zone\" of data is sent to a Vision-Language Model (VLM) to review action appropriateness. Validated on a physical DonkeyCar platform, our proposed pipeline achieves an initial detection AUC of $0.94$ and reduces mean cross-track error (CTE) from $0.13$ to $0.09$ m over four deployment rounds. The final CTE is up to $10\\%$ lower than with fixed filtering rules, and selective VLM review across four rounds uses $92.0\\%$ fewer tokens than a single pass of full-dataset VLM cleaning.",
+      "authors": [
+        "Yuang Geng",
+        "Jianan Gu",
+        "Zhongzheng Ren Zhang",
+        "Kang Gao",
+        "Kang Yang",
+        "Ivan Ruchkin"
+      ],
+      "published": "2026-12-26T16:48:33Z",
+      "updated": "2026-12-26T16:48:33Z",
+      "url": "https://arxiv.org/abs/2612.42925v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060922+00:00"
+    },
+    "2612.42869": {
+      "id": "2612.42869v1",
+      "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
+      "abstract": "Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene. The challenge is to select the safest and most effective proposal when these candidates lead to different driving outcomes. We introduce DriveMem, a graph-memory framework for experience-guided selection from multimodal trajectory proposals. During offline candidate evaluation, DriveMem evaluates the selected trajectory and its alternatives. Successful selections and improved alternatives are organized into prototypes indexed by observable driving conditions and linked to their trajectory records. At inference time, a bounded, rarity-aware memory retrieves related prototypes, while a residual critic combines retrieved trajectory features with planner and scene features to predict each candidate's score change relative to the original choice. A risk gate switches candidates only when the predicted aggregate gain exceeds a calibrated threshold, and the predicted safety-score decreases remain within a specified tolerance. DriveMem achieves 91.6 PDMS on NAVSIM v1, 88.1 EPDMS on NAVSIM v2, and 24.67 combined EPDMS on NAVHARD. It also achieves the lowest reported displacement error at both 3s and 5s on the validation and test splits of WOD-E2E. These results show that offline-evaluated experience can improve selection among multimodal trajectory proposals without retraining the base planner or generating trajectories outside its candidate set.",
+      "authors": [
+        "Haipeng Liu",
+        "Ben Lu",
+        "Huimin Wang",
+        "Yiming Shu",
+        "Pei Liu",
+        "Bihao Cui",
+        "Teng Zhang",
+        "Kun Zhan",
+        "Jun Ma"
+      ],
+      "published": "2026-12-26T15:08:28Z",
+      "updated": "2026-12-26T15:08:28Z",
+      "url": "https://arxiv.org/abs/2612.42869v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060952+00:00"
+    },
+    "2612.41988": {
+      "id": "2612.41988v1",
+      "title": "CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video",
+      "abstract": "Observation-conditioned generative reconstruction of temporally consistent multi object 4D scenes from a monocular video is fundamental to dynamic scene mod eling, yet existing methods often struggle to retain semantic object organization and maintain spatial and temporal consistency under occlusion. We propose CoMO4D, a structured generative 4D reconstruction framework that explicitly represents each tracked dynamic rigid object with a single shared canonical ge ometry and a sequence of frame-wise spatial states, thereby describing both the stable object structure and its time-varying spatial evolution throughout the video. CoMO4D combines monocular depth estimates with semantic cues to construct object-level point-cloud sequences. At its core is a spatiotemporal completion mechanism that integrates semantic-region and inter-object relational reasoning, cross-frame temporal reasoning, and adaptive gated fusion to aggregate comple mentary observations for canonical geometry reconstruction and consistent frame wise object-state prediction. We further construct CoScene4D, a CARLA-based 4D dataset for structured semantic, geometric, spatial, and temporal supervision. CoMO4D is trained using CARLA-based CoScene4D together with nuScenes, while V2X-Sep, Waymo, and PandaSet form three held-out test domains. Quan titative pose and foreground-appearance results on all three test datasets support cross-domain transfer of the reconstructed 4D object representation.",
+      "authors": [
+        "Zhenyong Wei",
+        "Wangzheng Cheng",
+        "Hao Yang",
+        "Ziyi Zhu",
+        "Weizhong Zhang",
+        "Zhongming Jin",
+        "Xian-Sheng Hua"
+      ],
+      "published": "2026-12-25T09:26:54Z",
+      "updated": "2026-12-25T09:26:54Z",
+      "url": "https://arxiv.org/abs/2612.41988v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.060978+00:00"
+    },
+    "2612.41923": {
+      "id": "2612.41923v1",
+      "title": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+      "abstract": "Aerial object-goal navigation requires unmanned aerial vehicles (UAVs) to autonomously locate and approach specified targets based on semantic descriptions in unknown 3D environments. Although existing methods have sought to improve goal-directed exploration, they still follow a passive perception paradigm of observe-reason-act. However, complex aerial navigation environments often involve variations in target viewpoint, occlusions, and visually similar distractors, making it difficult for UAVs to acquire sufficient visual evidence for reliable decision-making. To address these challenges, we propose A$^3$-Nav, a training-free framework that integrates hierarchical active perception with a coordinated dual-memory mechanism. The framework selectively acquires additional evidence through three complementary mechanisms: Active View Optimization improves environmental visibility during exploration; Active Candidate Disambiguation distinguishes potential targets from visually similar distractors; and Active Task Verification validates target identity and arrival status before termination. In addition, the coordinated dual-memory mechanism retains recent observations, navigation intent, and execution feedback alongside persistent exploration history and candidate evidence, supporting consistent decisions throughout navigation. Experiments on the UAV-ON aerial object-goal navigation benchmark show that, without task-specific training, A$^3$-Nav achieves the highest overall success rate and oracle success rate among the evaluated training-based and training-free baselines, while maintaining competitive path efficiency.",
+      "authors": [
+        "Chen Zhang",
+        "Runmin Cong",
+        "Boyu Zhou",
+        "Zilong Zhao",
+        "Huihui Bai",
+        "Cong Zhang",
+        "Wei Zhang",
+        "Sam Kwong"
+      ],
+      "published": "2026-12-25T08:15:05Z",
+      "updated": "2026-12-25T08:15:05Z",
+      "url": "https://arxiv.org/abs/2612.41923v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061003+00:00"
+    },
+    "2612.41881": {
+      "id": "2612.41881v1",
+      "title": "Scaling Physical Intelligence through Verifiable Experience",
+      "abstract": "Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bills that are untenable for customers. We address both bottlenecks by front-loading frontier-model exploration into parallel simulation. By scaling verifiable experience offline, our system turns open-ended model reasoning into reliable local policies that run on-device with lightweight perception models, requiring zero cloud inference at deployment. To ensure this simulated experience transfers to the real world, we introduce a closed-loop Recursive Self-Improvement (RSI) pipeline. It first reconstructs physics-calibrated simulation scenes from real captures. Within these scenes, an agent evolves policies using only hardware-available sensors under injected noise, blocking privileged simulator shortcuts. Converged policies then deploy zero-shot onto physical hardware without rewrites. In turn, real-world rollouts form a closed experience loop that enables the agent to continuously self-improve the system. What generalizes in this paradigm is the self-improving loop itself, not a single universal policy: given any verifiable environment, the same RSI engine rapidly discovers high-performing controllers without demonstrations. It reaches 100.0% on LIBERO (87.7% on LIBERO-Plus, 87.6% on LIBERO-PRO 1.0, and 79.3% on Pro 2.0), 80.08% on NVIDIA RoboLab-120, 86.6% on RoboDojo, and 94.80% on RoboTwin 2.0, and extends directly beyond robotics to autonomous driving, scoring 95.84 PDMS on NAVSIM v1 and 56.98 Combined EPDMS on NAVSIM v2. In this report, we detail the complete RSI architecture, verification protocols, and empirical insights behind these evolved policies.",
+      "authors": [
+        "Wei Chen",
+        "Ruihao Xiao",
+        "Rufeng Xiao",
+        "Zihan Yang",
+        "Aoxiang Gong",
+        "Boran Zhang",
+        "Jae Kyu Choi",
+        "Jiayu Wu",
+        "Jieqi Chen",
+        "Xinhai Sun"
+      ],
+      "published": "2026-12-25T07:31:37Z",
+      "updated": "2026-12-25T07:31:37Z",
+      "url": "https://arxiv.org/abs/2612.41881v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061032+00:00"
+    },
+    "2612.41799": {
+      "id": "2612.41799v1",
+      "title": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
+      "abstract": "Generative models have been introduced as trajectory decoders for autonomous driving to model the conditional multimodal distribution of reasonable driving behaviors in complex traffic scenes. However, existing generative decoders typically rely on multiple denoising or flow-integration steps, resulting in high inference overhead. Meanwhile, existing reinforcement learning methods are mainly designed around multi-step generation chains and are structurally mismatched with one-step generators. Combining one-step multimodal trajectory decoding with the optimization capability of reinforcement learning remains a central challenge in generative autonomous driving planning. To address this challenge, we propose FieldDrive, a Drift-based one-step trajectory decoder with a corresponding reinforcement learning method. We cluster a trajectory vocabulary and select high-scoring trajectories to construct a feasible trajectory distribution, which guides the generated trajectory distribution by the Drift Field Vector. We train a critic network to provide a Reward Field Vector that directs the model toward high-reward regions. Theoretically, we show that the Drift Field Vector and Reward Field Vector share a common origin: both arise as optimization directions of distributional energy function. Through a two-stage training paradigm, the model explores different distributions of reasonable trajectories and progressively converges to high-reward regions through reinforcement learning, while enabling efficient decoding with a single forward pass at inference time. Experiments on NAVSIM v1 and v2 demonstrate that FieldDrive enables efficient and high-quality trajectory decoding.",
+      "authors": [
+        "Yiming Hu",
+        "Xueyi Liu",
+        "Junli Wang",
+        "Yiqing Zhang",
+        "Zichong Gu",
+        "Wei Du",
+        "Xun Yang",
+        "Dong Pan",
+        "Ningyu Che",
+        "Jie Ling",
+        "Qiankun Yu",
+        "Qichao Zhang"
+      ],
+      "published": "2026-12-25T05:46:25Z",
+      "updated": "2026-12-25T05:46:25Z",
+      "url": "https://arxiv.org/abs/2612.41799v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061062+00:00"
+    },
+    "2612.41717": {
+      "id": "2612.41717v1",
+      "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+      "abstract": "Robust 3D object detection under adverse weather conditions is critical for safe autonomous driving. Weather-robust 4D Radar can effectively mitigate challenges such as the loss of foreground points that occur with LiDAR under adverse weather conditions. Nevertheless, 4D Radar suffers from limitations such as low resolution, which makes LiDAR and 4D Radar fusion still struggle to fully observe targets under adverse weather conditions in individual frames. To address the limitations of individual observations, this work presents the first multi-frame temporal information fusion for LiDAR-4D Radar 3D object detection in adverse weather. However, multi-frame temporal fusion of LiDAR and 4D Radar in adverse weather faces two key challenges: the accumulation of temporal noises and unreliable historical observations. Consequently, naive temporal fusion of LiDAR and 4D Radar brings little or no gain and can even underperform the single-frame baseline. To address these challenges, we propose TMF, a multi-frame temporal fusion framework for adverse-weather 3D object detection. First, instead of treating all frames as equally valid evidence, the Temporal Radar Denoising (TRD) block performs reliability-aware temporal reweighting, discounting clutter at aggregation time so that noise no longer accumulates across frames. Subsequently, the Radar-Guided Temporal Compensation (RGTC) block performs sparsity-guided cross-modal retrieval, querying historical LiDAR features where 4D Radar reveals missing observations, and the Degradation-aware Gated Prior Fusion (DGPF) block gates the retrieved features against the current frame to focus on the important information. Extensive experiments on the K-Radar show the effectiveness of TMF under adverse weather conditions, achieving an average AP_3D gain of 6.49% over the original L4DR in adverse weather. Code: https://github.com/Odyssey1217/TMF.",
+      "authors": [
+        "Weikang Gu",
+        "Hongwei Lin",
+        "Xiaolu Chen",
+        "Xun Huang",
+        "Zhihong Liu",
+        "Chenglu Wen",
+        "Cheng Wang"
+      ],
+      "published": "2026-12-25T03:34:48Z",
+      "updated": "2026-12-25T03:34:48Z",
+      "url": "https://arxiv.org/abs/2612.41717v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061091+00:00"
+    },
+    "2612.43208": {
+      "id": "2612.43208v1",
+      "title": "DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards",
+      "abstract": "Vision-language models (VLMs) have recently attracted widespread attention in autonomous driving due to their impressive performance across a variety of perception, planning, and control tasks. Despite these capabilities, the temporal grounding ability of VLMs in autonomous driving scenarios remains underexplored. We introduce DriveTime-R1, to our knowledge the first VLM for video temporal grounding in autonomous driving, trained with supervised fine-tuning (SFT) followed by reinforcement learning with verifiable rewards (RLVR). For RLVR, we design a reward that combines temporal intersection over union (IoU) with a dense boundary reward based on the one-dimensional Wasserstein distance, which provides a learning signal even when a predicted interval does not overlap with the ground truth. We also release BDD-TG, an autonomous-driving-focused video temporal grounding benchmark to stress-test VLMs in challenging traffic scenarios. Experimental results show that state-of-the art mainstream, temporal grounding, and autonomous driving VLMs struggle to localize events accurately on BDD-TG, achieving at most 30.57% mean IoU (mIoU), while DriveTime-R1 reaches 45.54% mIoU. We hope DriveTime-R1 will open new avenues for advancing fine-grained temporal grounding abilities of VLMs in autonomous driving. We will release our model, data, and source code.",
+      "authors": [
+        "Shahin Atakishiyev",
+        "Housam Babiker",
+        "Mi-Young Kim",
+        "Randy Goebel"
+      ],
+      "published": "2026-12-24T01:12:49Z",
+      "updated": "2026-12-24T01:12:49Z",
+      "url": "https://arxiv.org/abs/2612.43208v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061200+00:00"
+    },
+    "2612.43201": {
+      "id": "2612.43201v1",
+      "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+      "abstract": "The computational and memory demands of billion-parameter vision-language-action (VLA) foundation models create a growing efficiency gap for real-time autonomous driving. We investigate how architectural specialization and shared computation can improve planning performance without scaling model size. We propose MoEAD, an efficient heterogeneous mixture-of-experts framework for end-to-end diffusion driving. With only 12.56M trainable parameters atop a frozen ResNet-34 backbone, MoEAD combines a shared diffusion base with four behavior-specific experts through per-trajectory Top-2 routing, generating diverse trajectory candidates in a single two-step denoising pass. To address gradient imbalance and directional conflicts during multi-branch training, we introduce AnchorGrad, an asymmetric gradient coordinator that imposes relative norm bounds and a primary-centered trust region. We establish a theoretical lower bound on primary-gradient alignment before optimizer preconditioning, with no additional inference cost. On 12,146 NAVSIM navtest scenes, MoEAD achieves a mean Predictive Driver Model Score of 89.98 across three inference-noise seeds, reaching a peak of 90.04 without online reinforcement learning. On an NVIDIA RTX PRO 6000 at batch size one, MoEAD achieves 39.2 FPS in eager FP32 with 322 MB of peak GPU memory and 110.4 FPS with FP32 CUDA Graph replay. Expanding the candidate pool from 20 to 100 adds only 1.0 ms for MoEAD versus 23.0 ms for repeated DiffusionDrive sampling with the same ranker in eager FP32. Compared with WAM-Diff at its default reduced precision on the same GPU, MoEAD in eager FP32 achieves a 167-fold inference speedup and uses 82 times less peak GPU memory. These results demonstrate the potential of architectural specialization and computation sharing for efficient autonomous driving. Code and model weights will be available at https://github.com/COOWAI/MoEAD.",
+      "authors": [
+        "Runxi Zhang",
+        "Hengke Chen",
+        "Wenlong Liao",
+        "Hui Xue",
+        "Wenhao Li",
+        "Bo Jin"
+      ],
+      "published": "2026-12-23T06:10:06Z",
+      "updated": "2026-12-23T06:10:06Z",
+      "url": "https://arxiv.org/abs/2612.43201v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061316+00:00"
+    },
+    "2612.43200": {
+      "id": "2612.43200v1",
+      "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
+      "abstract": "Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent. We propose Cross-View Open-Vocabulary Semantic Gaussian Splatting (COS-GS), which links cross-view fusion, language calibration, and semantic decoding through sparse assignments of Gaussians to scene-specific codewords. For each Gaussian, COS-GS selects visible observations by rendering contribution and learns fusion weights from cross-view redundancy and semantic consistency. Each fused feature is a weighted combination of a few codewords, and the assignment weights also pool local appearance cues for each codeword. COS-GS combines these cues with codeword co-occurrence on the same Gaussians to refine the text embedding and calibrate query-codeword similarities. The same assignments map the calibrated responses back to the Gaussians, where the decoder adjusts foreground scores using the 3D response distribution and its projected coverage across fitting views. With geometry and pretrained encoders fixed, we jointly optimize the scene codebook and semantic modules through differentiable rendering. Region-text similarities from a remote-sensing vision-language model provide supervision without manually annotated masks. Under a common evaluation protocol across seven UAV scenes, COS-GS achieves a mean intersection over union (mIoU) of $(39.93 \\pm 0.18)$% for visible targets, exceeding the best baseline by 5.77 percentage points. When targets are absent, false positives cover 5.05% of valid pixels on average.",
+      "authors": [
+        "Wei Deng",
+        "Huifang Li",
+        "Huanfeng Shen",
+        "Yining Liu",
+        "Shujing Jiang"
+      ],
+      "published": "2026-12-23T02:08:55Z",
+      "updated": "2026-12-23T02:08:55Z",
+      "url": "https://arxiv.org/abs/2612.43200v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-29T21:00:58.061392+00:00"
     }
   },
   "history": {
@@ -12314,6 +12635,148 @@
       "papers": [],
       "synthesis": {},
       "usage": {}
+    },
+    "actions-52612694099": {
+      "created_at": "2026-12-29T21:00:55.034467+00:00",
+      "papers": [
+        {
+          "id": "2612.44374v1",
+          "contribution": "Proposes T-HATS, a temporal hazard-aware traffic scene graph method that uses preceding frames and heterogeneous descriptors for interpretable hazard reasoning, improving relevance classification and hazard prioritization significantly.",
+          "limitation": "Operates mainly on Cityscapes sequences; generalization to diverse driving domains and real-time performance are unclear.",
+          "gap": "Integration with multimodal sensor data and exploration of driver-state explanations remain to be addressed."
+        },
+        {
+          "id": "2612.44468v1",
+          "contribution": "Introduces AutoLabel, a knowledge-guided framework for label-efficient semantic annotation of driving behavior from raw sensor data, using expert rules and large language model reasoning without instance-level labels.",
+          "limitation": "Depends on predefined behavior taxonomy and expert rules; effectiveness under highly variable, unseen driving scenarios is uncertain.",
+          "gap": "Linking derived semantic behavior labels with explainable reasoning and multimodal sensor inputs is underexplored."
+        },
+        {
+          "id": "2612.42869v1",
+          "contribution": "Proposes DriveMem, a graph-memory framework that uses offline evaluated driving experience to select safer trajectory proposals from multimodal candidates, improving selection metrics without retraining planners.",
+          "limitation": "Relies on offline evaluation quality and prototype indexing; real-time adaptability and explanation of selection choices are not detailed.",
+          "gap": "Explainable reasoning and human-centered interface for trajectory choice remain to be developed."
+        },
+        {
+          "id": "2612.41799v1",
+          "contribution": "Presents FieldDrive, a one-step drift-based trajectory decoder guided by reinforcement learning, enabling efficient multimodal trajectory generation with high reward alignment in autonomous driving planning.",
+          "limitation": "Focuses on planning performance and efficiency; integration with explainable reasoning or driver behavior understanding is not addressed.",
+          "gap": "Connecting trajectory generation to behavior interpretation and explanations for autonomous driving decisions is missing."
+        },
+        {
+          "id": "2612.43208v1",
+          "contribution": "Introduces DriveTime-R1, the first VLM trained with reinforcement learning and verifiable rewards for video temporal grounding in autonomous driving, improving event localization accuracy on a novel benchmark BDD-TG.",
+          "limitation": "Temporal grounding remains challenging even with DriveTime-R1; real-time deployment and multimodal sensor fusion are not discussed.",
+          "gap": "Faithful grounded explanations linking temporal grounding with driving behavior reasoning need further exploration."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Integration of temporal context substantially improves hazard identification and fine-grained reasoning in autonomous driving scenarios.",
+            "uncertainty": "Applicability beyond tested datasets and scalability to real-time systems remain uncertain.",
+            "evidence_ids": [
+              "2612.44374v1"
+            ]
+          },
+          {
+            "finding": "Label-efficient and knowledge-guided annotation frameworks reduce dependency on manual labels for driving behavior understanding, leveraging expert rules and language models.",
+            "uncertainty": "Effectiveness in diverse real-world settings and with noisy data is not fully validated.",
+            "evidence_ids": [
+              "2612.44468v1"
+            ]
+          },
+          {
+            "finding": "Experience-based memory approaches enhance trajectory selection from multimodal driving proposals without retraining base planners, improving safety metrics.",
+            "uncertainty": "Adaptation to dynamic environments and transparency of selection remain tentative.",
+            "evidence_ids": [
+              "2612.42869v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "T-HATS emphasizes temporal hazard reasoning via scene graphs, while AutoLabel focuses on semantic behavior labeling from raw sensor data with minimal human input.",
+            "limitation": "Neither directly addresses integration of multimodal inputs or unified explainable reasoning across perception and behavior understanding.",
+            "evidence_ids": [
+              "2612.44374v1",
+              "2612.44468v1"
+            ]
+          },
+          {
+            "comparison": "DriveMem and FieldDrive both work on trajectory-level planning in autonomous driving; DriveMem selects from offline experiences, FieldDrive generates trajectories efficiently via a one-step model with reinforcement learning.",
+            "limitation": "DriveMem lacks explanation mechanisms for selections; FieldDrive does not incorporate behavioral explanations or multimodal fusion.",
+            "evidence_ids": [
+              "2612.42869v1",
+              "2612.41799v1"
+            ]
+          },
+          {
+            "comparison": "DriveTime-R1 uses vision-language models with RL for temporal event grounding, complementing behavior understanding frameworks but focusing on fine-grained temporal localization rather than trajectory planning or hazard reasoning.",
+            "limitation": "Its real-time applicability and fusion with multimodal driving data have gaps.",
+            "evidence_ids": [
+              "2612.43208v1",
+              "2612.44468v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can temporal hazard-aware scene graphs be extended with multimodal sensor data (LiDAR, radar, camera) for improved hazard reasoning?",
+            "hypothesis": "Incorporating multimodal temporal features enhances hazard detection accuracy and interpretability over visual-only models.",
+            "method": "Fuse LiDAR, radar, and camera inputs into T-HATS architecture with temporal attention and graph reasoning.",
+            "datasets": "Cityscapes sequences plus K-Radar and nuScenes datasets (unverified).",
+            "baselines": "HATS, original T-HATS without multimodal fusion.",
+            "metrics": "Hazard classification F1, prioritization MRR@1, temporal consistency scores.",
+            "compute": "High-end GPUs with temporal graph processing (est. 4 GPUs, 32GB RAM).",
+            "risk": "Complex sensor fusion may hinder real-time use; sensor calibration issues.",
+            "novelty_check": "Novel temporal multimodal fusion for hazard reasoning distinct from prior visual-only works.",
+            "priority_rationale": "Addresses limitation and gap of temporal scene graphs lacking multimodal fusion and explains hazards.",
+            "evidence_ids": [
+              "2612.44374v1",
+              "2612.41717v1"
+            ]
+          },
+          {
+            "question": "Does agentic iterative data cleaning with vision-language model review improve explainability and robustness of autonomous driving controllers trained from imperfect data?",
+            "hypothesis": "A dynamic cleaning loop integrating VLM feedback yields more reliable and interpretable driving policies than static filtering.",
+            "method": "Implement agentic iterative pipeline with two-stage cleaning and selective VLM action appropriateness review.",
+            "datasets": "Physical DonkeyCar platform datasets (unverified).",
+            "baselines": "Fixed-rule filters, single-pass VLM cleaning.",
+            "metrics": "Cross-track error (CTE), annotation AUC, token usage efficiency, qualitative explanation scores.",
+            "compute": "Modest GPU for VLM inference, modest memory, multiple data collection rounds.",
+            "risk": "VLM errors could misclassify useful behaviors; noisy data risks remain.",
+            "novelty_check": "Combines agentic iterative training with vision-language explanation uniquely for driving data cleaning.",
+            "priority_rationale": "Supports human-centered, interpretable driving behavior understanding and controller improvement.",
+            "evidence_ids": [
+              "2612.42925v1",
+              "2612.44468v1"
+            ]
+          },
+          {
+            "question": "Can reinforcement learning with verifiable rewards improve vision-language model temporal grounding for trustable driving behavior explanations?",
+            "hypothesis": "RL with informed reward design increases temporal localization accuracy, enabling faithful grounding of driving events for explanation.",
+            "method": "Train VLMs with combined temporal IoU and Wasserstein distance rewards on driving videos.",
+            "datasets": "BDD-TG benchmark (unverified).",
+            "baselines": "Supervised fine-tuned VLMs without RL.",
+            "metrics": "Mean IoU, boundary localization errors, explanation faithfulness metrics.",
+            "compute": "GPU clusters with RL training overhead; multiple seeds needed.",
+            "risk": "Reward design complexity might overfit; real-time constraints pose challenge.",
+            "novelty_check": "First RL approach with verifiable rewards for temporal grounding in autonomous driving scenes.",
+            "priority_rationale": "Enhances faithful, explainable reasoning for driving behavior understanding via video grounding.",
+            "evidence_ids": [
+              "2612.43208v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.02712,
+        "status": "completed",
+        "estimated_cost_usd": 0.0059344,
+        "prompt_tokens": 8844,
+        "completion_tokens": 1498
+      }
     }
   },
   "zotero": {
@@ -13280,9 +13743,29 @@
         "2612.40555": {
           "status": "created",
           "item_key": "TK5NRD22"
+        },
+        "2612.41799": {
+          "status": "created",
+          "item_key": "XPUFP6RD"
+        },
+        "2612.42869": {
+          "status": "created",
+          "item_key": "XTAW2JCS"
+        },
+        "2612.43208": {
+          "status": "created",
+          "item_key": "ASVAWDH4"
+        },
+        "2612.44374": {
+          "status": "created",
+          "item_key": "GBHZ32AK"
+        },
+        "2612.44468": {
+          "status": "created",
+          "item_key": "6WKVV4SE"
         }
       },
-      "not_before": 1798310138.3677402
+      "not_before": 1798578104.0341876
     }
   }
 }
