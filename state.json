@@ -1008,6 +1008,26 @@
     "2612.43208": {
       "reported_at": "2026-12-29T21:00:55.034467+00:00",
       "version": "2612.43208v1"
+    },
+    "2612.46665": {
+      "reported_at": "2026-12-30T23:31:31.481570+00:00",
+      "version": "2612.46665v1"
+    },
+    "2612.46243": {
+      "reported_at": "2026-12-30T23:31:31.481570+00:00",
+      "version": "2612.46243v1"
+    },
+    "2612.46525": {
+      "reported_at": "2026-12-30T23:31:31.481570+00:00",
+      "version": "2612.46525v1"
+    },
+    "2612.41881": {
+      "reported_at": "2026-12-30T23:31:31.481570+00:00",
+      "version": "2612.41881v1"
+    },
+    "2612.41717": {
+      "reported_at": "2026-12-30T23:31:31.481570+00:00",
+      "version": "2612.41717v1"
     }
   },
   "requests": {
@@ -1318,6 +1338,13 @@
       "estimated_cost_usd": 0.0059344,
       "prompt_tokens": 8844,
       "completion_tokens": 1498
+    },
+    "actions-52833974013": {
+      "ceiling_usd": 0.023470400000000002,
+      "status": "completed",
+      "estimated_cost_usd": 0.005248800000000001,
+      "prompt_tokens": 6798,
+      "completion_tokens": 1581
     }
   },
   "papers": {
@@ -6193,7 +6220,7 @@
       "updated": "2026-12-28T08:52:21Z",
       "url": "https://arxiv.org/abs/2612.44508v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.060754+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667450+00:00"
     },
     "2612.44468": {
       "id": "2612.44468v1",
@@ -6227,7 +6254,7 @@
       "updated": "2026-12-28T07:34:11Z",
       "url": "https://arxiv.org/abs/2612.44408v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.060827+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667516+00:00"
     },
     "2612.44374": {
       "id": "2612.44374v1",
@@ -6256,7 +6283,7 @@
       "updated": "2026-12-27T21:57:37Z",
       "url": "https://arxiv.org/abs/2612.43990v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.060869+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667584+00:00"
     },
     "2612.43136": {
       "id": "2612.43136v1",
@@ -6278,7 +6305,7 @@
       "updated": "2026-12-27T02:51:28Z",
       "url": "https://arxiv.org/abs/2612.43136v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.060898+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667627+00:00"
     },
     "2612.42925": {
       "id": "2612.42925v1",
@@ -6296,7 +6323,7 @@
       "updated": "2026-12-26T16:48:33Z",
       "url": "https://arxiv.org/abs/2612.42925v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.060922+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667666+00:00"
     },
     "2612.42869": {
       "id": "2612.42869v1",
@@ -6336,7 +6363,7 @@
       "updated": "2026-12-25T09:26:54Z",
       "url": "https://arxiv.org/abs/2612.41988v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.060978+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667743+00:00"
     },
     "2612.41923": {
       "id": "2612.41923v1",
@@ -6356,7 +6383,7 @@
       "updated": "2026-12-25T08:15:05Z",
       "url": "https://arxiv.org/abs/2612.41923v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.061003+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667780+00:00"
     },
     "2612.41881": {
       "id": "2612.41881v1",
@@ -6378,7 +6405,7 @@
       "updated": "2026-12-25T07:31:37Z",
       "url": "https://arxiv.org/abs/2612.41881v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.061032+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667825+00:00"
     },
     "2612.41799": {
       "id": "2612.41799v1",
@@ -6421,7 +6448,7 @@
       "updated": "2026-12-25T03:34:48Z",
       "url": "https://arxiv.org/abs/2612.41717v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-29T21:00:58.061091+00:00"
+      "retrieved_at": "2026-12-30T23:31:32.667909+00:00"
     },
     "2612.43208": {
       "id": "2612.43208v1",
@@ -6473,6 +6500,67 @@
       "url": "https://arxiv.org/abs/2612.43200v1",
       "source": "https://export.arxiv.org/api/query",
       "retrieved_at": "2026-12-29T21:00:58.061392+00:00"
+    },
+    "2612.46665": {
+      "id": "2612.46665v1",
+      "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+      "abstract": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model. The model continues to react to new observations between agent decisions. Across three benchmarks, we evaluate DriveSys$^2$ with four System 2 agents and four frozen System 1 driving models. On Bench2Drive v0.0.3 (220 routes), GPT-6.3 Astra with SimLingo achieves a Driving Score of 96.96, preserving 147 of SimLingo's 150 successful routes and adding 55. On 193 routes, the agent uses full delegation, shared control, and takeover within the same drive. With DrivoR, the same agent raises HUGSIM HD-Score from 32.53 to 67.49. We also examine why the one-shot planning setting of NAVSIM v2 cannot capture how frontier agents use feedback to revise their plans during execution.",
+      "authors": [
+        "Zhiliu Liu",
+        "Qifeng Li",
+        "Yuxuan Yang",
+        "Xiaosong Jia",
+        "Junchi Yan"
+      ],
+      "published": "2026-12-29T14:20:03Z",
+      "updated": "2026-12-29T14:20:03Z",
+      "url": "https://arxiv.org/abs/2612.46665v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-30T23:31:32.667218+00:00"
+    },
+    "2612.46525": {
+      "id": "2612.46525v1",
+      "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+      "abstract": "Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer's viewpoint. We present OmniNWM-fast, a real-time interactive 4D driving world model that unifies action-controlled causal generation, online 4D scene reconstruction, and lightweight 3D sensor prediction. Building on OmniNWM's joint multimodal latent space and canonical Plucker ray maps, we distill a 50-step bidirectional generator into a few-step causal model with a rolling key-value cache. Staged distillation limits long-horizon drift across modalities. To sharpen RGB images while preserving metric depth and semantic alignment, we introduce geometry-protected Frechet distance calibration with frozen ConvNeXt features and asymmetric gradient projection. Each decoded frame updates a four-layer 4D Gaussian scene without per-scene optimization. Decoupling scene time from viewing pose enables continuous off-trajectory navigation and frozen-time inspection. A single-pass refiner uses past observations to fill disocclusions in real time. A joint sensor head uses a shared encoder and ego-motion-aligned history to predict 3D semantic occupancy and LiDAR returns. On nuScenes, map-free OmniNWM-fast streams RGB at 19.2 FPS with four steps and 31.5 FPS with two steps on eight H100 GPUs. It reduces long-horizon rollout FVD by 70.3% relative to HD-map-conditioned OmniDreams. Compared with OmniDreams paired with monocular depth and semantic predictors, it achieves 1.78 times the front-frustum occupancy IoU and twice the front LiDAR range recall. On a single GPU, OmniNWM-fast renders refined views at 29 Hz and predicts joint sensor outputs at 90.6 Hz. It also transfers zero-shot to unseen nuPlan camera rigs.",
+      "authors": [
+        "Bohan Li",
+        "Hongsi Liu",
+        "Shu Han",
+        "Baorui Peng",
+        "Hu Zhu",
+        "Chao Ma",
+        "Xin Jin",
+        "Hao Zhao",
+        "Xiaokang Yang",
+        "Wenjun Zeng"
+      ],
+      "published": "2026-12-29T12:51:35Z",
+      "updated": "2026-12-29T12:51:35Z",
+      "url": "https://arxiv.org/abs/2612.46525v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-30T23:31:32.667361+00:00"
+    },
+    "2612.46243": {
+      "id": "2612.46243v1",
+      "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+      "abstract": "Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote modeling capacity to visual content already available in current observations. We introduce AlterVLA, a vision-language-action framework that uses compact, multi-horizon change tokens to focus foresight on scene evolution and provide complementary information for trajectory planning. Learning these representations in the pretrained model's own visual space avoids reliance on an external visual teacher. Predicted changes serve as direct planning conditions within a shared backbone, enabling continuous trajectory generation through a lightweight head without requiring future observations at inference. We further fine-tune AlterVLA with reinforcement learning to optimize safety, progress, and comfort beyond trajectory imitation. Accordingly, a four-stage training pipeline is developed to bridge future-supervised foresight and deployable planning. The planning interface is first learned with oracle changes and then preserved when predicted changes are introduced, before the policy is refined through reinforcement learning. Using a single front-view camera, AlterVLA achieves 88.53 PDMS on NAVSIM v1 and 87.82 EPDMS on NAVSIM v2 under supervised fine-tuning. With reinforcement fine-tuning, it achieves 90.94 PDMS on NAVSIM v1. Ablations show that temporal-change conditioning outperforms full-state prediction and the no-change baseline in PDMS.",
+      "authors": [
+        "Yihuan Wang",
+        "Zhiqi Xia",
+        "Zihe Wang",
+        "Yuqi Fan",
+        "Junjie Yao",
+        "Congliang Li",
+        "Chao Lu",
+        "Huanran Wang",
+        "Haiyang Yu",
+        "Zhiyong Cui"
+      ],
+      "published": "2026-12-29T09:03:56Z",
+      "updated": "2026-12-29T09:03:56Z",
+      "url": "https://arxiv.org/abs/2612.46243v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2026-12-30T23:31:32.667409+00:00"
     }
   },
   "history": {
@@ -12777,6 +12865,154 @@
         "prompt_tokens": 8844,
         "completion_tokens": 1498
       }
+    },
+    "actions-52833974013": {
+      "created_at": "2026-12-30T23:31:31.481570+00:00",
+      "papers": [
+        {
+          "id": "2612.46665v1",
+          "contribution": "DriveSys2 integrates a System 2 agent with frozen System 1 driving models for shared control and feedback-driven planning, achieving improved driving scores on multiple benchmarks.",
+          "limitation": "DriveSys2's reliance on frozen System 1 models may limit adaptability; one-shot planning settings like NAVSIM v2 do not capture replanning during execution well.",
+          "gap": "Further exploration needed on how System 2 agents interactively refine plans and manage control transfers in continuous driving contexts."
+        },
+        {
+          "id": "2612.46243v1",
+          "contribution": "AlterVLA introduces compact multi-horizon change tokens for vision-language-action prediction focused on scene evolution, enabling continuous trajectory planning with reinforcement learning fine-tuning for safety and comfort.",
+          "limitation": "Uses only a single front camera; external validation on broader sensor modalities or real-world deployments is not reported.",
+          "gap": "Extending multi-modal inputs and integrating with multi-agent traffic behavior understanding remain open challenges."
+        },
+        {
+          "id": "2612.46525v1",
+          "contribution": "OmniNWM-fast offers a real-time 4D interactive driving world model unifying causal generation, scene reconstruction, and sensor prediction, enabling off-trajectory navigation and high frame rates without per-scene optimizations.",
+          "limitation": "Experiments are limited to nuScenes and zero-shot transfer to nuPlan; robustness in complex traffic interactions and causal reasoning beyond sensor fusion requires study.",
+          "gap": "Adapting OmniNWM-fast to reason about driving behavior decisions and generate interpretable explanations is not addressed."
+        },
+        {
+          "id": "2612.41881v1",
+          "contribution": "This work proposes an offline Recursive Self-Improvement pipeline to scale verifiable physical intelligence policies from simulation to real-world robotics and autonomous driving, achieving high performance without on-policy training.",
+          "limitation": "Real-world deployment experiments in autonomous driving are limited in detail; system complexity may hinder real-time adaptability.",
+          "gap": "Bridging the gap between offline RL-based policy evolution and explainable driving reasoning for human-centered assistants needs further study."
+        },
+        {
+          "id": "2612.41717v1",
+          "contribution": "TMF framework introduces reliability-aware temporal fusion of LiDAR and 4D Radar for robust adverse-weather 3D object detection, using noise discounting and cross-modal retrieval, leading to significant AP gains on K-Radar dataset.",
+          "limitation": "Focused primarily on object detection; integration with higher-level driving behavior understanding or decision making is not covered.",
+          "gap": "Multimodal temporal fusion's impact on driving behavior interpretation and explainable reasoning remains unexplored."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Emergence of shared control frameworks combining learned driving models with planning agents to leverage complementary strengths.",
+            "uncertainty": "How these frameworks generalize across diverse driving scenarios and sensory inputs is not fully tested.",
+            "evidence_ids": [
+              "2612.46665v1",
+              "2612.42925v1"
+            ]
+          },
+          {
+            "finding": "Increasing emphasis on temporal and multi-horizon scene evolution modeling to improve prediction and planning.",
+            "uncertainty": "Temporal fusion methods focus mostly on perception; their influence on interpretable decision-making is less studied.",
+            "evidence_ids": [
+              "2612.46243v1",
+              "2612.41717v1",
+              "2612.46525v1"
+            ]
+          },
+          {
+            "finding": "Offline simulation-based policy evolution enables scalable physical intelligence deployment with reduced reliance on real-world data collection.",
+            "uncertainty": "The trade-offs in real-time responsiveness and explainability in such paradigms require further evaluation.",
+            "evidence_ids": [
+              "2612.41881v1",
+              "2612.46665v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "DriveSys2 (2612.46665v1) emphasizes agent-model shared control and replanning, while AlterVLA (2612.46243v1) focuses on compact temporal change prediction for planning without system 2 agents.",
+            "limitation": "Their integration or comparative advantage in complex multimodal traffic scenes remains untested.",
+            "evidence_ids": [
+              "2612.46665v1",
+              "2612.46243v1"
+            ]
+          },
+          {
+            "comparison": "OmniNWM-fast (2612.46525v1) targets high-fidelity 4D scene modeling and sensor prediction, contrasting TMF's (2612.41717v1) focus on temporal fusion for adverse weather robust detection.",
+            "limitation": "Neither explicitly addresses explainable driving reasoning or human-centric interaction models.",
+            "evidence_ids": [
+              "2612.46525v1",
+              "2612.41717v1"
+            ]
+          },
+          {
+            "comparison": "RSI-based policy learning (2612.41881v1) offers a training-free evolution of controllers versus iterative, partially supervised data cleaning and training in agentic driving controllers (2612.42925v1).",
+            "limitation": "Scalability and sample efficiency trade-offs between these autonomous training paradigms remain to be quantified.",
+            "evidence_ids": [
+              "2612.41881v1",
+              "2612.42925v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can shared-control frameworks combine temporal change models and planning agents for explainable, multimodal autonomous driving?",
+            "hypothesis": "Integrating AlterVLA’s temporal change tokens into DriveSys2’s shared control will improve continuous planning with interpretable scene evolution feedback.",
+            "method": "Embed predicted temporal change tokens into DriveSys2’s System 2 agent for dynamic motion selection.",
+            "datasets": "NAVSIM, Bench2Drive, nuScenes",
+            "baselines": "Original DriveSys2, AlterVLA alone",
+            "metrics": "Driving Score, PDMS, causal explanation quality",
+            "compute": "Multi-GPU training with temporal modules, real-time inference needed",
+            "risk": "Complex integration may increase latency or degrade stability",
+            "novelty_check": "Novel fusion of shared control with temporal foresight conditioning not previously explored",
+            "priority_rationale": "Addresses multimodal driving and explainable control synergistically",
+            "evidence_ids": [
+              "2612.46665v1",
+              "2612.46243v1"
+            ]
+          },
+          {
+            "question": "Does adversarial multimodal temporal fusion improve not only perception but interpretable driving decision confidence?",
+            "hypothesis": "TMF temporal fusion enhances 3D detection reliability which can be mapped to driver state monitoring and explainability modules for adverse conditions.",
+            "method": "Extend TMF to output confidence maps aligned with driver attention or decision modules.",
+            "datasets": "K-Radar, nuScenes adverse weather subsets",
+            "baselines": "Single-frame LiDAR, standard TMF without explainability",
+            "metrics": "AP3D, detection confidence calibration, explanation faithfulness",
+            "compute": "Temporal fusion plus explanation generation on GPUs",
+            "risk": "Latency increase, causal explanation evaluation is subjective",
+            "novelty_check": "Combining temporal multimodal fusion and explanation confidence is underexplored",
+            "priority_rationale": "Marries robust perception with driver-centered explainability under adversity",
+            "evidence_ids": [
+              "2612.41717v1",
+              "2612.46665v1"
+            ]
+          },
+          {
+            "question": "Can offline Recursive Self-Improvement (RSI) integrate multimodal perception and planning to continuously enhance driving behavior understanding?",
+            "hypothesis": "Embedding temporal multimodal sensor fusion and shared control feedback within RSI’s policy evolution loop yields more robust and explainable driving controllers.",
+            "method": "Incorporate TMF and DriveSys2 control signals as inputs to RSI's policy evolution simulator",
+            "datasets": "NAVSIM, nuScenes, Bench2Drive",
+            "baselines": "RSI with limited perception signals, standard training",
+            "metrics": "PDMS, RL reward progression, explanation accuracy",
+            "compute": "High GPU/TPU compute for offline simulation and policy evolution",
+            "risk": "Large compute cost, sim-to-real transfer gaps",
+            "novelty_check": "Combines policy evolution with multimodal explainable control not yet realized",
+            "priority_rationale": "High significance for scalable, adaptive, interpretable autonomous driving",
+            "evidence_ids": [
+              "2612.41881v1",
+              "2612.41717v1",
+              "2612.46665v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.023470400000000002,
+        "status": "completed",
+        "estimated_cost_usd": 0.005248800000000001,
+        "prompt_tokens": 6798,
+        "completion_tokens": 1581
+      }
     }
   },
   "zotero": {
@@ -13763,9 +13999,29 @@
         "2612.44468": {
           "status": "created",
           "item_key": "6WKVV4SE"
+        },
+        "2612.41717": {
+          "status": "created",
+          "item_key": "C6DFI47B"
+        },
+        "2612.41881": {
+          "status": "created",
+          "item_key": "43MZAPBZ"
+        },
+        "2612.46243": {
+          "status": "created",
+          "item_key": "D3VJNCSJ"
+        },
+        "2612.46525": {
+          "status": "created",
+          "item_key": "4RKBF7TA"
+        },
+        "2612.46665": {
+          "status": "created",
+          "item_key": "N2CC7TGH"
         }
       },
-      "not_before": 1798578104.0341876
+      "not_before": 1798673528.3467872
     }
   }
 }

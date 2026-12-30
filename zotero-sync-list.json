@@ -1733,10 +1733,24 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.41717",
+        "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+        "url": "https://arxiv.org/abs/2612.41717",
+        "zotero_item_key": "C6DFI47B",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.41799",
         "title": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.41799",
         "zotero_item_key": "XPUFP6RD",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.41881",
+        "title": "Scaling Physical Intelligence through Verifiable Experience",
+        "url": "https://arxiv.org/abs/2612.41881",
+        "zotero_item_key": "43MZAPBZ",
         "status": "created"
       },
       {
@@ -1765,6 +1779,27 @@
         "title": "Label-Efficient Semantic Annotation of Driving Behavior",
         "url": "https://arxiv.org/abs/2612.44468",
         "zotero_item_key": "6WKVV4SE",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.46243",
+        "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.46243",
+        "zotero_item_key": "D3VJNCSJ",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.46525",
+        "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.46525",
+        "zotero_item_key": "4RKBF7TA",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.46665",
+        "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+        "url": "https://arxiv.org/abs/2612.46665",
+        "zotero_item_key": "N2CC7TGH",
         "status": "created"
       }
     ]
