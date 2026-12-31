@@ -1761,6 +1761,20 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.42925",
+        "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
+        "url": "https://arxiv.org/abs/2612.42925",
+        "zotero_item_key": "3X2DU2Q7",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.43136",
+        "title": "Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning",
+        "url": "https://arxiv.org/abs/2612.43136",
+        "zotero_item_key": "9XHSTRXQ",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.43208",
         "title": "DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards",
         "url": "https://arxiv.org/abs/2612.43208",
@@ -1800,6 +1814,27 @@
         "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
         "url": "https://arxiv.org/abs/2612.46665",
         "zotero_item_key": "N2CC7TGH",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.48247",
+        "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.48247",
+        "zotero_item_key": "RRAQDB92",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.48363",
+        "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+        "url": "https://arxiv.org/abs/2612.48363",
+        "zotero_item_key": "K6KWBBF5",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.49116",
+        "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+        "url": "https://arxiv.org/abs/2612.49116",
+        "zotero_item_key": "KCIAQXS3",
         "status": "created"
       }
     ]
