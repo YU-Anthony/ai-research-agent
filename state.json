@@ -1048,6 +1048,26 @@
     "2612.42925": {
       "reported_at": "2026-12-31T20:45:28.667048+00:00",
       "version": "2612.42925v1"
+    },
+    "2612.50878": {
+      "reported_at": "2027-01-01T21:07:00.958724+00:00",
+      "version": "2612.50878v1"
+    },
+    "2612.50817": {
+      "reported_at": "2027-01-01T21:07:00.958724+00:00",
+      "version": "2612.50817v1"
+    },
+    "2612.49912": {
+      "reported_at": "2027-01-01T21:07:00.958724+00:00",
+      "version": "2612.49912v1"
+    },
+    "2612.49521": {
+      "reported_at": "2027-01-01T21:07:00.958724+00:00",
+      "version": "2612.49521v1"
+    },
+    "2612.47588": {
+      "reported_at": "2027-01-01T21:07:00.958724+00:00",
+      "version": "2612.47588v1"
     }
   },
   "requests": {
@@ -1372,6 +1392,13 @@
       "estimated_cost_usd": 0.0049376,
       "prompt_tokens": 6216,
       "completion_tokens": 1532
+    },
+    "actions-53199669569": {
+      "ceiling_usd": 0.020788,
+      "status": "completed",
+      "estimated_cost_usd": 0.0043816,
+      "prompt_tokens": 5066,
+      "completion_tokens": 1472
     }
   },
   "papers": {
@@ -6247,7 +6274,7 @@
       "updated": "2026-12-28T08:52:21Z",
       "url": "https://arxiv.org/abs/2612.44508v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-31T20:45:29.455556+00:00"
+      "retrieved_at": "2027-01-01T21:07:01.844555+00:00"
     },
     "2612.44468": {
       "id": "2612.44468v1",
@@ -6281,7 +6308,7 @@
       "updated": "2026-12-28T07:34:11Z",
       "url": "https://arxiv.org/abs/2612.44408v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-31T20:45:29.455634+00:00"
+      "retrieved_at": "2027-01-01T21:07:01.844624+00:00"
     },
     "2612.44374": {
       "id": "2612.44374v1",
@@ -6310,7 +6337,7 @@
       "updated": "2026-12-27T21:57:37Z",
       "url": "https://arxiv.org/abs/2612.43990v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-31T20:45:29.455700+00:00"
+      "retrieved_at": "2027-01-01T21:07:01.844688+00:00"
     },
     "2612.43136": {
       "id": "2612.43136v1",
@@ -6659,7 +6686,87 @@
       "updated": "2026-12-30T02:11:37Z",
       "url": "https://arxiv.org/abs/2612.47588v1",
       "source": "https://export.arxiv.org/api/query",
-      "retrieved_at": "2026-12-31T20:45:29.455378+00:00"
+      "retrieved_at": "2027-01-01T21:07:01.844383+00:00"
+    },
+    "2612.50878": {
+      "id": "2612.50878v1",
+      "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+      "abstract": "Deep reinforcement learning policies for connected and automated vehicles navigating unsignalized intersections often transfer poorly to unseen geometries. One reason is that they learn to map a state to an action, and states based on Cartesian vehicle positions can change with the intersection layout. Moreover, when the states of the surrounding vehicles are concatenated, listing the same vehicles in a different order can change the decision. To address both problems, this pa- per proposes Geometry-Robust Conflict-Aware Decision-Making (GRC-DM), a single-agent framework with a three-stage state representation. First, each potential conflict is described by the Frenet (path-based) distances of the ego vehicle and a neighbor to their shared conflict point, their velocities, and their move- ment intentions. The most relevant neighbors are then selected and aggregated through ego-conditioned cross-attention into a permutation-invariant state. To test the generalization, the policy is trained in simulation on one orthogonal, single-lane four-way intersection and evaluated zero-shot on five unseen geometries under six traffic-demand scenarios. GRC-DM achieves the lowest collision rate of all compared policies on every unseen geometry, with a mean (0.28%) close to that on the training geometry (0.33%). In contrast, with Cartesian positions instead of Frenet distances, the collision rate rises from 0.17% on the training geometry to 5.42% on the unseen ones. However, the safety of GRC-DM comes at the cost of efficiency, with 12.9% timeouts on the unseen geometries. These results indicate that, for this intersection class, generalization can be achieved through the state representation, without training on multiple geometries.",
+      "authors": [
+        "Ashraful Alam Khan",
+        "Ibrahima Mamoudou",
+        "Shahriar Hasan",
+        "Md Azam Hossain",
+        "Abu Raihan Mostofa Kamal"
+      ],
+      "published": "2026-12-31T16:51:51Z",
+      "updated": "2026-12-31T16:51:51Z",
+      "url": "https://arxiv.org/abs/2612.50878v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2027-01-01T21:07:01.844038+00:00"
+    },
+    "2612.50817": {
+      "id": "2612.50817v1",
+      "title": "PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction",
+      "abstract": "Bird's-eye view (BEV) representation has become the dominant paradigm for multimodal autonomous driving perception, enabling cross-sensor alignment and dense shared feature learning. However, depth estimation errors, calibration biases, and ego-motion distortions cause cross-modal BEV misalignment and degrade fusion performance. To address this geometric misalignment, we propose PHAME, a three-stage pipeline. At the pre-fusion stage, estimated visual depth is adaptively fused with sparse LiDAR priors, and vision-LiDAR temporal receptive windows are aligned to alleviate geometric inconsistency. At the fusion stage, a multi-scale hierarchical multimodal fusion module with polar adaptive Gaussian-weighted sampling mitigates cross-modal misalignment. At the task stage, PHAME supports joint 3D detection and occupancy (OCC) prediction: inter-task feature disentanglement stabilizes joint optimization, and a multi-scale cross-attention two-stage detector boosts recall via motion-compensated historical proposals. Evaluations on nuScenes show that PHAME outperforms recent single- and multi-task baselines on both tasks under comparable or weaker settings. With a stronger LiDAR backbone, PHAME delivers state-of-the-art-level performance on both tasks with lower BEV grid resolution. Furthermore, it holds engineering potential for pruning into a lightweight fully-convolutional variant, with anticipated negligible performance drop and promising cross-hardware adaptability for onboard deployment.",
+      "authors": [
+        "Yong Du",
+        "Jiacheng Gu",
+        "Ying Wang",
+        "Ming Lin"
+      ],
+      "published": "2026-12-31T16:23:11Z",
+      "updated": "2026-12-31T16:23:11Z",
+      "url": "https://arxiv.org/abs/2612.50817v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2027-01-01T21:07:01.844094+00:00"
+    },
+    "2612.50345": {
+      "id": "2612.50345v1",
+      "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+      "abstract": "Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through verbose natural-language messages. We propose Shared Planning and Reasoning for Teams Across Networks (SPARTAN), a decentralized framework that places LLM reasoning within the hierarchical task planning of each UAV. In SPARTAN, all UAVs use an identical task tree that decomposes the mission into tasks, and each UAV plans its actions from this tree. The LLM fills in the missing information in the tree by estimating the requirements of each task from the operator's brief before launch, and during the mission execution, its fine-tuned version estimates what tasks silent teammates are currently working on (which tasks are \"covered\"). UAVs exchange messages encoded with a codebook derived from the same tree instead of natural language. We evaluate SPARTAN in simulated missions with ten UAVs, long communication outages, and tasks that need one, two, or three UAVs. When each UAV is in contact 20-40% of the time, SPARTAN reduces the mean mission duration by 8.6% compared to a hierarchical task planner (HTP) and by 36.1% compared to an LLM agent. The codebook also reduces the mean message size by 92.9% compared to the LLM agent, from 594 to 42 bits.",
+      "authors": [
+        "Jonah McFadden",
+        "Lianqi Yuan",
+        "Stanislav Ponomarev",
+        "Bishal Thapa",
+        "Christopher Brinton"
+      ],
+      "published": "2026-12-31T12:13:25Z",
+      "updated": "2026-12-31T12:13:25Z",
+      "url": "https://arxiv.org/abs/2612.50345v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2027-01-01T21:07:01.844144+00:00"
+    },
+    "2612.49912": {
+      "id": "2612.49912v1",
+      "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+      "abstract": "Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and openpilot. Six of the eight systems have a lower Driving Score under smoke, but several failures occur even in clear air. For example, ReCogDrive comes to a near stop without a collision in all 54 clear runs, illustrating how collision counts can conceal premature stalling. To test whether lane information in frozen model representations can improve predicted trajectories, we introduce Lane-Probe Pull (LPP). LPP estimates lateral offset and heading error from hidden states and uses them to correct trajectory curvature. Across 17 scenarios, LPP reduces mean lateral drift for Alpamayo 1.5 by 85.7% in clear air and 83.5% under smoke. For Alpamayo 2 Edge under smoke, drift falls by 62.5%, yet runs with collisions increase from 8 to 24 out of 51. Better lane centering can therefore coincide with more collisions. Code, simulation environments, and a four-camera dataset of 80 driving scenes in clear air and simulated smoke are available at https://github.com/Mi3-Lab/driving-through-weather.",
+      "authors": [
+        "Parthib Roy",
+        "Wesley Maia",
+        "Ross Greer"
+      ],
+      "published": "2026-12-31T06:45:39Z",
+      "updated": "2026-12-31T06:45:39Z",
+      "url": "https://arxiv.org/abs/2612.49912v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2027-01-01T21:07:01.844182+00:00"
+    },
+    "2612.49521": {
+      "id": "2612.49521v1",
+      "title": "Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions",
+      "abstract": "Autonomous vehicles may stall at traffic disruptions such as crashes, work zones, and temporary traffic control. Large language models (LLMs) can interpret these disruptions and propose recovery strategies, but existing LLM agents typically need another model call to re-examine an interpretation as the scene evolves. We present the Hypothesis-Evidence-Decision (HED) harness, which separates interpretation from monitoring: the LLM interprets the scene, while the harness, the runtime that connects the model to observations and actions, continuously checks that interpretation against new observations without calling the model. The LLM proposes hypotheses about the scene, states which observations would support or refute them, and links each candidate decision to the hypotheses it assumes. The harness evaluates these hypotheses throughout the recovery, updates its decision when an assumed hypothesis is refuted, and calls the LLM again only when new interpretation is needed. In closed-loop simulation of traffic disruptions, HED completes 44 of 50 runs, whereas a ReAct agent using the same model completes 38 and needs more than twice as many model calls.",
+      "authors": [
+        "Xianyue Peng",
+        "Shenyang Chen",
+        "Michael Zhang"
+      ],
+      "published": "2026-12-31T00:42:54Z",
+      "updated": "2026-12-31T00:42:54Z",
+      "url": "https://arxiv.org/abs/2612.49521v1",
+      "source": "https://export.arxiv.org/api/query",
+      "retrieved_at": "2027-01-01T21:07:01.844215+00:00"
     }
   },
   "history": {
@@ -13246,6 +13353,137 @@
         "prompt_tokens": 6216,
         "completion_tokens": 1532
       }
+    },
+    "actions-53199669569": {
+      "created_at": "2027-01-01T21:07:00.958724+00:00",
+      "papers": [
+        {
+          "id": "2612.50878v1",
+          "contribution": "Proposes GRC-DM, a geometry-robust, permutation-invariant state representation improving RL policy generalization to unseen unsignalized intersection geometries, reducing collision rate near training levels.",
+          "limitation": "Safety gains come with reduced efficiency (12.9% timeouts) on unseen geometries; does not fully address efficiency-performance tradeoffs.",
+          "gap": "Further optimization needed to balance generalization, safety, and efficiency across diverse intersection geometries and complex traffic scenarios."
+        },
+        {
+          "id": "2612.50817v1",
+          "contribution": "Introduces PHAME, a three-stage polar hierarchical fusion model for joint 3D detection and occupancy prediction in multimodal BEV, mitigating sensor misalignment and boosting performance on nuScenes.",
+          "limitation": "Details on computational complexity and real-time onboard deployment feasibility remain tentative; pruning scheme is proposed but not experimentally validated.",
+          "gap": "Validation and adaptation of PHAME for real-time autonomous driving hardware and diverse sensor configurations lacking."
+        },
+        {
+          "id": "2612.49912v1",
+          "contribution": "Presents a closed-loop benchmark with simulated wildfire smoke assessing open driving models; introduces Lane-Probe Pull (LPP) to improve lane centering from hidden states, reducing lateral drift significantly.",
+          "limitation": "Improved lane centering can coincide with increased collisions, showing complex tradeoffs; simulation may not cover all real-world complexities.",
+          "gap": "Developing models that jointly improve lane keeping and collision avoidance under adverse conditions remains unresolved."
+        },
+        {
+          "id": "2612.49521v1",
+          "contribution": "Proposes Hypothesis-Evidence-Decision harness separating LLM scene interpretation from monitoring, reducing model calls and improving autonomous recovery from driving disruptions in simulation.",
+          "limitation": "Demonstrated in simulation with a specific LLM; real-world validation and robustness to unmodeled scene complexities not shown.",
+          "gap": "Integrating HED into real autonomous driving systems and extending to more diverse traffic disruptions requires further study."
+        },
+        {
+          "id": "2612.47588v1",
+          "contribution": "Proposes LMM-empowered architecture for low-altitude UAV communications integrating multimodal observations with wireless knowledge; shows vision-aided LMM improves channel estimation accuracy.",
+          "limitation": "Simulation results with assumed datasets; challenges of real-world deployment including consistency and reliability are discussed but unresolved.",
+          "gap": "Experimental validation in live environments and methods to ensure robustness and generalizability of LMM-guided UAV communications needed."
+        }
+      ],
+      "synthesis": {
+        "trends": [
+          {
+            "finding": "Multimodal fusion and geometry-aware representations improve autonomous driving perception and decision-making robustness under variable conditions.",
+            "uncertainty": "Extent of real-world deployment feasibility and computational load of such models remains to be conclusively demonstrated.",
+            "evidence_ids": [
+              "2612.50878v1",
+              "2612.50817v1",
+              "2612.47588v1",
+              "2612.49912v1"
+            ]
+          },
+          {
+            "finding": "LLMs can assist autonomous driving reasoning and task planning, especially when combined with specialized frameworks to reduce model calls and improve reaction speed.",
+            "uncertainty": "Current results mainly in simulation; real-time reliability and robustness to dynamic traffic remain to be validated.",
+            "evidence_ids": [
+              "2612.49521v1",
+              "2612.50345v1"
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "comparison": "GRC-DM (2612.50878v1) improves decision generalization via geometry-robust states, while PHAME (2612.50817v1) focuses on multimodal sensor fusion for perception; both aim at better driving behavior understanding but at different pipeline stages.",
+            "limitation": "Neither fully combines geometry-aware decision-making with misalignment-robust perception in a unified framework.",
+            "evidence_ids": [
+              "2612.50878v1",
+              "2612.50817v1"
+            ]
+          },
+          {
+            "comparison": "LLM-guided reasoning frameworks differ in application: HED harness (2612.49521v1) focuses on recovery from driving disruptions by hypothesis verification; SPARTAN (2612.50345v1) enables decentralized UAV task planning under unreliable communication.",
+            "limitation": "Both rely on simulations; deployment on physical vehicles or UAVs remains to be proven.",
+            "evidence_ids": [
+              "2612.49521v1",
+              "2612.50345v1"
+            ]
+          }
+        ],
+        "ideas": [
+          {
+            "question": "Can geometry-robust state representations be integrated with multimodal perception to yield safer, more efficient autonomous intersection navigation?",
+            "hypothesis": "Combining geometry-robust decision states with PHAME-like multimodal perception reduces collisions and timeouts on unseen intersections.",
+            "method": "Extend GRC-DM with PHAME fusion pipeline; test in simulated complex intersection scenarios with various geometries.",
+            "datasets": "WOMD for intersections, nuScenes for perception tasks (unverified).",
+            "baselines": "GRC-DM alone, PHAME-based perception with naive decision policy.",
+            "metrics": "Collision rate, timeout rate, lane-keeping accuracy.",
+            "compute": "Moderate GPU required; memory sufficient for BEV and attention modules.",
+            "risk": "Integration complexity may increase latency; real-world transfer unknown.",
+            "novelty_check": "Combines recent geometry-robust RL and multimodal BEV fusion methods new to literature.",
+            "priority_rationale": "High significance for safe and generalized autonomous driving; moderate feasibility.",
+            "evidence_ids": [
+              "2612.50878v1",
+              "2612.50817v1"
+            ]
+          },
+          {
+            "question": "Does HED harness improve robustness and efficiency of LLM-guided multimodal autonomous driving behavior understanding?",
+            "hypothesis": "Separating interpretation and monitoring in LLM-based driving agents reduces model calls and enhances real-time explanation accuracy.",
+            "method": "Incorporate HED framework into multimodal driving simulators with sensor inputs; compare to standard ReAct agents.",
+            "datasets": "Driving disruption simulation datasets, WOMD (unverified).",
+            "baselines": "ReAct LLM agents with continuous model calls.",
+            "metrics": "Model call count, recovery success rate, time to recovery.",
+            "compute": "LLM-capable GPU servers; multi-run averaging needed.",
+            "risk": "Generalization to natural road scenes uncertain.",
+            "novelty_check": "Extends HED from specific disruption recovery to multimodal driving scenarios; novel application.",
+            "priority_rationale": "Improves explainability and efficiency of LLM-guided driving, addressing human-centered needs.",
+            "evidence_ids": [
+              "2612.49521v1",
+              "2612.50878v1"
+            ]
+          },
+          {
+            "question": "Can large multimodal models enable reliable communication and sensing fusion for cooperative autonomous UAV/driving applications in complex environments?",
+            "hypothesis": "LMMs leveraging joint air-ground sensing outperform single-modality approaches in channel estimation and cooperative decision-making.",
+            "method": "Implement LMM in UAV/driving simulating joint sensing; compare communication reliability and task success.",
+            "datasets": "Simulated low-altitude UAV datasets (unverified).",
+            "baselines": "Traditional single-sensor approaches and separate sensing fusion.",
+            "metrics": "Channel estimation error, communication reliability, mission completion rate.",
+            "compute": "High-performance compute with multimodal fusion and wireless signal processing.",
+            "risk": "Real-world dynamics and hardware variability may degrade performance.",
+            "novelty_check": "Integrates vision-language sensing with wireless channel estimation, novel in UAV/driving context.",
+            "priority_rationale": "Addresses multimodal sensing and communication interdependence; significant if realized.",
+            "evidence_ids": [
+              "2612.47588v1"
+            ]
+          }
+        ]
+      },
+      "usage": {
+        "ceiling_usd": 0.020788,
+        "status": "completed",
+        "estimated_cost_usd": 0.0043816,
+        "prompt_tokens": 5066,
+        "completion_tokens": 1472
+      }
     }
   },
   "zotero": {
@@ -14272,9 +14510,29 @@
         "2612.49116": {
           "status": "created",
           "item_key": "KCIAQXS3"
+        },
+        "2612.47588": {
+          "status": "created",
+          "item_key": "M7N5XQ7X"
+        },
+        "2612.49521": {
+          "status": "created",
+          "item_key": "6N7E23ZK"
+        },
+        "2612.49912": {
+          "status": "created",
+          "item_key": "4A7ZB2Z8"
+        },
+        "2612.50817": {
+          "status": "created",
+          "item_key": "7AG3W42W"
+        },
+        "2612.50878": {
+          "status": "created",
+          "item_key": "ITN76ID3"
         }
       },
-      "not_before": 1798749959.1888301
+      "not_before": 1798837652.5927174
     }
   }
 }

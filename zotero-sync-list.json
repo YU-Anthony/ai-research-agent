@@ -1817,6 +1817,13 @@
         "status": "created"
       },
       {
+        "arxiv_id": "2612.47588",
+        "title": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges",
+        "url": "https://arxiv.org/abs/2612.47588",
+        "zotero_item_key": "M7N5XQ7X",
+        "status": "created"
+      },
+      {
         "arxiv_id": "2612.48247",
         "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
         "url": "https://arxiv.org/abs/2612.48247",
@@ -1835,6 +1842,34 @@
         "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
         "url": "https://arxiv.org/abs/2612.49116",
         "zotero_item_key": "KCIAQXS3",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.49521",
+        "title": "Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions",
+        "url": "https://arxiv.org/abs/2612.49521",
+        "zotero_item_key": "6N7E23ZK",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.49912",
+        "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+        "url": "https://arxiv.org/abs/2612.49912",
+        "zotero_item_key": "4A7ZB2Z8",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.50817",
+        "title": "PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction",
+        "url": "https://arxiv.org/abs/2612.50817",
+        "zotero_item_key": "7AG3W42W",
+        "status": "created"
+      },
+      {
+        "arxiv_id": "2612.50878",
+        "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+        "url": "https://arxiv.org/abs/2612.50878",
+        "zotero_item_key": "ITN76ID3",
         "status": "created"
       }
     ]
